@@ -1,0 +1,120 @@
+/* ==========================================================================
+   RAVAND FabLab — central configuration
+   Single source of truth for brand facts, contact details, paths and defaults.
+   Edit this file only; every page and script reads from it.
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  var script = document.currentScript;
+  var src = script && script.src ? script.src : '';
+  /* Resolve /fablab/ from this script's own URL, so the site works from the
+     domain root, a GitHub Pages project path, or a local static server. */
+  var base = src
+    ? src.replace(/assets\/js\/config\.js(?:\?.*)?$/, '')
+    : '/fablab/';
+  var root = new URL('../', base).href;
+
+  function clean(url) {
+    return url.replace(/([^:]\/)\/+/g, '$1');
+  }
+
+  var config = {
+    version: '1.0.0',
+    base: clean(base),
+    root: clean(root),
+
+    brand: {
+      fa: 'روند',
+      en: 'RAVAND',
+      latin: 'RAVAND FABLAB',
+      name: {
+        fa: 'فب‌لب صنایع خلاق روند',
+        en: 'RAVAND Creative Industries FabLab',
+        ar: 'مختبر راوند للصناعات الإبداعية'
+      },
+      legalName: {
+        fa: 'شرکت دانش‌بنیان توسعه پردازان الکترونیک فیدار پارس راویس',
+        en: 'Tosee Pardazan Electronic Fidar Pars Ravis — Knowledge-Based Company',
+        ar: 'شرکت توسعه پردازان الکترونیک فیدار پارس راویس المعرفية'
+      },
+      registration: '8566',
+      founded: '2016',
+      tagline: {
+        fa: 'هر ساختنی یک روند دارد',
+        en: 'Every making has a Ravand.',
+        ar: 'لكل صُنعٍ مسار.'
+      }
+    },
+
+    contact: {
+      phoneDisplay: '+98 922 670 4205',
+      phoneLocal: '09226704205',
+      phoneIntl: '+989226704205',
+      tel: 'tel:+989226704205',
+      sms: 'sms:+989226704205',
+      whatsapp: 'https://wa.me/989226704205',
+      email: 'usb.tpe.co@gmail.com',
+      address: {
+        fa: 'زاهدان، پارک علم و فناوری سیستان و بلوچستان، فب‌لب روند',
+        en: 'Science and Technology Park of Sistan and Baluchestan, Zahedan, Iran — RAVAND FabLab',
+        ar: 'حديقة العلوم والتكنولوجيا لسيستان وبلوشستان، زاهدان، إيران — مختبر راوند'
+      }
+    },
+
+    social: {
+      instagram: 'https://instagram.com/Ravand_FabLab',
+      linkedin: 'https://www.linkedin.com/company/tpe-co/',
+      website: 'https://tpe-co.ir/'
+    },
+
+    paths: {
+      home: clean(base),
+      store: clean(base + 'store/'),
+      products: clean(base + 'store/products/'),
+      assets: clean(base + 'assets/'),
+      images: clean(base + 'assets/images/'),
+      brand: clean(base + 'assets/brand/'),
+      contact: clean(root + '#contact')
+    },
+
+    files: {
+      logo: clean(base + 'assets/brand/ravand-logo.png'),
+      brokerLogo: clean(base + 'assets/brand/broker-designation.png'),
+      favicon: clean(base + 'assets/brand/favicon.svg'),
+      productsData: clean(base + 'assets/data/products.json')
+    },
+
+    currency: {
+      code: 'IRT',
+      names: { fa: 'تومان', en: 'Toman', ar: 'تومان' },
+      /* Product prices are stored as integers in Toman. */
+      decimals: 0
+    },
+
+    langs: ['fa', 'en', 'ar'],
+    defaultLang: 'fa',
+    rtlLangs: ['fa', 'ar'],
+
+    storage: {
+      lang: 'ravand_lang_v1',
+      cart: 'ravand_cart_v1'
+    },
+
+    locale: {
+      fa: 'fa-IR',
+      en: 'en-US',
+      ar: 'ar-EG'
+    },
+
+    productImage: function (slug, index) {
+      return clean(base + 'assets/images/products/' + slug + '/' + index + '.png');
+    },
+
+    productUrl: function (slug) {
+      return clean(base + 'store/products/' + slug + '/');
+    }
+  };
+
+  window.RAVAND_CONFIG = Object.freeze(config);
+})();
