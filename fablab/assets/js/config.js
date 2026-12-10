@@ -31,7 +31,7 @@
       name: {
         fa: 'فب‌لب صنایع خلاق روند',
         en: 'RAVAND Creative Industries FabLab',
-        ar: 'مختبر راوند للصناعات الإبداعية'
+        ar: 'مختبر روند للصناعات الإبداعية'
       },
       legalName: {
         fa: 'شرکت دانش‌بنیان توسعه پردازان الکترونیک فیدار پارس راویس',
@@ -40,10 +40,15 @@
       },
       registration: '8566',
       founded: '2016',
+      fablabFounded: {
+        fa: 'شهریور ۱۴۰۵',
+        en: 'August 2026',
+        ar: 'أغسطس 2026'
+      },
       tagline: {
         fa: 'هر ساختنی یک روند دارد',
         en: 'Every making has a Ravand.',
-        ar: 'لكل صُنعٍ مسار.'
+        ar: 'لكل صُنعٍ روند.'
       }
     },
 
@@ -58,7 +63,7 @@
       address: {
         fa: 'زاهدان، پارک علم و فناوری سیستان و بلوچستان، فب‌لب روند',
         en: 'Science and Technology Park of Sistan and Baluchestan, Zahedan, Iran — RAVAND FabLab',
-        ar: 'حديقة العلوم والتكنولوجيا لسيستان وبلوشستان، زاهدان، إيران — مختبر راوند'
+        ar: 'حديقة العلوم والتكنولوجيا لسيستان وبلوشستان، زاهدان، إيران — مختبر روند'
       }
     },
 
@@ -81,8 +86,9 @@
     files: {
       logo: clean(base + 'assets/brand/ravand-logo.png'),
       brokerLogo: clean(base + 'assets/brand/broker-designation.png'),
-      favicon: clean(base + 'assets/brand/favicon.svg'),
-      productsData: clean(base + 'assets/data/products.json')
+      favicon: clean(base + 'assets/brand/favicon-64.png'),
+      productsData: clean(base + 'assets/data/products.json'),
+      categoriesData: clean(base + 'assets/data/categories.json')
     },
 
     currency: {
@@ -107,8 +113,8 @@
       ar: 'ar-EG'
     },
 
-    productImage: function (slug, index) {
-      return clean(base + 'assets/images/products/' + slug + '/' + index + '.png');
+    productImage: function (slug, file) {
+      return clean(base + 'assets/images/products/' + slug + '/' + file);
     },
 
     productUrl: function (slug) {

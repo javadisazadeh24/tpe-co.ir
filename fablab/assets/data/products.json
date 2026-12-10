@@ -1,0 +1,1793 @@
+{
+  "schema": 1,
+  "updated": "2026-12-11",
+  "currency": "IRT",
+  "note": "Prices are in Toman and come from the supplied RAVAND store list. Images are PNG files under assets/images/products/{slug}/, named 1.png, 2.png, 3.png (max 3).",
+  "products": [
+    {
+      "id": "chabahar-watchtower",
+      "slug": "chabahar-watchtower",
+      "order": 1,
+      "name": {
+        "fa": "تندیس برج مراقبت دریایی چابهار",
+        "en": "Chabahar Maritime Watchtower",
+        "ar": "تمثال برج المراقبة البحرية في چابهار"
+      },
+      "category": {
+        "fa": "تندیس و المان",
+        "en": "Sculptures & Trophies",
+        "ar": "منحوتات وتذكارات"
+      },
+      "categoryKey": "sculptures-and-trophies",
+      "summary": {
+        "fa": "«تندیس برج مراقبت دریایی چابهار» از مجموعهٔ تندیس و المان فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Chabahar Maritime Watchtower — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«تمثال برج المراقبة البحرية في چابهار» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 4000000,
+        "compareAt": 4600000,
+        "amount": 4300000,
+        "discount": 6.5
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rise-up-unity-fist",
+      "slug": "rise-up-unity-fist",
+      "order": 2,
+      "name": {
+        "fa": "تندیس باید برخاست؛ مشت قاعد شهید",
+        "en": "Rise Up – Unity Fist",
+        "ar": "منحوتة «يجب النهوض» – قبضة الوحدة"
+      },
+      "category": {
+        "fa": "تندیس و المان",
+        "en": "Sculptures & Trophies",
+        "ar": "منحوتات وتذكارات"
+      },
+      "categoryKey": "sculptures-and-trophies",
+      "summary": {
+        "fa": "«تندیس باید برخاست؛ مشت قاعد شهید» از مجموعهٔ تندیس و المان فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Rise Up – Unity Fist — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«منحوتة «يجب النهوض» – قبضة الوحدة» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 4000000,
+        "compareAt": 4600000,
+        "amount": 4300000,
+        "discount": 6.5
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": true
+    },
+    {
+      "id": "grace-of-my-lord",
+      "slug": "grace-of-my-lord",
+      "order": 3,
+      "name": {
+        "fa": "المان «هذا من فضل ربی»",
+        "en": "This Is by the Grace of My Lord",
+        "ar": "مجسم «هذا من فضل ربي»"
+      },
+      "category": {
+        "fa": "تندیس و المان",
+        "en": "Sculptures & Trophies",
+        "ar": "منحوتات وتذكارات"
+      },
+      "categoryKey": "sculptures-and-trophies",
+      "summary": {
+        "fa": "«المان «هذا من فضل ربی»» از مجموعهٔ تندیس و المان فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "This Is by the Grace of My Lord — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم «هذا من فضل ربي»» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 700000,
+        "compareAt": 800000,
+        "amount": 750000,
+        "discount": 6.2
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": true
+    },
+    {
+      "id": "growth-development",
+      "slug": "growth-development",
+      "order": 4,
+      "name": {
+        "fa": "المان رشد و توسعه",
+        "en": "Growth & Development",
+        "ar": "مجسم النمو والتطوير"
+      },
+      "category": {
+        "fa": "تندیس و المان",
+        "en": "Sculptures & Trophies",
+        "ar": "منحوتات وتذكارات"
+      },
+      "categoryKey": "sculptures-and-trophies",
+      "summary": {
+        "fa": "«المان رشد و توسعه» از مجموعهٔ تندیس و المان فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Growth & Development — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم النمو والتطوير» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 3300000,
+        "compareAt": 3700000,
+        "amount": 3500000,
+        "discount": 5.4
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": true
+    },
+    {
+      "id": "peace-freedom",
+      "slug": "peace-freedom",
+      "order": 5,
+      "name": {
+        "fa": "المان صلح و آزادی",
+        "en": "Peace & Freedom",
+        "ar": "مجسم السلام والحرية"
+      },
+      "category": {
+        "fa": "تندیس و المان",
+        "en": "Sculptures & Trophies",
+        "ar": "منحوتات وتذكارات"
+      },
+      "categoryKey": "sculptures-and-trophies",
+      "summary": {
+        "fa": "«المان صلح و آزادی» از مجموعهٔ تندیس و المان فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Peace & Freedom — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم السلام والحرية» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 3300000,
+        "compareAt": 3700000,
+        "amount": 3500000,
+        "discount": 5.4
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": true
+    },
+    {
+      "id": "chabahar-martian-mountains",
+      "slug": "chabahar-martian-mountains",
+      "order": 6,
+      "name": {
+        "fa": "تندیس کوه‌های مریخی چابهار",
+        "en": "Chabahar Martian Mountains",
+        "ar": "مجسم جبال چابهار المريخية"
+      },
+      "category": {
+        "fa": "تندیس و المان",
+        "en": "Sculptures & Trophies",
+        "ar": "منحوتات وتذكارات"
+      },
+      "categoryKey": "sculptures-and-trophies",
+      "summary": {
+        "fa": "«تندیس کوه‌های مریخی چابهار» از مجموعهٔ تندیس و المان فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Chabahar Martian Mountains — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم جبال چابهار المريخية» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "quote",
+        "min": null,
+        "compareAt": null,
+        "amount": null,
+        "discount": null
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": true
+    },
+    {
+      "id": "mawkeb-sculpture",
+      "slug": "mawkeb-sculpture",
+      "order": 7,
+      "name": {
+        "fa": "المان موکب",
+        "en": "Mawkeb Sculpture",
+        "ar": "مجسم الموكب"
+      },
+      "category": {
+        "fa": "تندیس و المان",
+        "en": "Sculptures & Trophies",
+        "ar": "منحوتات وتذكارات"
+      },
+      "categoryKey": "sculptures-and-trophies",
+      "summary": {
+        "fa": "«المان موکب» از مجموعهٔ تندیس و المان فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Mawkeb Sculpture — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم الموكب» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 750000,
+        "compareAt": 820000,
+        "amount": 785000,
+        "discount": 4.3
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": true
+    },
+    {
+      "id": "alam-sculpture",
+      "slug": "alam-sculpture",
+      "order": 8,
+      "name": {
+        "fa": "المان علم",
+        "en": "Alam Sculpture",
+        "ar": "مجسم العَلَم"
+      },
+      "category": {
+        "fa": "تندیس و المان",
+        "en": "Sculptures & Trophies",
+        "ar": "منحوتات وتذكارات"
+      },
+      "categoryKey": "sculptures-and-trophies",
+      "summary": {
+        "fa": "«المان علم» از مجموعهٔ تندیس و المان فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Alam Sculpture — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم العَلَم» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 850000,
+        "compareAt": 970000,
+        "amount": 910000,
+        "discount": 6.2
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": true
+    },
+    {
+      "id": "decorative-persian-sword",
+      "slug": "decorative-persian-sword",
+      "order": 9,
+      "name": {
+        "fa": "المان شمشیر",
+        "en": "Decorative Persian Sword",
+        "ar": "مجسم السيف الفارسي الزخرفي"
+      },
+      "category": {
+        "fa": "تندیس و المان",
+        "en": "Sculptures & Trophies",
+        "ar": "منحوتات وتذكارات"
+      },
+      "categoryKey": "sculptures-and-trophies",
+      "summary": {
+        "fa": "«المان شمشیر» از مجموعهٔ تندیس و المان فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Decorative Persian Sword — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم السيف الفارسي الزخرفي» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 950000,
+        "compareAt": 1100000,
+        "amount": 1025000,
+        "discount": 6.8
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kihan-kalhor-line-art",
+      "slug": "kihan-kalhor-line-art",
+      "order": 10,
+      "name": {
+        "fa": "لاین‌آرت کیهان کلهر",
+        "en": "Kihan Kalhor Line Art",
+        "ar": "فن خطي لكيهان كلهر"
+      },
+      "category": {
+        "fa": "لاین‌آرت",
+        "en": "Line Art",
+        "ar": "فن خطي"
+      },
+      "categoryKey": "line-art",
+      "summary": {
+        "fa": "«لاین‌آرت کیهان کلهر» از مجموعهٔ لاین‌آرت فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Kihan Kalhor Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«فن خطي لكيهان كلهر» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 750000,
+        "compareAt": 820000,
+        "amount": 785000,
+        "discount": 4.3
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "female-barista-line-art",
+      "slug": "female-barista-line-art",
+      "order": 11,
+      "name": {
+        "fa": "لاین‌آرت باریستای خانم",
+        "en": "Female Barista Line Art",
+        "ar": "فن خطي لباريستا"
+      },
+      "category": {
+        "fa": "لاین‌آرت",
+        "en": "Line Art",
+        "ar": "فن خطي"
+      },
+      "categoryKey": "line-art",
+      "summary": {
+        "fa": "«لاین‌آرت باریستای خانم» از مجموعهٔ لاین‌آرت فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Female Barista Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«فن خطي لباريستا» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 750000,
+        "compareAt": 820000,
+        "amount": 785000,
+        "discount": 4.3
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "female-doctor-line-art",
+      "slug": "female-doctor-line-art",
+      "order": 12,
+      "name": {
+        "fa": "لاین‌آرت پزشک خانم",
+        "en": "Female Doctor Line Art",
+        "ar": "فن خطي لطبيبة"
+      },
+      "category": {
+        "fa": "لاین‌آرت",
+        "en": "Line Art",
+        "ar": "فن خطي"
+      },
+      "categoryKey": "line-art",
+      "summary": {
+        "fa": "«لاین‌آرت پزشک خانم» از مجموعهٔ لاین‌آرت فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Female Doctor Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«فن خطي لطبيبة» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 750000,
+        "compareAt": 820000,
+        "amount": 785000,
+        "discount": 4.3
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "male-doctor-line-art",
+      "slug": "male-doctor-line-art",
+      "order": 13,
+      "name": {
+        "fa": "لاین‌آرت پزشک آقا",
+        "en": "Male Doctor Line Art",
+        "ar": "فن خطي لطبيب"
+      },
+      "category": {
+        "fa": "لاین‌آرت",
+        "en": "Line Art",
+        "ar": "فن خطي"
+      },
+      "categoryKey": "line-art",
+      "summary": {
+        "fa": "«لاین‌آرت پزشک آقا» از مجموعهٔ لاین‌آرت فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Male Doctor Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«فن خطي لطبيب» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 750000,
+        "compareAt": 820000,
+        "amount": 785000,
+        "discount": 4.3
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "muhammad-calligraphy-wall-art",
+      "slug": "muhammad-calligraphy-wall-art",
+      "order": 14,
+      "name": {
+        "fa": "تابلوی نام حضرت محمد (ص)",
+        "en": "Muhammad Calligraphy Wall Art",
+        "ar": "لوحة خط اسم النبي محمد ﷺ"
+      },
+      "category": {
+        "fa": "لاین‌آرت",
+        "en": "Line Art",
+        "ar": "فن خطي"
+      },
+      "categoryKey": "line-art",
+      "summary": {
+        "fa": "«تابلوی نام حضرت محمد (ص)» از مجموعهٔ لاین‌آرت فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Muhammad Calligraphy Wall Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«لوحة خط اسم النبي محمد ﷺ» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 400000,
+        "compareAt": 550000,
+        "amount": 475000,
+        "discount": 13.6
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "butterfly-hair-clip",
+      "slug": "butterfly-hair-clip",
+      "order": 15,
+      "name": {
+        "fa": "کلیپس موی پروانه‌ای",
+        "en": "Butterfly Hair Clip",
+        "ar": "مشبك شعر على شكل فراشة"
+      },
+      "category": {
+        "fa": "اکسسوری",
+        "en": "Accessories",
+        "ar": "إكسسوارات"
+      },
+      "categoryKey": "accessories",
+      "summary": {
+        "fa": "«کلیپس موی پروانه‌ای» از مجموعهٔ اکسسوری فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Butterfly Hair Clip — a piece from the Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مشبك شعر على شكل فراشة» من مجموعة إكسسوارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 380000,
+        "compareAt": 450000,
+        "amount": 415000,
+        "discount": 7.8
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cat-kanzashi",
+      "slug": "cat-kanzashi",
+      "order": 16,
+      "name": {
+        "fa": "کانزاشی گربه",
+        "en": "Cat Kanzashi",
+        "ar": "زينة شعر كانزاشي بشكل قطة"
+      },
+      "category": {
+        "fa": "اکسسوری",
+        "en": "Accessories",
+        "ar": "إكسسوارات"
+      },
+      "categoryKey": "accessories",
+      "summary": {
+        "fa": "«کانزاشی گربه» از مجموعهٔ اکسسوری فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Cat Kanzashi — a piece from the Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«زينة شعر كانزاشي بشكل قطة» من مجموعة إكسسوارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 250000,
+        "compareAt": 320000,
+        "amount": 285000,
+        "discount": 10.9
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hajizadeh-figure",
+      "slug": "hajizadeh-figure",
+      "order": 17,
+      "name": {
+        "fa": "اکشن فیگور سردار حاجی‌زاده",
+        "en": "General Hajizadeh Figure",
+        "ar": "مجسم شخصية الفريق حاجي‌زاده"
+      },
+      "category": {
+        "fa": "فیگور",
+        "en": "Figures",
+        "ar": "مجسمات"
+      },
+      "categoryKey": "figures",
+      "summary": {
+        "fa": "«اکشن فیگور سردار حاجی‌زاده» از مجموعهٔ فیگور فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "General Hajizadeh Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم شخصية الفريق حاجي‌زاده» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "quote",
+        "min": null,
+        "compareAt": null,
+        "amount": null,
+        "discount": null
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "persian-pomegranate-lady",
+      "slug": "persian-pomegranate-lady",
+      "order": 18,
+      "name": {
+        "fa": "اکشن فیگور بانوی ایرانی با انار",
+        "en": "Persian Pomegranate Lady Figure",
+        "ar": "مجسم سيدة إيرانية مع رمانة"
+      },
+      "category": {
+        "fa": "فیگور",
+        "en": "Figures",
+        "ar": "مجسمات"
+      },
+      "categoryKey": "figures",
+      "summary": {
+        "fa": "«اکشن فیگور بانوی ایرانی با انار» از مجموعهٔ فیگور فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Persian Pomegranate Lady Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم سيدة إيرانية مع رمانة» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "quote",
+        "min": null,
+        "compareAt": null,
+        "amount": null,
+        "discount": null
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "no-face-figure",
+      "slug": "no-face-figure",
+      "order": 19,
+      "name": {
+        "fa": "اکشن فیگور نو‌فیس؛ شهر اشباح",
+        "en": "No-Face / Spirited Away Figure",
+        "ar": "مجسم نو-فيس من فيلم المخطوفة"
+      },
+      "category": {
+        "fa": "فیگور",
+        "en": "Figures",
+        "ar": "مجسمات"
+      },
+      "categoryKey": "figures",
+      "summary": {
+        "fa": "«اکشن فیگور نو‌فیس؛ شهر اشباح» از مجموعهٔ فیگور فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "No-Face / Spirited Away Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم نو-فيس من فيلم المخطوفة» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 500000,
+        "compareAt": 610000,
+        "amount": 555000,
+        "discount": 9
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "sophie-figure",
+      "slug": "sophie-figure",
+      "order": 20,
+      "name": {
+        "fa": "اکشن فیگور سوفی",
+        "en": "Sophie Figure",
+        "ar": "مجسم صوفي"
+      },
+      "category": {
+        "fa": "فیگور",
+        "en": "Figures",
+        "ar": "مجسمات"
+      },
+      "categoryKey": "figures",
+      "summary": {
+        "fa": "«اکشن فیگور سوفی» از مجموعهٔ فیگور فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Sophie Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم صوفي» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 500000,
+        "compareAt": 610000,
+        "amount": 555000,
+        "discount": 9
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "howl-figure",
+      "slug": "howl-figure",
+      "order": 21,
+      "name": {
+        "fa": "اکشن فیگور هاول",
+        "en": "Howl Figure",
+        "ar": "مجسم هاول"
+      },
+      "category": {
+        "fa": "فیگور",
+        "en": "Figures",
+        "ar": "مجسمات"
+      },
+      "categoryKey": "figures",
+      "summary": {
+        "fa": "«اکشن فیگور هاول» از مجموعهٔ فیگور فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Howl Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم هاول» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 500000,
+        "compareAt": 610000,
+        "amount": 555000,
+        "discount": 9
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "calcifer-keychain",
+      "slug": "calcifer-keychain",
+      "order": 22,
+      "name": {
+        "fa": "جاکلیدی کالسیفر",
+        "en": "Calcifer Keychain",
+        "ar": "ميدالية مفاتيح كالسيفر"
+      },
+      "category": {
+        "fa": "جاکلیدی",
+        "en": "Keychains",
+        "ar": "ميداليات مفاتيح"
+      },
+      "categoryKey": "keychains",
+      "summary": {
+        "fa": "«جاکلیدی کالسیفر» از مجموعهٔ جاکلیدی فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Calcifer Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«ميدالية مفاتيح كالسيفر» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 224000,
+        "compareAt": 343000,
+        "amount": 283500,
+        "discount": 17.3
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "itachi-figure",
+      "slug": "itachi-figure",
+      "order": 23,
+      "name": {
+        "fa": "اکشن فیگور ایتاچی",
+        "en": "Itachi Figure",
+        "ar": "مجسم إيتاتشي"
+      },
+      "category": {
+        "fa": "فیگور",
+        "en": "Figures",
+        "ar": "مجسمات"
+      },
+      "categoryKey": "figures",
+      "summary": {
+        "fa": "«اکشن فیگور ایتاچی» از مجموعهٔ فیگور فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Itachi Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم إيتاتشي» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 600000,
+        "compareAt": 800000,
+        "amount": 700000,
+        "discount": 12.5
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "rick-figure",
+      "slug": "rick-figure",
+      "order": 24,
+      "name": {
+        "fa": "اکشن فیگور ریک؛ Rick and Morty",
+        "en": "Rick Figure",
+        "ar": "مجسم ريك"
+      },
+      "category": {
+        "fa": "فیگور",
+        "en": "Figures",
+        "ar": "مجسمات"
+      },
+      "categoryKey": "figures",
+      "summary": {
+        "fa": "«اکشن فیگور ریک؛ Rick and Morty» از مجموعهٔ فیگور فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Rick Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم ريك» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 320000,
+        "compareAt": 400000,
+        "amount": 360000,
+        "discount": 10
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "fishing-cat-figure",
+      "slug": "fishing-cat-figure",
+      "order": 25,
+      "name": {
+        "fa": "اکشن فیگور گربه ماهیگیر",
+        "en": "Fishing Cat Figure",
+        "ar": "مجسم القط الصياد"
+      },
+      "category": {
+        "fa": "فیگور",
+        "en": "Figures",
+        "ar": "مجسمات"
+      },
+      "categoryKey": "figures",
+      "summary": {
+        "fa": "«اکشن فیگور گربه ماهیگیر» از مجموعهٔ فیگور فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Fishing Cat Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم القط الصياد» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 350000,
+        "compareAt": 400000,
+        "amount": 375000,
+        "discount": 6.2
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "panda-figure",
+      "slug": "panda-figure",
+      "order": 26,
+      "name": {
+        "fa": "اکشن فیگور پاندا",
+        "en": "Panda Figure",
+        "ar": "مجسم باندا"
+      },
+      "category": {
+        "fa": "فیگور",
+        "en": "Figures",
+        "ar": "مجسمات"
+      },
+      "categoryKey": "figures",
+      "summary": {
+        "fa": "«اکشن فیگور پاندا» از مجموعهٔ فیگور فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Panda Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجسم باندا» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 280000,
+        "compareAt": 350000,
+        "amount": 315000,
+        "discount": 10
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mushroom-frog-dashboard",
+      "slug": "mushroom-frog-dashboard",
+      "order": 27,
+      "name": {
+        "fa": "قورباغه قارچی داشبوردی",
+        "en": "Mushroom Frog Dashboard Decor",
+        "ar": "زينة لوحة القيادة – ضفدع الفطر"
+      },
+      "category": {
+        "fa": "دکور خودرو",
+        "en": "Car Décor",
+        "ar": "زينة السيارات"
+      },
+      "categoryKey": "car-decor",
+      "summary": {
+        "fa": "«قورباغه قارچی داشبوردی» از مجموعهٔ دکور خودرو فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Mushroom Frog Dashboard Decor — a piece from the Car Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«زينة لوحة القيادة – ضفدع الفطر» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 200000,
+        "compareAt": 230000,
+        "amount": 215000,
+        "discount": 6.5
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lazy-dog-dashboard",
+      "slug": "lazy-dog-dashboard",
+      "order": 28,
+      "name": {
+        "fa": "سگ لمیده / ولو داشبوردی",
+        "en": "Lazy / Lying Dog Dashboard Decor",
+        "ar": "زينة لوحة القيادة – كلب مستلقٍ"
+      },
+      "category": {
+        "fa": "دکور خودرو",
+        "en": "Car Décor",
+        "ar": "زينة السيارات"
+      },
+      "categoryKey": "car-decor",
+      "summary": {
+        "fa": "«سگ لمیده / ولو داشبوردی» از مجموعهٔ دکور خودرو فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Lazy / Lying Dog Dashboard Decor — a piece from the Car Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«زينة لوحة القيادة – كلب مستلقٍ» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 280000,
+        "compareAt": 320000,
+        "amount": 300000,
+        "discount": 6.2
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "chingis-photo-duck",
+      "slug": "chingis-photo-duck",
+      "order": 29,
+      "name": {
+        "fa": "اردک قاب‌عکس نگهدار؛ چنگیز",
+        "en": "Chingis Photo-Frame Duck",
+        "ar": "بطة تشينغيز الحاملة لإطار الصور"
+      },
+      "category": {
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
+      },
+      "categoryKey": "desk-decor",
+      "summary": {
+        "fa": "«اردک قاب‌عکس نگهدار؛ چنگیز» از مجموعهٔ دکور رومیزی فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Chingis Photo-Frame Duck — a piece from the Desk Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«بطة تشينغيز الحاملة لإطار الصور» من مجموعة ديكور مكتبي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 2700000,
+        "compareAt": 3000000,
+        "amount": 2850000,
+        "discount": 5
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "desk-duck-collection",
+      "slug": "desk-duck-collection",
+      "order": 30,
+      "name": {
+        "fa": "اردک‌های دکوراتیو رومیزی و خانگی",
+        "en": "Desk Duck Decor Collection",
+        "ar": "مجموعة بطات للزينة المنزلية والمكتبية"
+      },
+      "category": {
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
+      },
+      "categoryKey": "desk-decor",
+      "summary": {
+        "fa": "«اردک‌های دکوراتیو رومیزی و خانگی» از مجموعهٔ دکور رومیزی فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Desk Duck Decor Collection — a piece from the Desk Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مجموعة بطات للزينة المنزلية والمكتبية» من مجموعة ديكور مكتبي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 380000,
+        "compareAt": 440000,
+        "amount": 410000,
+        "discount": 6.8
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "dashboard-bunny",
+      "slug": "dashboard-bunny",
+      "order": 31,
+      "name": {
+        "fa": "خرگوش داشبوردی",
+        "en": "Dashboard Bunny",
+        "ar": "أرنب للوحة القيادة"
+      },
+      "category": {
+        "fa": "دکور خودرو",
+        "en": "Car Décor",
+        "ar": "زينة السيارات"
+      },
+      "categoryKey": "car-decor",
+      "summary": {
+        "fa": "«خرگوش داشبوردی» از مجموعهٔ دکور خودرو فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Dashboard Bunny — a piece from the Car Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«أرنب للوحة القيادة» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 250000,
+        "compareAt": 270000,
+        "amount": 260000,
+        "discount": 3.7
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "demonic-horn-sculpture",
+      "slug": "demonic-horn-sculpture",
+      "order": 32,
+      "name": {
+        "fa": "شاخ شیطانی سنگ مصنوعی",
+        "en": "Demonic Horn Sculpture",
+        "ar": "قرن شيطاني من الحجر الصناعي"
+      },
+      "category": {
+        "fa": "دکور سنگ مصنوعی",
+        "en": "Artificial-Stone Décor",
+        "ar": "ديكور من الحجر الصناعي"
+      },
+      "categoryKey": "artificial-stone-decor",
+      "summary": {
+        "fa": "«شاخ شیطانی سنگ مصنوعی» از مجموعهٔ دکور سنگ مصنوعی فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Demonic Horn Sculpture — a piece from the Artificial-Stone Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«قرن شيطاني من الحجر الصناعي» من مجموعة ديكور من الحجر الصناعي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 200000,
+        "compareAt": 300000,
+        "amount": 250000,
+        "discount": 16.7
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "sorting-hat",
+      "slug": "sorting-hat",
+      "order": 33,
+      "name": {
+        "fa": "کلاه گروه‌بندی هری پاتر",
+        "en": "Harry Potter Sorting Hat",
+        "ar": "قبعة التصنيف من هاري بوتر"
+      },
+      "category": {
+        "fa": "فیگور و دکور",
+        "en": "Figures & Décor",
+        "ar": "مجسمات وديكور"
+      },
+      "categoryKey": "figures-and-decor",
+      "summary": {
+        "fa": "«کلاه گروه‌بندی هری پاتر» از مجموعهٔ فیگور و دکور فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Harry Potter Sorting Hat — a piece from the Figures & Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«قبعة التصنيف من هاري بوتر» من مجموعة مجسمات وديكور في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 210000,
+        "compareAt": 250000,
+        "amount": 230000,
+        "discount": 8
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "angel-wings-phone-holder",
+      "slug": "angel-wings-phone-holder",
+      "order": 34,
+      "name": {
+        "fa": "هولدر موبایل بال فرشته",
+        "en": "Angel Wings Phone Holder",
+        "ar": "حامل هاتف بأجنحة ملائكية"
+      },
+      "category": {
+        "fa": "هولدر موبایل",
+        "en": "Phone Stands",
+        "ar": "حوامل الهواتف"
+      },
+      "categoryKey": "phone-stands",
+      "summary": {
+        "fa": "«هولدر موبایل بال فرشته» از مجموعهٔ هولدر موبایل فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Angel Wings Phone Holder — a piece from the Phone Stands collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«حامل هاتف بأجنحة ملائكية» من مجموعة حوامل الهواتف في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 1000000,
+        "compareAt": 1200000,
+        "amount": 1100000,
+        "discount": 8.3
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "rotating-phone-stand",
+      "slug": "rotating-phone-stand",
+      "order": 35,
+      "name": {
+        "fa": "استند موبایل چرخنده",
+        "en": "Rotating Phone Stand",
+        "ar": "حامل هاتف دوّار"
+      },
+      "category": {
+        "fa": "هولدر موبایل",
+        "en": "Phone Stands",
+        "ar": "حوامل الهواتف"
+      },
+      "categoryKey": "phone-stands",
+      "summary": {
+        "fa": "«استند موبایل چرخنده» از مجموعهٔ هولدر موبایل فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Rotating Phone Stand — a piece from the Phone Stands collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«حامل هاتف دوّار» من مجموعة حوامل الهواتف في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 2800000,
+        "compareAt": 3100000,
+        "amount": 2950000,
+        "discount": 4.8
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "skull-eyeglasses-holder",
+      "slug": "skull-eyeglasses-holder",
+      "order": 36,
+      "name": {
+        "fa": "جای عینکی طرح جمجمه",
+        "en": "Skull Eyeglasses Holder",
+        "ar": "حامل نظارات بتصميم جمجمة"
+      },
+      "category": {
+        "fa": "نظم‌دهنده",
+        "en": "Organizers",
+        "ar": "منظمات"
+      },
+      "categoryKey": "organizers",
+      "summary": {
+        "fa": "«جای عینکی طرح جمجمه» از مجموعهٔ نظم‌دهنده فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Skull Eyeglasses Holder — a piece from the Organizers collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«حامل نظارات بتصميم جمجمة» من مجموعة منظمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 2700000,
+        "compareAt": 3000000,
+        "amount": 2850000,
+        "discount": 5
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "skull-coaster",
+      "slug": "skull-coaster",
+      "order": 37,
+      "name": {
+        "fa": "زیرلیوانی طرح جمجمه",
+        "en": "Skull Coaster",
+        "ar": "قاعدة أكواب بتصميم جمجمة"
+      },
+      "category": {
+        "fa": "لوازم میز",
+        "en": "Desk Accessories",
+        "ar": "مستلزمات المكتب"
+      },
+      "categoryKey": "desk-accessories",
+      "summary": {
+        "fa": "«زیرلیوانی طرح جمجمه» از مجموعهٔ لوازم میز فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Skull Coaster — a piece from the Desk Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«قاعدة أكواب بتصميم جمجمة» من مجموعة مستلزمات المكتب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 700000,
+        "compareAt": 750000,
+        "amount": 725000,
+        "discount": 3.3
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "wall-coat-hook",
+      "slug": "wall-coat-hook",
+      "order": 38,
+      "name": {
+        "fa": "آویز دیواری لباس؛ چسبی و پیچی",
+        "en": "Wall-Mounted Coat Hook",
+        "ar": "علاقة ملابس جدارية لاصقة أو بمسامير"
+      },
+      "category": {
+        "fa": "نظم‌دهنده",
+        "en": "Organizers",
+        "ar": "منظمات"
+      },
+      "categoryKey": "organizers",
+      "summary": {
+        "fa": "«آویز دیواری لباس؛ چسبی و پیچی» از مجموعهٔ نظم‌دهنده فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Wall-Mounted Coat Hook — a piece from the Organizers collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«علاقة ملابس جدارية لاصقة أو بمسامير» من مجموعة منظمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 500000,
+        "compareAt": 550000,
+        "amount": 525000,
+        "discount": 4.5
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hollyland-lark-m2-cover",
+      "slug": "hollyland-lark-m2-cover",
+      "order": 39,
+      "name": {
+        "fa": "کاور میکروفون Hollyland Lark M2",
+        "en": "Hollyland Lark M2 Microphone Cover",
+        "ar": "غطاء ميكروفون Hollyland Lark M2"
+      },
+      "category": {
+        "fa": "اکسسوری صوتی",
+        "en": "Audio Accessories",
+        "ar": "إكسسوارات صوتية"
+      },
+      "categoryKey": "audio-accessories",
+      "summary": {
+        "fa": "«کاور میکروفون Hollyland Lark M2» از مجموعهٔ اکسسوری صوتی فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Hollyland Lark M2 Microphone Cover — a piece from the Audio Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«غطاء ميكروفون Hollyland Lark M2» من مجموعة إكسسوارات صوتية في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 1800000,
+        "compareAt": 2300000,
+        "amount": 2050000,
+        "discount": 10.9
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "multifunction-clipboard",
+      "slug": "multifunction-clipboard",
+      "order": 40,
+      "name": {
+        "fa": "تخته‌شاسی چندمنظوره سفارشی با هولدر موبایل و خودکار",
+        "en": "Custom Multifunction Clipboard",
+        "ar": "لوح كتابة متعدد الوظائف حسب الطلب"
+      },
+      "category": {
+        "fa": "لوازم اداری",
+        "en": "Office Accessories",
+        "ar": "مستلزمات مكتبية"
+      },
+      "categoryKey": "office-accessories",
+      "summary": {
+        "fa": "«تخته‌شاسی چندمنظوره سفارشی با هولدر موبایل و خودکار» از مجموعهٔ لوازم اداری فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Custom Multifunction Clipboard — a piece from the Office Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«لوح كتابة متعدد الوظائف حسب الطلب» من مجموعة مستلزمات مكتبية في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "quote",
+        "min": null,
+        "compareAt": null,
+        "amount": null,
+        "discount": null
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "artificial-stone-owl-plaque",
+      "slug": "artificial-stone-owl-plaque",
+      "order": 41,
+      "name": {
+        "fa": "جغد دیواری سنگ مصنوعی بدون لامپ",
+        "en": "Artificial-Stone Wall Plaque – Owl",
+        "ar": "لوحة بومة جدارية من الحجر الصناعي دون إضاءة"
+      },
+      "category": {
+        "fa": "دکور دیواری",
+        "en": "Wall Décor",
+        "ar": "ديكور جداري"
+      },
+      "categoryKey": "wall-decor",
+      "summary": {
+        "fa": "«جغد دیواری سنگ مصنوعی بدون لامپ» از مجموعهٔ دکور دیواری فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Artificial-Stone Wall Plaque – Owl — a piece from the Wall Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«لوحة بومة جدارية من الحجر الصناعي دون إضاءة» من مجموعة ديكور جداري في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 2000000,
+        "compareAt": 2200000,
+        "amount": 2100000,
+        "discount": 4.5
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "g-class-keychain",
+      "slug": "g-class-keychain",
+      "order": 42,
+      "name": {
+        "fa": "جاکلیدی مرسدس بنز G-Class",
+        "en": "Mercedes-Benz G-Class Keychain",
+        "ar": "ميدالية مفاتيح مرسيدس G-Class"
+      },
+      "category": {
+        "fa": "جاکلیدی",
+        "en": "Keychains",
+        "ar": "ميداليات مفاتيح"
+      },
+      "categoryKey": "keychains",
+      "summary": {
+        "fa": "«جاکلیدی مرسدس بنز G-Class» از مجموعهٔ جاکلیدی فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Mercedes-Benz G-Class Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«ميدالية مفاتيح مرسيدس G-Class» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 700000,
+        "compareAt": 800000,
+        "amount": 750000,
+        "discount": 6.2
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "toothless-keychain",
+      "slug": "toothless-keychain",
+      "order": 43,
+      "name": {
+        "fa": "جاکلیدی بی‌دندون؛ سفید و مشکی",
+        "en": "Toothless Keychain",
+        "ar": "ميدالية مفاتيح توثلس – أبيض وأسود"
+      },
+      "category": {
+        "fa": "جاکلیدی",
+        "en": "Keychains",
+        "ar": "ميداليات مفاتيح"
+      },
+      "categoryKey": "keychains",
+      "summary": {
+        "fa": "«جاکلیدی بی‌دندون؛ سفید و مشکی» از مجموعهٔ جاکلیدی فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Toothless Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«ميدالية مفاتيح توثلس – أبيض وأسود» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 230000,
+        "compareAt": 270000,
+        "amount": 250000,
+        "discount": 7.4
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "shrimp-cat-keychain",
+      "slug": "shrimp-cat-keychain",
+      "order": 44,
+      "name": {
+        "fa": "جاکلیدی گربه میگویی",
+        "en": "Shrimp Cat Keychain",
+        "ar": "ميدالية مفاتيح قط الروبيان"
+      },
+      "category": {
+        "fa": "جاکلیدی",
+        "en": "Keychains",
+        "ar": "ميداليات مفاتيح"
+      },
+      "categoryKey": "keychains",
+      "summary": {
+        "fa": "«جاکلیدی گربه میگویی» از مجموعهٔ جاکلیدی فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Shrimp Cat Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«ميدالية مفاتيح قط الروبيان» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 224000,
+        "compareAt": 343000,
+        "amount": 283500,
+        "discount": 17.3
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hirono-keychain",
+      "slug": "hirono-keychain",
+      "order": 45,
+      "name": {
+        "fa": "جاکلیدی هیرونو",
+        "en": "Hirono Keychain",
+        "ar": "ميدالية مفاتيح هيرونو"
+      },
+      "category": {
+        "fa": "جاکلیدی",
+        "en": "Keychains",
+        "ar": "ميداليات مفاتيح"
+      },
+      "categoryKey": "keychains",
+      "summary": {
+        "fa": "«جاکلیدی هیرونو» از مجموعهٔ جاکلیدی فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Hirono Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«ميدالية مفاتيح هيرونو» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 224000,
+        "compareAt": 343000,
+        "amount": 283500,
+        "discount": 17.3
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "minato-kunai",
+      "slug": "minato-kunai",
+      "order": 46,
+      "name": {
+        "fa": "کونای میناتو",
+        "en": "Minato Kunai",
+        "ar": "كوناي ميناتو"
+      },
+      "category": {
+        "fa": "اکسسوری انیمه",
+        "en": "Anime Accessories",
+        "ar": "إكسسوارات الأنمي"
+      },
+      "categoryKey": "anime-accessories",
+      "summary": {
+        "fa": "«کونای میناتو» از مجموعهٔ اکسسوری انیمه فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Minato Kunai — a piece from the Anime Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«كوناي ميناتو» من مجموعة إكسسوارات الأنمي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 600000,
+        "compareAt": 700000,
+        "amount": 650000,
+        "discount": 7.1
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ninja-kunai",
+      "slug": "ninja-kunai",
+      "order": 47,
+      "name": {
+        "fa": "کونای ساده",
+        "en": "Ninja Kunai",
+        "ar": "كوناي نينجا"
+      },
+      "category": {
+        "fa": "اکسسوری انیمه",
+        "en": "Anime Accessories",
+        "ar": "إكسسوارات الأنمي"
+      },
+      "categoryKey": "anime-accessories",
+      "summary": {
+        "fa": "«کونای ساده» از مجموعهٔ اکسسوری انیمه فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Ninja Kunai — a piece from the Anime Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«كوناي نينجا» من مجموعة إكسسوارات الأنمي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 600000,
+        "compareAt": 700000,
+        "amount": 650000,
+        "discount": 7.1
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "call-of-duty-wall-art",
+      "slug": "call-of-duty-wall-art",
+      "order": 48,
+      "name": {
+        "fa": "تابلوی Call of Duty",
+        "en": "Call of Duty Wall Art",
+        "ar": "لوحة Call of Duty"
+      },
+      "category": {
+        "fa": "تابلو گیمینگ",
+        "en": "Gaming Wall Art",
+        "ar": "لوحات الألعاب"
+      },
+      "categoryKey": "gaming-wall-art",
+      "summary": {
+        "fa": "«تابلوی Call of Duty» از مجموعهٔ تابلو گیمینگ فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Call of Duty Wall Art — a piece from the Gaming Wall Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«لوحة Call of Duty» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 400000,
+        "compareAt": 500000,
+        "amount": 450000,
+        "discount": 10
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "counter-strike-wall-art",
+      "slug": "counter-strike-wall-art",
+      "order": 49,
+      "name": {
+        "fa": "تابلوی Counter-Strike",
+        "en": "Counter-Strike Wall Art",
+        "ar": "لوحة Counter-Strike"
+      },
+      "category": {
+        "fa": "تابلو گیمینگ",
+        "en": "Gaming Wall Art",
+        "ar": "لوحات الألعاب"
+      },
+      "categoryKey": "gaming-wall-art",
+      "summary": {
+        "fa": "«تابلوی Counter-Strike» از مجموعهٔ تابلو گیمینگ فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Counter-Strike Wall Art — a piece from the Gaming Wall Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«لوحة Counter-Strike» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 400000,
+        "compareAt": 500000,
+        "amount": 450000,
+        "discount": 10
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "gta-wall-art",
+      "slug": "gta-wall-art",
+      "order": 50,
+      "name": {
+        "fa": "تابلوی GTA",
+        "en": "GTA Wall Art",
+        "ar": "لوحة GTA"
+      },
+      "category": {
+        "fa": "تابلو گیمینگ",
+        "en": "Gaming Wall Art",
+        "ar": "لوحات الألعاب"
+      },
+      "categoryKey": "gaming-wall-art",
+      "summary": {
+        "fa": "«تابلوی GTA» از مجموعهٔ تابلو گیمینگ فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "GTA Wall Art — a piece from the Gaming Wall Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«لوحة GTA» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 400000,
+        "compareAt": 500000,
+        "amount": 450000,
+        "discount": 10
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    },
+    {
+      "id": "touch-switch-partner",
+      "slug": "touch-switch-partner",
+      "order": 51,
+      "name": {
+        "fa": "کلید لمسی؛ محصول همکار",
+        "en": "Touch Switch – Partner Product",
+        "ar": "مفتاح لمس – منتج شريك"
+      },
+      "category": {
+        "fa": "محصول همکار",
+        "en": "Partner Products",
+        "ar": "منتجات الشركاء"
+      },
+      "categoryKey": "partner-products",
+      "summary": {
+        "fa": "«کلید لمسی؛ محصول همکار» از مجموعهٔ محصول همکار فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "en": "Touch Switch – Partner Product — a piece from the Partner Products collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
+        "ar": "«مفتاح لمس – منتج شريك» من مجموعة منتجات الشركاء في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
+      },
+      "price": {
+        "status": "priced",
+        "min": 2700000,
+        "compareAt": 3100000,
+        "amount": 2900000,
+        "discount": 6.5
+      },
+      "availability": "made-to-order",
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "featured": false
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+/* ==========================================================================
+   RAVAND FabLab — build static product pages
+   Usage: node fablab/tools/build-products.js
+   Reads assets/data/products.json and writes one page per product to
+   fablab/store/products/{slug}/index.html.
+   ========================================================================== */
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const { shell, escapeHtml, jsonLd } = require('./layout');
+
+const ROOT = path.resolve(__dirname, '..');
+const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'products.json'), 'utf8'));
+const products = data.products || [];
+const page = shell({ prefix: '../../../', storeHref: '../../' });
+
+const faNumber = new Intl.NumberFormat('fa-IR', { maximumFractionDigits: 1 });
+
+function faPrice(value) {
+  return faNumber.format(value) + ' تومان';
+}
+
+function staticArt(product, className) {
+  const index = String(product.order).padStart(2, '0');
+  const latin = (product.category.en || '').toUpperCase();
+  const letter = (product.name.en || product.slug || 'R').trim().charAt(0).toUpperCase();
+  const motif = product.order % 4;
+  return '' +
+    '<div class="product-art' + (className ? ' ' + className : '') + '" data-motif="' + motif + '" aria-hidden="true">' +
+      '<span class="product-art__grid"></span>' +
+      '<span class="product-art__index">' + escapeHtml(index) + '</span>' +
+      '<span class="product-art__letter">' + escapeHtml(letter) + '</span>' +
+      '<svg class="product-art__lines" viewBox="0 0 400 500" preserveAspectRatio="none">' +
+        '<circle cx="200" cy="250" r="142" />' +
+        '<ellipse cx="200" cy="250" rx="186" ry="62" transform="rotate(-28 200 250)" />' +
+        '<path d="M-30 382C84 318 152 436 264 372s122-86 184-28" />' +
+        '<path d="M-20 438C96 380 168 480 286 418s108-64 158-18" />' +
+      '</svg>' +
+      '<span class="product-art__category" dir="ltr">' + escapeHtml(latin) + '</span>' +
+    '</div>';
+}
+
+function staticPrice(product) {
+  const p = product.price || {};
+  if (p.status === 'quote' || p.amount == null) {
+    return '<span class="price price--pending">در حال تعیین قیمت</span>' +
+      '<span class="price__note">جهت استعلام قیمت تماس بگیرید</span>';
+  }
+  const compare = p.compareAt && p.compareAt > p.amount
+    ? '<span class="price__compare">' + faPrice(p.compareAt) + '</span>'
+    : '';
+  const discount = p.discount
+    ? '<span class="price__discount">' + faNumber.format(p.discount) + '٪ تخفیف</span>'
+    : '';
+  return '<span class="price">' + faPrice(p.amount) + '</span>' + compare + discount;
+}
+
+function offer(product, url) {
+  const p = product.price || {};
+  if (p.status === 'quote' || p.amount == null) return null;
+  return {
+    '@type': 'Offer',
+    url,
+    priceCurrency: 'IRR',
+    price: p.amount * 10,
+    availability: 'https://schema.org/PreOrder'
+  };
+}
+
+function build(product) {
+  const url = 'https://tpe-co.ir/fablab/store/products/' + product.slug + '/';
+  const name = product.name.fa;
+  const summary = product.summary.fa;
+  const category = product.category.fa;
+  const quoteText = 'سلام، دربارهٔ قیمت و موجودی «' + name + '» سؤال دارم.';
+  const inquiry = 'https://wa.me/989226704205?text=' + encodeURIComponent(quoteText);
+  const files = product.images && product.images.length ? product.images : ['1.png'];
+  const image = '../../../assets/images/products/' + product.slug + '/' + files[0];
+  const productSchema = {
+    '@type': 'Product',
+    '@id': url + '#product',
+    name,
+    sku: product.id,
+    category,
+    description: summary,
+    url,
+    brand: { '@type': 'Brand', name: 'RAVAND' },
+    offers: offer(product, url) || undefined
+  };
+  if (!productSchema.offers) delete productSchema.offers;
+
+  const structured = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      productSchema,
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'روند', item: 'https://tpe-co.ir/fablab/' },
+          { '@type': 'ListItem', position: 2, name: 'فروشگاه', item: 'https://tpe-co.ir/fablab/store/' },
+          { '@type': 'ListItem', position: 3, name: category, item: 'https://tpe-co.ir/fablab/store/?cat=' + encodeURIComponent(product.categoryKey) },
+          { '@type': 'ListItem', position: 4, name, item: url }
+        ]
+      }
+    ]
+  };
+
+  return `<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <title>${escapeHtml(name)} | فروشگاه روند</title>
+  <meta name="description" content="${escapeHtml(summary)}">
+  <meta name="author" content="RAVAND FabLab — Tosee Pardazan Electronic Fidar Pars Ravis">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#164D3B">
+
+  <link rel="canonical" href="${url}">
+  <link rel="alternate" hreflang="fa" href="${url}">
+  <link rel="alternate" hreflang="en" href="${url}?lang=en">
+  <link rel="alternate" hreflang="ar" href="${url}?lang=ar">
+  <link rel="alternate" hreflang="x-default" href="${url}">
+
+  <meta property="og:type" content="product">
+  <meta property="og:site_name" content="RAVAND FabLab">
+  <meta property="og:title" content="${escapeHtml(name)}">
+  <meta property="og:description" content="${escapeHtml(summary)}">
+  <meta property="og:url" content="${url}">
+  <meta property="og:image" content="https://tpe-co.ir/fablab/assets/brand/ravand-logo.png">
+  <meta property="og:locale" content="fa_IR">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="${escapeHtml(name)}">
+  <meta name="twitter:description" content="${escapeHtml(summary)}">
+  <meta name="twitter:image" content="https://tpe-co.ir/fablab/assets/brand/ravand-logo.png">
+
+  <link rel="icon" href="../../../assets/brand/favicon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="../../../assets/brand/apple-touch-icon.png">
+  <link rel="preload" href="../../../assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../../assets/fonts/noto-nastaliq-urdu-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../assets/css/fonts.css">
+  <link rel="stylesheet" href="../../../assets/css/ravand.css">
+  <link rel="stylesheet" href="../../../assets/css/store.css">
+
+  <script type="application/ld+json">
+${jsonLd(structured)}
+  </script>
+</head>
+
+<body data-product-slug="${escapeHtml(product.slug)}">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">رفتن به محتوای اصلی</a>
+
+  ${page.sprite}
+
+  ${page.header}
+
+  ${page.menu}
+
+  <main id="main" class="product-page">
+    <div class="shell">
+      <nav class="breadcrumb" aria-label="مسیر صفحه">
+        <a href="../../../" data-i18n="product.home">آغاز</a>
+        <span class="breadcrumb__sep" aria-hidden="true">/</span>
+        <a href="../../" data-i18n="product.storeCrumb">فروشگاه</a>
+        <span class="breadcrumb__sep" aria-hidden="true">/</span>
+        <a href="../../?cat=${encodeURIComponent(product.categoryKey)}" data-product-breadcrumb-cat>${escapeHtml(category)}</a>
+        <span class="breadcrumb__sep" aria-hidden="true">/</span>
+        <span aria-current="page" data-product-breadcrumb-name>${escapeHtml(name)}</span>
+      </nav>
+
+      <div data-product-page>
+        <div class="product">
+          <div class="product__media">
+            <div class="product-gallery" role="group" aria-label="تصاویر محصول" data-i18n-aria-label="product.gallery">
+              <div class="product-gallery__main" data-gallery-main>
+                <figure class="product-gallery__frame is-active" data-frame="0">
+                  ${staticArt(product, 'product-art--hero')}
+                  <img src="${escapeHtml(image)}" alt="${escapeHtml(name)}" loading="eager" decoding="async" data-catalog-image>
+                  <span class="product-gallery__frame-no" dir="ltr">01</span>
+                </figure>
+              </div>
+              <div class="product-gallery__thumbs" data-gallery-thumbs>
+                <button class="product-gallery__thumb is-active" type="button" data-thumb="0" aria-pressed="true">
+                  <span class="sr-only">تصاویر محصول </span>
+                  ${staticArt(product, 'product-art--thumb')}
+                  <img src="${escapeHtml(image)}" alt="" loading="lazy" data-catalog-image>
+                  <span class="product-gallery__thumb-no" dir="ltr">01</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product__info">
+            <p class="product__cat" data-product-cat>${escapeHtml(category)}</p>
+            <h1 class="product__title display" data-product-name>${escapeHtml(name)}</h1>
+            <p class="product__summary" data-product-summary>${escapeHtml(summary)}</p>
+
+            <div class="product__pricebox" data-product-price>${staticPrice(product)}</div>
+
+            <dl class="product__meta">
+              <div>
+                <dt data-i18n="product.availability">موجودی</dt>
+                <dd data-product-availability>سفارشی‌سازی و ساخت</dd>
+              </div>
+              <div>
+                <dt data-i18n="product.category">دسته‌بندی</dt>
+                <dd data-product-category>${escapeHtml(category)}</dd>
+              </div>
+              <div>
+                <dt data-i18n="product.sku">شناسه</dt>
+                <dd dir="ltr" data-product-sku>${escapeHtml(product.id)}</dd>
+              </div>
+            </dl>
+
+            <div class="product__buy">
+              <div class="qty qty--large" role="group" aria-label="تعداد" data-i18n-aria-label="product.qty">
+                <button class="qty__btn" type="button" data-product-qty-dec aria-label="کم کردن تعداد">−</button>
+                <span class="qty__value" data-product-qty>۱</span>
+                <button class="qty__btn" type="button" data-product-qty-inc aria-label="افزودن تعداد">+</button>
+              </div>
+              <button class="btn btn--primary" type="button" data-product-add="${escapeHtml(product.id)}">
+                <span data-i18n="product.addToCart">افزودن به درخواست</span>
+                <svg aria-hidden="true"><use href="#icon-bag"></use></svg>
+              </button>
+            </div>
+
+            <div class="product__actions">
+              <a class="btn btn--ghost" data-product-inquiry href="${escapeHtml(inquiry)}" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                <span data-i18n="product.inquiryWhatsApp">استعلام در واتساپ</span>
+              </a>
+              <button class="btn btn--ghost" type="button" data-share>
+                <svg aria-hidden="true"><use href="#icon-copy"></use></svg>
+                <span data-i18n="product.share">اشتراک‌گذاری محصول</span>
+              </button>
+            </div>
+
+            <p class="product__note" data-i18n="product.madeToOrderNote">این محصول به‌صورت سفارشی ساخته می‌شود؛ جزئیات و زمان آماده‌سازی پس از تأیید درخواست اعلام می‌شود.</p>
+          </div>
+        </div>
+
+        <section class="product-story">
+          <div>
+            <p class="product-story__label" dir="ltr">RAVAND · STORY</p>
+            <h2 data-product-story-title data-i18n="product.story">داستان طراحی</h2>
+          </div>
+          <div>
+            <p data-product-story-text>${escapeHtml(summary)}</p>
+            <p class="product-story__note" data-product-story-note>برای استعلام قیمت، موجودی یا سفارش تعدادی، از دکمهٔ واتساپ بالا استفاده کنید.</p>
+          </div>
+        </section>
+
+        <section class="product-related">
+          <div class="product-related__head">
+            <h2 data-i18n="product.related">محصولات مرتبط</h2>
+            <a href="../../" data-i18n="product.viewStore">مشاهدهٔ همهٔ محصولات</a>
+          </div>
+          <div class="product-grid" data-product-related></div>
+        </section>
+      </div>
+
+      <div class="product-missing" data-product-missing hidden>
+        <h1 data-i18n="product.notFound">محصول پیدا نشد</h1>
+        <p data-i18n="product.notFoundText">ممکن است این محصول جابه‌جا شده باشد. به فروشگاه بازگردید.</p>
+        <a class="btn btn--primary" href="../../" data-i18n="product.backToStore">بازگشت به فروشگاه</a>
+      </div>
+    </div>
+  </main>
+
+  ${page.footer}
+
+  ${page.drawer}
+
+  <p id="a11y-status" class="sr-only" aria-live="polite"></p>
+
+  <script src="../../../assets/js/config.js"></script>
+  <script src="../../../assets/js/i18n.js"></script>
+  <script src="../../../assets/js/app.js"></script>
+  <script src="../../../assets/js/catalog.js"></script>
+  <script src="../../../assets/js/product.js"></script>
+</body>
+</html>
+`;
+}
+
+const outRoot = path.join(ROOT, 'store', 'products');
+fs.mkdirSync(outRoot, { recursive: true });
+
+products.forEach((product) => {
+  const dir = path.join(outRoot, product.slug);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), build(product), 'utf8');
+});
+
+console.log('Wrote ' + products.length + ' product pages to ' + outRoot);

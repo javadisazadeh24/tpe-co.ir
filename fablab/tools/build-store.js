@@ -1,0 +1,267 @@
+/* ==========================================================================
+   RAVAND FabLab — build the store page
+   Usage: node fablab/tools/build-store.js
+   Reads fablab/index.html for the shell and products.json for the ItemList,
+   then writes fablab/store/index.html.
+   ========================================================================== */
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const { shell, escapeHtml, jsonLd } = require('./layout');
+
+const ROOT = path.resolve(__dirname, '..');
+const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'products.json'), 'utf8'));
+const products = data.products || [];
+const page = shell({ prefix: '../', storeHref: './' });
+
+const itemList = products.map((product, index) => ({
+  '@type': 'ListItem',
+  position: index + 1,
+  url: 'https://tpe-co.ir/fablab/store/products/' + product.slug + '/',
+  name: product.name.fa
+}));
+
+const structured = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      '@id': 'https://tpe-co.ir/fablab/store/#page',
+      url: 'https://tpe-co.ir/fablab/store/',
+      name: 'فروشگاه روند',
+      description: 'محصولات هنری و کاربردی فب‌لب صنایع خلاق روند.',
+      isPartOf: { '@id': 'https://tpe-co.ir/fablab/#website' },
+      inLanguage: ['fa', 'en', 'ar'],
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: products.length,
+        itemListElement: itemList
+      }
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'روند', item: 'https://tpe-co.ir/fablab/' },
+        { '@type': 'ListItem', position: 2, name: 'فروشگاه', item: 'https://tpe-co.ir/fablab/store/' }
+      ]
+    }
+  ]
+};
+
+const html = `<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <title>فروشگاه روند | اشیائی که روند دارند</title>
+  <meta name="description" content="فروشگاه فب‌لب صنایع خلاق روند؛ محصولات هنری و کاربردی با قیمت، موجودی و امکان ثبت درخواست. ثبت درخواست، سفارش نهایی نیست.">
+  <meta name="author" content="RAVAND FabLab — Tosee Pardazan Electronic Fidar Pars Ravis">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#164D3B">
+
+  <link rel="canonical" href="https://tpe-co.ir/fablab/store/">
+  <link rel="alternate" hreflang="fa" href="https://tpe-co.ir/fablab/store/">
+  <link rel="alternate" hreflang="en" href="https://tpe-co.ir/fablab/store/?lang=en">
+  <link rel="alternate" hreflang="ar" href="https://tpe-co.ir/fablab/store/?lang=ar">
+  <link rel="alternate" hreflang="x-default" href="https://tpe-co.ir/fablab/store/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RAVAND FabLab">
+  <meta property="og:title" content="فروشگاه روند | اشیائی که روند دارند">
+  <meta property="og:description" content="محصولات هنری و کاربردی روند؛ قیمت، موجودی و ثبت درخواست.">
+  <meta property="og:url" content="https://tpe-co.ir/fablab/store/">
+  <meta property="og:image" content="https://tpe-co.ir/fablab/assets/images/projects/taftan-trophy.jpg">
+  <meta property="og:locale" content="fa_IR">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="فروشگاه روند">
+  <meta name="twitter:description" content="محصولات هنری و کاربردی روند؛ قیمت، موجودی و ثبت درخواست.">
+  <meta name="twitter:image" content="https://tpe-co.ir/fablab/assets/images/projects/taftan-trophy.jpg">
+
+  <link rel="icon" href="../assets/brand/favicon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/noto-nastaliq-urdu-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/ravand.css">
+  <link rel="stylesheet" href="../assets/css/store.css">
+
+  <script type="application/ld+json">
+${jsonLd(structured)}
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">رفتن به محتوای اصلی</a>
+
+  ${page.sprite}
+
+  ${page.header}
+
+  ${page.menu}
+
+  <main id="main">
+    <section class="store-hero" id="top">
+      <div class="store-hero__grid" aria-hidden="true"></div>
+      <svg class="store-hero__waves" viewBox="0 0 1200 620" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-60 430C130 330 240 500 420 430s250-190 430-110 220 190 400 120"/>
+        <path d="M-40 500C160 390 280 560 470 490s250-170 420-100 220 170 380 110"/>
+        <path d="M-50 560C150 460 300 610 500 550s240-140 400-90 200 150 370 90"/>
+      </svg>
+
+      <div class="shell store-hero__inner">
+        <div class="store-hero__copy">
+          <p class="store-hero__eyebrow">
+            <span data-i18n="store.label">فروشگاه</span>
+            <span class="store-hero__dot" aria-hidden="true"></span>
+            <span dir="ltr">RAVAND STORE</span>
+          </p>
+          <h1 class="store-hero__title display" data-i18n="store.title">اشیائی که روند دارند</h1>
+          <p class="store-hero__lead" data-i18n="store.pageLead">اشیائی که روند دارند؛ محصولات هنری و کاربردی روند با قیمت، موجودی و صفحهٔ مستقل.</p>
+          <div class="store-hero__actions">
+            <a class="btn btn--primary" href="#catalogue">
+              <span data-i18n="store.heroCta">دیدن محصولات</span>
+              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </a>
+            <a class="btn btn--ghost" href="../#contact">
+              <span data-i18n="nav.contact">تماس</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="store-hero__side">
+          <dl class="store-hero__stats">
+            <div>
+              <dt data-i18n="store.statProducts">محصول</dt>
+              <dd data-store-stat-products>${products.length}</dd>
+            </div>
+            <div>
+              <dt data-i18n="store.statCategories">دسته‌بندی</dt>
+              <dd data-store-stat-categories>—</dd>
+            </div>
+          </dl>
+          <p class="store-hero__note" data-i18n="store.priceNote">قیمت‌ها به تومان است. ثبت درخواست به معنای خرید نهایی نیست؛ همکاران روند برای تأیید با شما تماس می‌گیرند.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-catalogue" id="catalogue">
+      <div class="shell">
+        <div class="store-catalogue__head">
+          <div>
+            <p class="section-label">
+              <span class="section-label__index" dir="ltr">01</span>
+              <span data-i18n="store.catalogueLabel">فهرست فروشگاه</span>
+              <span class="section-label__line" aria-hidden="true"></span>
+            </p>
+            <h2 class="store-catalogue__title display" data-i18n="store.catalogueTitle">از تندیس تا جاکلیدی</h2>
+          </div>
+          <p class="store-catalogue__aside" data-i18n="store.lead">گزیده‌ای از محصولات هنری و کاربردی روند؛ هر محصول، یک صفحهٔ مستقل و یک داستان.</p>
+        </div>
+
+        <div class="store-tools">
+          <div class="store-search">
+            <label class="sr-only" for="store-search" data-i18n="store.searchLabel">جست‌وجو</label>
+            <svg class="store-search__icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+            <input id="store-search" type="search" data-store-search autocomplete="off"
+              placeholder="جست‌وجوی محصول…" data-i18n-placeholder="store.searchPlaceholder">
+            <button class="store-search__clear" type="button" data-store-search-clear hidden
+              aria-label="پاک کردن جست‌وجو" data-i18n-aria-label="store.clearSearch">
+              <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+            </button>
+          </div>
+
+          <div class="store-sort">
+            <label for="store-sort" data-i18n="store.sortLabel">مرتب‌سازی</label>
+            <div class="store-sort__field">
+              <select id="store-sort" data-store-sort>
+                <option value="featured" data-i18n="store.sortFeatured">گزیده</option>
+                <option value="newest" data-i18n="store.sortNewest">تازه‌ترین</option>
+                <option value="price-asc" data-i18n="store.sortPriceAsc">ارزان‌ترین</option>
+                <option value="price-desc" data-i18n="store.sortPriceDesc">گران‌ترین</option>
+                <option value="discount" data-i18n="store.sortDiscount">بیشترین تخفیف</option>
+                <option value="name" data-i18n="store.sortName">نام</option>
+              </select>
+              <svg aria-hidden="true"><use href="#icon-chevron"></use></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="store-cats" data-store-categories role="group" aria-label="دسته‌بندی" data-i18n-aria-label="store.filterLabel"></div>
+
+        <div class="store-results-meta">
+          <p class="store-count" data-store-count aria-live="polite"></p>
+          <p class="store-results-meta__note" data-i18n="store.priceNote">قیمت‌ها به تومان است. ثبت درخواست به معنای خرید نهایی نیست.</p>
+        </div>
+
+        <p class="store-loading" data-store-loading data-i18n="store.loading">در حال بارگذاری محصولات…</p>
+
+        <div class="store-error" data-store-error hidden>
+          <p data-i18n="store.error">بارگذاری محصولات ممکن نشد. صفحه را دوباره باز کنید.</p>
+          <button class="btn btn--ghost btn--small" type="button" data-store-reset data-i18n="store.clearFilters">پاک کردن فیلترها</button>
+        </div>
+
+        <div class="store-results" data-store-results hidden>
+          <div class="product-grid" data-store-grid aria-label="فهرست محصولات" data-i18n-aria-label="store.gridLabel"></div>
+        </div>
+
+        <div class="store-empty" data-store-empty hidden>
+          <span class="store-empty__mark" aria-hidden="true">∅</span>
+          <h3 data-i18n="store.noResults">محصولی با این مشخصات پیدا نشد.</h3>
+          <p data-i18n="store.noResultsHint">عبارت جست‌وجو یا فیلترها را تغییر دهید.</p>
+          <button class="btn btn--ghost btn--small" type="button" data-store-reset data-i18n="store.clearFilters">پاک کردن فیلترها</button>
+        </div>
+
+        <noscript>
+          <p class="store-noscript">برای دیدن فهرست محصولات، جاوااسکریپت را فعال کنید یا با روند تماس بگیرید.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="store-request">
+      <div class="shell store-request__inner">
+        <div>
+          <p class="section-label">
+            <span class="section-label__index" dir="ltr">02</span>
+            <span data-i18n="cart.title">درخواست‌های من</span>
+            <span class="section-label__line" aria-hidden="true"></span>
+          </p>
+          <h2 class="store-request__title display" data-i18n="cart.orderIntro">درخواست سفارش از فروشگاه روند</h2>
+          <p data-i18n="store.note">سفارش‌ها به‌صورت درخواست ثبت می‌شوند؛ همکاران روند برای تأیید قیمت، موجودی و هماهنگی با شما تماس می‌گیرند.</p>
+        </div>
+        <div class="store-request__actions">
+          <button class="btn btn--khaki" type="button" data-cart-open>
+            <span data-i18n="cart.title">درخواست‌های من</span>
+            <svg aria-hidden="true"><use href="#icon-bag"></use></svg>
+          </button>
+          <a class="btn btn--light" href="https://wa.me/989226704205" data-whatsapp target="_blank" rel="noopener">
+            <span data-i18n="common.whatsapp">واتساپ</span>
+            <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          </a>
+          <p data-i18n="store.bulkNote">برای سفارش تعداد و سفارش‌های سازمانی با شرکت تماس بگیرید: ۰۹۲۲۶۷۰۴۲۰۵</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  ${page.footer}
+
+  ${page.drawer}
+
+  <p id="a11y-status" class="sr-only" aria-live="polite"></p>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/catalog.js"></script>
+  <script src="../assets/js/store.js"></script>
+</body>
+</html>
+`;
+
+const target = path.join(ROOT, 'store', 'index.html');
+fs.writeFileSync(target, html, 'utf8');
+console.log('Wrote ' + target + ' (' + products.length + ' products)');
