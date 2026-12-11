@@ -536,8 +536,8 @@ window.RAVAND_I18N = {
     "store.comingCta": "Talk to RAVAND",
 
     "designation.label": "OFFICIAL DESIGNATION",
-    "designation.title": "Official Representative",
-    "designation.text": "Official Representative of the Vice-Presidency for Science, Technology and Knowledge-Based Economy of the Islamic Republic of Iran",
+    "designation.title": "Official Broker",
+    "designation.text": "Official Broker of the Vice-Presidency for Science, Technology and Knowledge-Based Economy of the Islamic Republic of Iran",
     "designation.company": "Tosee Pardazan Electronic Fidar Pars Ravis — Knowledge-Based Company",
     "designation.reg": "Registration No. 8566 · Company founded 2016",
     "designation.note": "RAVAND Creative Industries FabLab is part of this knowledge-based company.",
@@ -873,8 +873,8 @@ window.RAVAND_I18N = {
     "store.comingCta": "تحدث مع روند",
 
     "designation.label": "الاعتماد الرسمي",
-    "designation.title": "الممثل الرسمي",
-    "designation.text": "الممثل الرسمي لمعاونية العلوم والتكنولوجيا والاقتصاد القائم على المعرفة برئاسة الجمهورية الإسلامية الإيرانية",
+    "designation.title": "الوسيط الرسمي",
+    "designation.text": "الوسيط الرسمي لنائب رئيس الجمهورية لشؤون العلوم والتكنولوجيا والاقتصاد القائم على المعرفة في الجمهورية الإسلامية الإيرانية",
     "designation.company": "شركة توسعه پردازان الکترونیک فیدار پارس راویس المعرفية",
     "designation.reg": "رقم التسجيل 8566 · تأسيس الشركة 2016",
     "designation.note": "مختبر روند للصناعات الإبداعية جزء من هذه الشركة المعرفية.",
