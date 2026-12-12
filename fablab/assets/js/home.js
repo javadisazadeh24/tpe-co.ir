@@ -1,10 +1,15 @@
 /* ==========================================================================
    RAVAND FabLab — landing page media and product rail
-   - Loads assets/data/site-media.json and applies the approved hero image,
-     or keeps the designed placeholder when no image has been chosen yet.
-   - Builds a random, image-only product rail: slow auto motion, hover/focus
-     pause, touch and mouse drag, previous/next controls, RTL/LTR aware and
-     reduced-motion friendly.
+   - Loads assets/data/site-media.json and applies the approved hero image or
+     the AI introduction clip inside the existing circular frame. The clip is
+     only requested near the viewport; without an approved file the designed
+     placeholder stays in place.
+   - Builds a random, image-only product rail. Rail images are released from
+     data-src when the rail approaches the viewport: native lazy loading is
+     unreliable inside a continuously translated track, and its off-screen
+     duplicate group never loaded, leaving empty frames during the loop.
+     Slow auto motion, hover/focus pause, touch and mouse drag, previous/next
+     controls, RTL/LTR aware and reduced-motion friendly.
    Depends on config.js, i18n.js, app.js and catalog.js.
    ========================================================================== */
 (function () {
@@ -17,6 +22,7 @@
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function $(sel, ctx) { return (ctx || doc).querySelector(sel); }
+  function $$(sel, ctx) { return Array.prototype.slice.call((ctx || doc).querySelectorAll(sel)); }
   function lang() { return R.lang || CFG.defaultLang; }
   function esc(value) { return R.escapeHtml(value); }
 
@@ -40,6 +46,11 @@
   var heroImage = null;
   var heroPlaceholder = null;
   var heroCaption = null;
+  var heroVideo = null;
+  var videoSources = [];
+  var videoConfigured = false;
+  var videoLoading = false;
+  var videoObserver = null;
 
   function localized(value, fallback) {
     if (!value || typeof value !== 'object') return fallback || '';
@@ -60,16 +71,16 @@
 
   function showPlaceholder() {
     if (!heroFrame) return;
-    heroFrame.classList.remove('has-image');
+    heroFrame.classList.remove('has-image', 'has-video');
     heroFrame.classList.add('hero__frame--pending');
     if (heroImage) heroImage.hidden = true;
     if (heroPlaceholder) heroPlaceholder.hidden = false;
   }
 
   function applyHero(media) {
-    if (!heroFrame || !heroImage) return;
-    var image = media && media.heroImage ? resolveAsset(media.heroImage) : '';
+    if (!heroFrame || !heroImage || videoConfigured) return;
     applyCaption(media);
+    var image = media && media.heroImage ? resolveAsset(media.heroImage) : '';
 
     if (!image) {
       showPlaceholder();
@@ -108,20 +119,106 @@
     });
   }
 
+  function tryPlay() {
+    if (!heroVideo || reduceMotion || doc.hidden || !heroFrame.classList.contains('has-video')) return;
+    var promise = heroVideo.play();
+    if (promise && promise.catch) promise.catch(function () { /* poster stays visible */ });
+  }
+
+  function onVideoReady() {
+    if (!videoConfigured || !heroFrame) return;
+    heroFrame.classList.add('has-video');
+    heroFrame.classList.remove('hero__frame--pending', 'has-image');
+    if (heroImage) heroImage.hidden = true;
+    if (heroPlaceholder) heroPlaceholder.hidden = true;
+    if (reduceMotion && !heroVideo.poster) {
+      heroVideo.pause();
+      showPlaceholder();
+      videoConfigured = false;
+      return;
+    }
+    tryPlay();
+  }
+
+  function onVideoError() {
+    videoConfigured = false;
+    if (heroVideo) heroVideo.pause();
+    if (videoObserver) { videoObserver.disconnect(); videoObserver = null; }
+    showPlaceholder();
+    applyHero(siteMedia);
+  }
+
+  function loadVideo() {
+    if (videoLoading || !heroVideo) return;
+    videoLoading = true;
+    if (videoObserver) { videoObserver.disconnect(); videoObserver = null; }
+    var found = false;
+    videoSources.forEach(function (source) {
+      var url = source.getAttribute('data-src');
+      if (!url) return;
+      source.src = url;
+      source.removeAttribute('data-src');
+      found = true;
+    });
+    if (found) heroVideo.load();
+    else onVideoError();
+  }
+
+  function initHeroVideo(media) {
+    if (!heroFrame || !heroVideo || !videoSources.length) return;
+    var mp4 = media && media.heroVideo ? resolveAsset(media.heroVideo) : '';
+    var webm = media && media.heroVideoWebm ? resolveAsset(media.heroVideoWebm) : '';
+    if (!mp4 && !webm) return;
+
+    videoConfigured = true;
+    heroVideo.poster = media && media.heroVideoPoster ? resolveAsset(media.heroVideoPoster) : '';
+    if (media && media.heroVideoAlt) {
+      var alt = localized(media.heroVideoAlt, '');
+      if (alt) heroVideo.setAttribute('aria-label', alt);
+    }
+    videoSources.forEach(function (source) {
+      var url = source.getAttribute('data-hero-video-source') === 'webm' ? webm : mp4;
+      if (url) source.setAttribute('data-src', url);
+      else source.removeAttribute('data-src');
+    });
+
+    heroVideo.addEventListener('loadeddata', onVideoReady);
+    heroVideo.addEventListener('error', onVideoError);
+
+    if ('IntersectionObserver' in window) {
+      videoObserver = new IntersectionObserver(function (entries) {
+        var visible = entries.some(function (entry) { return entry.isIntersecting; });
+        if (visible) loadVideo();
+      }, { rootMargin: '300px 0px' });
+      videoObserver.observe(heroFrame);
+    } else {
+      loadVideo();
+    }
+  }
+
   function initHero() {
     heroFrame = $('[data-hero-frame]');
     heroImage = $('[data-hero-image]');
     heroPlaceholder = $('[data-hero-placeholder]');
     heroCaption = $('[data-hero-caption]');
+    heroVideo = $('[data-hero-video]');
+    videoSources = $$('[data-hero-video-source]', heroFrame || doc);
     if (!heroFrame) return;
     showPlaceholder();
 
     fetchJSON(CFG.files.siteMedia).then(function (media) {
       siteMedia = media;
-      applyHero(media);
+      applyCaption(media);
       applySocialImage(media);
+      initHeroVideo(media);
+      applyHero(media);
     }).catch(function () {
       applyHero(null);
+    });
+
+    doc.addEventListener('visibilitychange', function () {
+      if (doc.hidden) { if (heroVideo) heroVideo.pause(); }
+      else tryPlay();
     });
   }
 
@@ -150,6 +247,9 @@
     last: 0,
     raf: 0
   };
+
+  var imageObserver = null;
+  var imagesActivated = false;
 
   function shuffle(list) {
     var copy = list.slice();
@@ -180,10 +280,10 @@
       '<li class="product-rail__item">' +
         '<a class="rail-card" href="' + esc(R.productUrl(product.slug)) + '"' +
           (clone ? ' tabindex="-1"' : '') + '>' +
-          '<span class="rail-card__media">' +
-            '<img src="' + esc(image) + '" alt="' + esc(name) + '"' +
+          '<span class="rail-card__media" data-fallback="' + esc(name) + '">' +
+            '<img data-src="' + esc(image) + '" alt="' + esc(name) + '"' +
               (size ? ' width="' + size.width + '" height="' + size.height + '"' : '') +
-              ' loading="lazy" decoding="async" data-catalog-image>' +
+              ' decoding="async" data-catalog-image data-rail-image data-product-slug="' + esc(product.slug) + '">' +
             '<span class="rail-card__badge">' + C.badge(product) + '</span>' +
           '</span>' +
           '<span class="rail-card__body">' +
@@ -199,13 +299,43 @@
   }
 
   function groupMarkup(products, manifest, clone) {
-    return '<ul class="product-rail__group"' + (clone ? ' aria-hidden="true"' : '') + '>' +
+    return '<ul class="product-rail__group"' + (clone ? ' aria-hidden="true" inert' : '') + '>' +
       products.map(function (product) { return cardMarkup(product, manifest, clone); }).join('') +
       '</ul>';
   }
 
+  function loadRailImages() {
+    imagesActivated = true;
+    if (imageObserver) { imageObserver.disconnect(); imageObserver = null; }
+    $$('img[data-rail-image]', rail.track).forEach(function (img) {
+      if (img.getAttribute('data-loaded')) return;
+      img.setAttribute('data-loaded', '1');
+      img.addEventListener('error', function () {
+        var wrap = img.closest('.rail-card__media');
+        if (wrap) wrap.setAttribute('data-image-missing', '');
+        img.hidden = true;
+      });
+      var src = img.getAttribute('data-src');
+      if (src) img.src = src;
+      img.removeAttribute('data-src');
+    });
+    if (R.refreshImages) R.refreshImages();
+  }
+
+  function armRailImages() {
+    if (imagesActivated || !('IntersectionObserver' in window)) {
+      loadRailImages();
+      return;
+    }
+    if (imageObserver) imageObserver.disconnect();
+    imageObserver = new IntersectionObserver(function (entries) {
+      if (entries.some(function (entry) { return entry.isIntersecting; })) loadRailImages();
+    }, { rootMargin: '700px 0px' });
+    imageObserver.observe(rail.root);
+  }
+
   function measure() {
-    var groups = rail.track.querySelectorAll('.product-rail__group');
+    var groups = $$('.product-rail__group', rail.track);
     if (groups.length < 2) return;
     var first = groups[0].getBoundingClientRect();
     var second = groups[1].getBoundingClientRect();
@@ -337,7 +467,7 @@
     var html = groupMarkup(rail.products, rail.manifest, false) +
       groupMarkup(rail.products, rail.manifest, true);
     rail.track.innerHTML = html;
-    if (R.refreshImages) R.refreshImages();
+    armRailImages();
     rail.offset = 0;
     rail.anim = null;
     window.requestAnimationFrame(function () {

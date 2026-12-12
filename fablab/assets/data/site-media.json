@@ -1,7 +1,7 @@
 {
-  "schema": 1,
+  "schema": 2,
   "updated": "2026-12-12",
-  "note": "Hero and social-preview media for the RAVAND landing page. Leave heroImage empty to show the designed placeholder. When the final image is approved, set heroImage to a path relative to /fablab/ (for example \"assets/images/hero.png\"), fill heroAlt/heroCaption, and set ogImage. PNG is preferred; do not point to a file that does not exist.",
+  "note": "Hero and social-preview media for the RAVAND landing page. Active paths are empty until the CEO approves and supplies the real files; the circular frame keeps its designed placeholder meanwhile. Paths in videoPlan are the agreed targets, not files that exist yet. Never point an active field at a missing file.",
   "heroImage": "",
   "heroWidth": null,
   "heroHeight": null,
@@ -16,9 +16,24 @@
     "en": "",
     "ar": ""
   },
+  "heroVideo": "",
+  "heroVideoWebm": "",
+  "heroVideoPoster": "",
+  "heroVideoAlt": {
+    "fa": "کلیپ معرفی روند",
+    "en": "RAVAND introduction video",
+    "ar": "فيديو تعريف روند"
+  },
+  "videoPlan": {
+    "status": "awaiting-ceo-file",
+    "mp4": "assets/videos/ravand-intro.mp4",
+    "webm": "assets/videos/ravand-intro.webm",
+    "poster": "assets/images/ravand-intro-poster.webp",
+    "note": "Place the approved AI introduction clip at these paths, then copy the same relative paths into heroVideo / heroVideoWebm / heroVideoPoster. The legacy /videos/hero-video.mp4 at the repository root is an older TPE corporate clip and must not be used as a substitute."
+  },
   "ogImage": "",
   "ogAlt": {
-    "fa": "نشان فب‌لب صنایع خلاق روند",
+    "fa": "نشان فب\u200cلب صنایع خلاق روند",
     "en": "RAVAND Creative Industries FabLab logo",
     "ar": "شعار مختبر روند للصناعات الإبداعية"
   }

@@ -529,31 +529,6 @@
     frame();
   }
 
-  function initWorkFilters() {
-    var buttons = $$('[data-filter]');
-    var cards = $$('[data-work]');
-    if (!buttons.length || !cards.length) return;
-    buttons.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var filter = btn.getAttribute('data-filter');
-        buttons.forEach(function (b) {
-          var active = b === btn;
-          b.classList.toggle('is-active', active);
-          b.setAttribute('aria-pressed', active ? 'true' : 'false');
-        });
-        cards.forEach(function (card) {
-          var show = filter === 'all' || card.getAttribute('data-work') === filter;
-          card.hidden = !show;
-          if (show) {
-            card.classList.remove('is-filtered-in');
-            void card.offsetWidth;
-            card.classList.add('is-filtered-in');
-          }
-        });
-      });
-    });
-  }
-
   function initShare() {
     $$('[data-share]').forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -698,7 +673,6 @@
     initReveals();
     initHero();
     initScrollEffects();
-    initWorkFilters();
     initShare();
     $$('a[target="_blank"]').forEach(function (a) {
       if (!a.getAttribute('rel')) a.setAttribute('rel', 'noopener');
