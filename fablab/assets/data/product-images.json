@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "updated": "2026-12-12",
+  "note": "Generated from fablab/assets/images/products/. PNG only, slots 1.png–3.png. Do not edit by hand.",
+  "products": {
+    "artificial-stone-owl-plaque": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1086,
+          "height": 1448
+        },
+        "2.png": {
+          "width": 1086,
+          "height": 1448
+        }
+      },
+      "bytes": {
+        "1.png": 2025513,
+        "2.png": 1985577
+      }
+    },
+    "chabahar-watchtower": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        },
+        "2.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 1661709,
+        "2.png": 1477913
+      }
+    },
+    "grace-of-my-lord": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 121494
+      }
+    },
+    "growth-development": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1086,
+          "height": 1448
+        },
+        "2.png": {
+          "width": 1086,
+          "height": 1448
+        },
+        "3.png": {
+          "width": 1086,
+          "height": 1448
+        }
+      },
+      "bytes": {
+        "1.png": 1886746,
+        "2.png": 1680247,
+        "3.png": 1509998
+      }
+    },
+    "hajizadeh-figure": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1086,
+          "height": 1448
+        },
+        "2.png": {
+          "width": 1086,
+          "height": 1448
+        }
+      },
+      "bytes": {
+        "1.png": 1330681,
+        "2.png": 1359498
+      }
+    },
+    "kihan-kalhor-line-art": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 117687
+      }
+    },
+    "multifunction-clipboard": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 2514548,
+        "2.png": 2313473,
+        "3.png": 2532973
+      }
+    },
+    "peace-freedom": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1199,
+          "height": 1312
+        },
+        "2.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 1744586,
+        "2.png": 1620814
+      }
+    },
+    "persian-pomegranate-lady": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1086,
+          "height": 1448
+        },
+        "2.png": {
+          "width": 1086,
+          "height": 1448
+        }
+      },
+      "bytes": {
+        "1.png": 1850817,
+        "2.png": 1879184
+      }
+    },
+    "rise-up-unity-fist": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        },
+        "2.png": {
+          "width": 1254,
+          "height": 1254
+        },
+        "3.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 1469357,
+        "2.png": 1548749,
+        "3.png": 1600883
+      }
+    }
+  }
+}

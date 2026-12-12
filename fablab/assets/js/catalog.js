@@ -8,6 +8,7 @@
 
   var CFG = window.RAVAND_CONFIG;
   var R = window.RAVAND;
+  var manifest = null;
 
   function t(key, lang) { return R.t(key, lang); }
   function esc(value) { return R.escapeHtml(value); }
@@ -26,9 +27,31 @@
     return CFG.productImage(product.slug, file);
   }
 
+  function setImageManifest(map) {
+    manifest = map && map.products ? map.products : (map || null);
+  }
+
+  /* Only files that exist on disk (from product-images.json) are returned.
+     Before the manifest arrives, fall back to the declared slots. */
+  function filesOf(product) {
+    var entry = manifest ? manifest[product.slug] : null;
+    if (entry && entry.files && entry.files.length) return entry.files.slice();
+    if (manifest) return [];
+    return product.images && product.images.length ? product.images.slice() : [];
+  }
+
+  function sizeOf(product, file) {
+    var entry = manifest ? manifest[product.slug] : null;
+    return entry && entry.sizes ? entry.sizes[file] || null : null;
+  }
+
   function firstImage(product) {
-    var files = product.images && product.images.length ? product.images : ['1.png'];
-    return imageUrl(product, files[0]);
+    var files = filesOf(product);
+    return files.length ? imageUrl(product, files[0]) : '';
+  }
+
+  function hasImages(product) {
+    return filesOf(product).length > 0;
   }
 
   function discountText(product, l) {
@@ -98,8 +121,14 @@
     var l = o.lang || lang();
     var name = nameOf(product, l);
     var href = o.href || R.productUrl(product.slug);
-    var files = product.images && product.images.length ? product.images : ['1.png'];
-    var img = imageUrl(product, files[0]);
+    var files = filesOf(product);
+    var file = files.length ? files[0] : '';
+    var size = file ? sizeOf(product, file) : null;
+    var img = file
+      ? '<img src="' + esc(imageUrl(product, file)) + '" alt="' + esc(name) + '"' +
+          (size ? ' width="' + size.width + '" height="' + size.height + '"' : '') +
+          ' loading="lazy" decoding="async" data-catalog-image>'
+      : '';
     var add = o.addButton === false ? '' :
       '<button class="product-card__add" type="button" data-catalog-add="' + esc(product.id) + '" ' +
         'aria-label="' + esc(t('store.addToRequest', l) + ' — ' + name) + '">' +
@@ -110,7 +139,7 @@
       '<article class="product-card" data-product-id="' + esc(product.id) + '">' +
         '<a class="product-card__media" href="' + esc(href) + '">' +
           art(product, { className: 'product-art--card' }) +
-          '<img src="' + esc(img) + '" alt="' + esc(name) + '" loading="lazy" decoding="async" data-catalog-image>' +
+          img +
           '<span class="product-card__badge">' + badge(product, l) + '</span>' +
           '<span class="product-card__arrow" aria-hidden="true"><svg><use href="#icon-arrow"></use></svg></span>' +
         '</a>' +
@@ -136,6 +165,10 @@
     nameOf: nameOf,
     categoryOf: categoryOf,
     imageUrl: imageUrl,
-    firstImage: firstImage
+    firstImage: firstImage,
+    filesOf: filesOf,
+    sizeOf: sizeOf,
+    hasImages: hasImages,
+    setImageManifest: setImageManifest
   };
 })();

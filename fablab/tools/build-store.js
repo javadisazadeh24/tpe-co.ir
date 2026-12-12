@@ -57,7 +57,7 @@ const html = `<!DOCTYPE html>
   <script>document.documentElement.classList.add('js');</script>
 
   <title>فروشگاه روند | اشیائی که روند دارند</title>
-  <meta name="description" content="فروشگاه فب‌لب صنایع خلاق روند؛ محصولات هنری و کاربردی با قیمت، موجودی و امکان ثبت درخواست. ثبت درخواست، سفارش نهایی نیست.">
+  <meta name="description" content="فروشگاه فب‌لب صنایع خلاق روند؛ محصولات هنری و کاربردی با قیمت، موجودی و امکان ثبت درخواست.">
   <meta name="author" content="RAVAND FabLab — Tosee Pardazan Electronic Fidar Pars Ravis">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#164D3B">
@@ -73,13 +73,13 @@ const html = `<!DOCTYPE html>
   <meta property="og:title" content="فروشگاه روند | اشیائی که روند دارند">
   <meta property="og:description" content="محصولات هنری و کاربردی روند؛ قیمت، موجودی و ثبت درخواست.">
   <meta property="og:url" content="https://tpe-co.ir/fablab/store/">
-  <meta property="og:image" content="https://tpe-co.ir/fablab/assets/images/projects/taftan-trophy.jpg">
+  <meta property="og:image" content="https://tpe-co.ir/fablab/assets/brand/ravand-logo.png">
   <meta property="og:locale" content="fa_IR">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="فروشگاه روند">
   <meta name="twitter:description" content="محصولات هنری و کاربردی روند؛ قیمت، موجودی و ثبت درخواست.">
-  <meta name="twitter:image" content="https://tpe-co.ir/fablab/assets/images/projects/taftan-trophy.jpg">
+  <meta name="twitter:image" content="https://tpe-co.ir/fablab/assets/brand/ravand-logo.png">
 
   <link rel="icon" href="../assets/brand/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
@@ -143,7 +143,7 @@ ${jsonLd(structured)}
               <dd data-store-stat-categories>—</dd>
             </div>
           </dl>
-          <p class="store-hero__note" data-i18n="store.priceNote">قیمت‌ها به تومان است. ثبت درخواست به معنای خرید نهایی نیست؛ همکاران روند برای تأیید با شما تماس می‌گیرند.</p>
+          <p class="store-hero__note" data-i18n="store.priceNote">قیمت‌ها به تومان است. پس از ارسال درخواست، همکاران روند برای تأیید قیمت، موجودی و زمان آماده‌سازی با شما هماهنگ می‌شوند.</p>
         </div>
       </div>
     </section>
@@ -194,7 +194,7 @@ ${jsonLd(structured)}
 
         <div class="store-results-meta">
           <p class="store-count" data-store-count aria-live="polite"></p>
-          <p class="store-results-meta__note" data-i18n="store.priceNote">قیمت‌ها به تومان است. ثبت درخواست به معنای خرید نهایی نیست.</p>
+          <p class="store-results-meta__note" data-i18n="store.priceNote">قیمت‌ها به تومان است. پس از ارسال درخواست، همکاران روند برای تأیید قیمت، موجودی و زمان آماده‌سازی با شما هماهنگ می‌شوند.</p>
         </div>
 
         <p class="store-loading" data-store-loading data-i18n="store.loading">در حال بارگذاری محصولات…</p>
@@ -229,8 +229,15 @@ ${jsonLd(structured)}
             <span data-i18n="cart.title">درخواست‌های من</span>
             <span class="section-label__line" aria-hidden="true"></span>
           </p>
-          <h2 class="store-request__title display" data-i18n="cart.orderIntro">درخواست سفارش از فروشگاه روند</h2>
-          <p data-i18n="store.note">سفارش‌ها به‌صورت درخواست ثبت می‌شوند؛ همکاران روند برای تأیید قیمت، موجودی و هماهنگی با شما تماس می‌گیرند.</p>
+          <h2 class="store-request__title display" data-i18n="cart.requestTitle">درخواست سفارش از فروشگاه روند</h2>
+          <p data-i18n="store.note">محصولات به‌صورت سفارشی ساخته می‌شوند. پس از ارسال درخواست، همکاران روند برای تأیید قیمت، موجودی و زمان آماده‌سازی با شما هماهنگ می‌شوند.</p>
+          <p class="industrial-cta">
+            <span data-i18n="industrial.text">خدمات صنعتی و مهندسی را در وب‌سایت شرکت دنبال کنید.</span>
+            <a href="https://tpe-co.ir/" data-website target="_blank" rel="noopener">
+              <span data-i18n="industrial.link">وب‌سایت شرکت</span>
+              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </a>
+          </p>
         </div>
         <div class="store-request__actions">
           <button class="btn btn--khaki" type="button" data-cart-open>

@@ -20,7 +20,7 @@
   }
 
   var config = {
-    version: '1.0.0',
+    version: '1.1.0',
     base: clean(base),
     root: clean(root),
 
@@ -39,11 +39,22 @@
         ar: 'شرکت توسعه پردازان الکترونیک فیدار پارس راویس المعرفية'
       },
       registration: '8566',
-      founded: '2016',
+      /* Company facts (official):
+         - the company was founded in 1399 / 2020;
+         - the RAVAND brand launched in Shahrivar 1405 / August 2026;
+         - the official broker designation arrived in 1405 / 2026 as an
+           independent event, not as the company's founding date. */
+      founded: '1399',
+      foundedDisplay: { fa: '۱۳۹۹', en: '2020', ar: '٢٠٢٠' },
       fablabFounded: {
         fa: 'شهریور ۱۴۰۵',
         en: 'August 2026',
-        ar: 'أغسطس 2026'
+        ar: 'أغسطس ٢٠٢٦'
+      },
+      brokerageDesignation: {
+        fa: '۱۴۰۵',
+        en: '2026',
+        ar: '٢٠٢٦'
       },
       tagline: {
         fa: 'هر ساختنی یک روند دارد',
@@ -88,7 +99,9 @@
       brokerLogo: clean(base + 'assets/brand/broker-designation.png'),
       favicon: clean(base + 'assets/brand/favicon-64.png'),
       productsData: clean(base + 'assets/data/products.json'),
-      categoriesData: clean(base + 'assets/data/categories.json')
+      categoriesData: clean(base + 'assets/data/categories.json'),
+      imagesData: clean(base + 'assets/data/product-images.json'),
+      siteMedia: clean(base + 'assets/data/site-media.json')
     },
 
     currency: {

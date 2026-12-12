@@ -55,7 +55,9 @@ function rewrite(html, prefix, storeHref) {
   let out = html;
   out = out.replace(/src="assets\//g, 'src="' + prefix + 'assets/');
   out = out.replace(/href="assets\//g, 'href="' + prefix + 'assets/');
-  out = out.replace(/href="#/g, 'href="' + prefix + '#');
+  /* In-page anchors need the page prefix; SVG <use href="#icon-..."> must stay
+     same-document or the icon never paints on store/product pages. */
+  out = out.replace(/<a([^>]*?)href="#/g, '<a$1href="' + prefix + '#');
   out = out.replace(/href="store\/"/g, 'href="' + storeHref + '"');
   out = out.replace(/href="\.\/"/g, 'href="' + (prefix || './') + '"');
   out = out.replace(/url\(\.\.\/fonts\//g, 'url(' + prefix + 'assets/fonts/');

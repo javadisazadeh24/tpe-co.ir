@@ -53,6 +53,28 @@ const raw = readConst('PRODUCTS');
 const catEn = readConst('CAT_EN');
 const catAr = readConst('CAT_AR');
 
+/* Locally authored copy (description, technical data, SEO overrides) must
+   survive a rebuild from the external price list. We merge by slug. */
+const dataDir = path.resolve(__dirname, '..', 'assets', 'data');
+const existingBySlug = {};
+try {
+  const previous = JSON.parse(fs.readFileSync(path.join(dataDir, 'products.json'), 'utf8'));
+  (previous.products || []).forEach((item) => {
+    existingBySlug[item.slug] = item;
+  });
+} catch (e) {
+  /* first run: no local copy yet */
+}
+
+function copyLocal(previous) {
+  const out = {};
+  if (!previous) return out;
+  ['description', 'technical', 'seo', 'featured'].forEach((key) => {
+    if (previous[key] !== undefined) out[key] = previous[key];
+  });
+  return out;
+}
+
 const categoryOrder = [];
 const keyByFa = {};
 
@@ -87,7 +109,7 @@ const products = raw.map((p, index) => {
     ar: catAr[p.category.fa] || p.category.ar || p.category.fa
   };
   if (categoryOrder.indexOf(p.category.fa) === -1) categoryOrder.push(p.category.fa);
-  return {
+  return Object.assign({
     id: p.id,
     slug: p.id,
     order: index + 1,
@@ -103,6 +125,24 @@ const products = raw.map((p, index) => {
       en: p.name.en + ' — a piece from the ' + cat.en + ' collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.',
       ar: '«' + p.name.ar + '» من مجموعة ' + cat.ar + ' في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل.'
     },
+    description: {
+      fa: '',
+      en: '',
+      ar: ''
+    },
+    technical: {
+      dimensions: { fa: '', en: '', ar: '' },
+      weight: { fa: '', en: '', ar: '' },
+      material: { fa: '', en: '', ar: '' },
+      productionMethod: { fa: '', en: '', ar: '' },
+      use: { fa: '', en: '', ar: '' },
+      customization: { fa: '', en: '', ar: '' },
+      specifications: []
+    },
+    seo: {
+      title: { fa: '', en: '', ar: '' },
+      description: { fa: '', en: '', ar: '' }
+    },
     price: {
       status: priced ? 'priced' : 'quote',
       min: p.min,
@@ -111,9 +151,9 @@ const products = raw.map((p, index) => {
       discount: p.discount
     },
     availability: 'made-to-order',
-    images: ['1.png', '2.png', '3.png'],
+    images: [],
     featured: index < 8
-  };
+  }, copyLocal(existingBySlug[p.id]));
 });
 
 const categories = categoryOrder.map((key, i) => ({
@@ -127,21 +167,21 @@ const categories = categoryOrder.map((key, i) => ({
 }));
 
 const out = {
-  schema: 1,
-  updated: '2026-12-11',
+  schema: 2,
+  updated: '2026-12-12',
   currency: 'IRT',
-  note: 'Prices are in Toman and come from the supplied RAVAND store list. Images are PNG files under assets/images/products/{slug}/, named 1.png, 2.png, 3.png (max 3).',
+  note: 'Prices are in Toman and come from the supplied RAVAND store list. Product photographs are PNG files under assets/images/products/{slug}/ (slots 1.png–3.png); assets/data/product-images.json lists the files that actually exist. description, technical and seo are left empty until real values are supplied.',
   products
 };
 
 const catOut = {
   schema: 1,
-  updated: '2026-12-11',
+  updated: '2026-12-12',
   categories
 };
 
-const dataDir = path.resolve(__dirname, '..', 'assets', 'data');
-fs.mkdirSync(dataDir, { recursive: true });
-fs.writeFileSync(path.join(dataDir, 'products.json'), JSON.stringify(out, null, 2) + '\n', 'utf8');
-fs.writeFileSync(path.join(dataDir, 'categories.json'), JSON.stringify(catOut, null, 2) + '\n', 'utf8');
-console.log('Wrote ' + products.length + ' products and ' + categories.length + ' categories to ' + dataDir);
+const outputDir = path.resolve(__dirname, '..', 'assets', 'data');
+fs.mkdirSync(outputDir, { recursive: true });
+fs.writeFileSync(path.join(outputDir, 'products.json'), JSON.stringify(out, null, 2) + '\n', 'utf8');
+fs.writeFileSync(path.join(outputDir, 'categories.json'), JSON.stringify(catOut, null, 2) + '\n', 'utf8');
+console.log('Wrote ' + products.length + ' products and ' + categories.length + ' categories to ' + outputDir);

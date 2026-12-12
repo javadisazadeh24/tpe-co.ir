@@ -41,9 +41,45 @@
     return '';
   }
 
+  function descriptionOf(product, l) {
+    if (product.description) {
+      var text = product.description[l || lang()] || product.description.fa || '';
+      if (text) return text;
+    }
+    return summaryOf(product, l);
+  }
+
+  function specsOf(product) {
+    var tech = product.technical || {};
+    var rows = [];
+    function add(labelKey, value) {
+      var text = R.localizedField(value);
+      if (text) rows.push({ label: t(labelKey), value: text });
+    }
+    add('product.dimensions', tech.dimensions);
+    add('product.weight', tech.weight);
+    add('product.material', tech.material);
+    add('product.method', tech.productionMethod);
+    add('product.use', tech.use);
+    add('product.customization', tech.customization);
+    (tech.specifications || []).forEach(function (spec) {
+      var label = R.localizedField(spec.label);
+      var value = R.localizedField(spec.value);
+      if (label && value) rows.push({ label: label, value: value });
+    });
+    return rows;
+  }
+
   function galleryFrames() {
     var product = state.product;
-    var files = product.images && product.images.length ? product.images : ['1.png'];
+    var files = C.filesOf(product);
+    if (!files.length) {
+      return '' +
+        '<figure class="product-gallery__frame is-active" data-frame="0">' +
+          C.art(product, { className: 'product-art--hero' }) +
+          '<span class="product-gallery__empty">' + esc(t('product.imagePlaceholder')) + '</span>' +
+        '</figure>';
+    }
     return files.map(function (file, index) {
       return '' +
         '<figure class="product-gallery__frame' + (index === state.thumb ? ' is-active' : '') + '" data-frame="' + index + '">' +
@@ -57,7 +93,8 @@
 
   function galleryThumbs() {
     var product = state.product;
-    var files = product.images && product.images.length ? product.images : ['1.png'];
+    var files = C.filesOf(product);
+    if (files.length < 2) return '';
     return files.map(function (file, index) {
       return '' +
         '<button class="product-gallery__thumb' + (index === state.thumb ? ' is-active' : '') + '" type="button" ' +
@@ -73,7 +110,11 @@
   function renderGallery() {
     if (!state.product || !el.galleryMain) return;
     el.galleryMain.innerHTML = galleryFrames();
-    if (el.galleryThumbs) el.galleryThumbs.innerHTML = galleryThumbs();
+    if (el.galleryThumbs) {
+      var thumbs = galleryThumbs();
+      el.galleryThumbs.innerHTML = thumbs;
+      el.galleryThumbs.hidden = !thumbs;
+    }
     if (R.refreshImages) R.refreshImages();
   }
 
@@ -99,6 +140,25 @@
     el.inquiry.setAttribute('href', CFG.contact.whatsapp + '?text=' + encodeURIComponent(inquiryMessage(state.product)));
   }
 
+  function renderSpecs() {
+    if (!el.specs || !state.product) return;
+    var rows = specsOf(state.product);
+    if (!rows.length) {
+      el.specs.hidden = true;
+      if (el.specsList) el.specsList.innerHTML = '';
+      return;
+    }
+    el.specs.hidden = false;
+    if (el.specsList) {
+      el.specsList.innerHTML = rows.map(function (row) {
+        return '<div class="product-specs__row">' +
+          '<dt>' + esc(row.label) + '</dt>' +
+          '<dd>' + esc(row.value) + '</dd>' +
+        '</div>';
+      }).join('');
+    }
+  }
+
   function renderProduct() {
     var product = state.product;
     if (!product) return;
@@ -119,7 +179,7 @@
     }
     if (el.breadcrumbName) el.breadcrumbName.textContent = nameOf(product);
     if (el.storyTitle) el.storyTitle.textContent = t('product.story');
-    if (el.storyText) el.storyText.textContent = summaryOf(product);
+    if (el.storyText) el.storyText.textContent = descriptionOf(product);
     if (el.storyNote) {
       el.storyNote.textContent = lang() === 'en'
         ? 'For a quote, availability or a bulk request, use the WhatsApp button above.'
@@ -130,24 +190,37 @@
     if (el.add) el.add.setAttribute('data-product-add', product.id);
     if (el.qtyValue) el.qtyValue.textContent = R.formatNumber(state.qty);
 
+    renderSpecs();
     updateInquiry();
     renderGallery();
 
     try {
+      var seo = product.seo || {};
+      var seoTitle = R.localizedField(seo.title);
+      var seoDesc = R.localizedField(seo.description) || descriptionOf(product);
       var cost = product.price && product.price.amount != null
         ? ' — ' + R.formatPrice(product.price.amount)
         : '';
-      document.title = nameOf(product) + cost + ' | ' + t('store.pageTitle');
+      document.title = seoTitle || (nameOf(product) + cost + ' | ' + t('store.pageTitle'));
       var desc = $('meta[name="description"]');
-      if (desc) desc.setAttribute('content', summaryOf(product));
+      if (desc) desc.setAttribute('content', seoDesc);
       var ogTitle = $('meta[property="og:title"]');
-      if (ogTitle) ogTitle.setAttribute('content', nameOf(product) + cost);
+      if (ogTitle) ogTitle.setAttribute('content', seoTitle || (nameOf(product) + cost));
       var ogDesc = $('meta[property="og:description"]');
-      if (ogDesc) ogDesc.setAttribute('content', summaryOf(product));
+      if (ogDesc) ogDesc.setAttribute('content', seoDesc);
       var twTitle = $('meta[name="twitter:title"]');
-      if (twTitle) twTitle.setAttribute('content', nameOf(product));
+      if (twTitle) twTitle.setAttribute('content', seoTitle || nameOf(product));
       var twDesc = $('meta[name="twitter:description"]');
-      if (twDesc) twDesc.setAttribute('content', summaryOf(product));
+      if (twDesc) twDesc.setAttribute('content', seoDesc);
+      var ogImage = C.firstImage(product);
+      if (ogImage) {
+        ['meta[property="og:image"]', 'meta[name="twitter:image"]'].forEach(function (selector) {
+          var node = $(selector);
+          if (node) node.setAttribute('content', ogImage);
+        });
+        var ogAlt = $('meta[property="og:image:alt"]');
+        if (ogAlt) ogAlt.setAttribute('content', nameOf(product));
+      }
     } catch (e) { /* ignore */ }
   }
 
@@ -182,7 +255,7 @@
       priceFinal: priced ? product.price.amount : null,
       pricingStatus: priced ? 'confirmed' : 'pending',
       category: product.category,
-      image: product.images && product.images.length ? C.imageUrl(product, product.images[0]) : '',
+      image: C.firstImage(product),
       qty: state.qty
     });
   }
@@ -202,7 +275,16 @@
       if (!response.ok) throw new Error('products');
       return response.json();
     }).then(function (data) {
+      return Promise.all([
+        data,
+        fetch(CFG.files.imagesData).then(function (response) {
+          return response.ok ? response.json() : null;
+        }).catch(function () { return null; })
+      ]);
+    }).then(function (results) {
+      var data = results[0];
       state.products = data.products || [];
+      C.setImageManifest(results[1]);
       state.product = state.products.filter(function (p) { return p.slug === slug; })[0] || null;
       if (!state.product) { showMissing(); return; }
       state.ready = true;
@@ -237,6 +319,8 @@
     el.add = $('[data-product-add]');
     el.qtyValue = $('[data-product-qty]');
     el.inquiry = $('[data-product-inquiry]');
+    el.specs = $('[data-product-specs]');
+    el.specsList = $('[data-product-specs-list]');
 
     if (el.galleryThumbs) {
       el.galleryThumbs.addEventListener('click', function (e) {
@@ -281,7 +365,7 @@
           priceFinal: priced ? product.price.amount : null,
           pricingStatus: priced ? 'confirmed' : 'pending',
           category: product.category,
-          image: product.images && product.images.length ? C.imageUrl(product, product.images[0]) : ''
+          image: C.firstImage(product)
         });
       });
     }

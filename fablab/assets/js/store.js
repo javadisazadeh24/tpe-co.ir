@@ -225,17 +225,22 @@
       fetch(CFG.files.categoriesData).then(function (r) {
         if (!r.ok) throw new Error('categories');
         return r.json();
-      })
+      }),
+      fetch(CFG.files.imagesData).then(function (r) {
+        return r.ok ? r.json() : { products: {} };
+      }).catch(function () { return { products: {} }; })
     ]).then(function (data) {
       state.products = (data[0].products || []).slice();
       state.categories = (data[1].categories || []).slice().sort(function (a, b) { return a.order - b.order; });
+      C.setImageManifest(data[2] || { products: {} });
       state.byId = {};
       state.products.forEach(function (p) { state.byId[p.id] = p; });
       state.ready = true;
       state.error = false;
 
       updateStats();
-      renderAll();    }).catch(function () {
+      renderAll();
+    }).catch(function () {
       state.error = true;
       render();
     });
@@ -253,7 +258,7 @@
       priceFinal: priced ? product.price.amount : null,
       pricingStatus: priced ? 'confirmed' : 'pending',
       category: product.category,
-      image: product.images && product.images.length ? C.imageUrl(product, product.images[0]) : ''
+      image: C.firstImage(product)
     });
   }
 

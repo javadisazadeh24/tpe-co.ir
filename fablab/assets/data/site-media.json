@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "updated": "2026-12-12",
+  "note": "Hero and social-preview media for the RAVAND landing page. Leave heroImage empty to show the designed placeholder. When the final image is approved, set heroImage to a path relative to /fablab/ (for example \"assets/images/hero.png\"), fill heroAlt/heroCaption, and set ogImage. PNG is preferred; do not point to a file that does not exist.",
+  "heroImage": "",
+  "heroWidth": null,
+  "heroHeight": null,
+  "heroAlt": {
+    "fa": "",
+    "en": "",
+    "ar": ""
+  },
+  "heroObjectPosition": "50% 45%",
+  "heroCaption": {
+    "fa": "",
+    "en": "",
+    "ar": ""
+  },
+  "ogImage": "",
+  "ogAlt": {
+    "fa": "نشان فب‌لب صنایع خلاق روند",
+    "en": "RAVAND Creative Industries FabLab logo",
+    "ar": "شعار مختبر روند للصناعات الإبداعية"
+  }
+}

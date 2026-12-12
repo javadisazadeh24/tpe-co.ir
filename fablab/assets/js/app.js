@@ -330,7 +330,7 @@
   function buildMessage() {
     var meta = cartRequestMeta();
     var lines = [t('cart.orderIntro')];
-    if (meta.name) lines.push(t('form.name') + ': ' + meta.name);
+    if (meta.name) lines.push(t('cart.name') + ': ' + meta.name);
     lines.push('');
     cart.forEach(function (item, index) {
       var line = (index + 1) + '. ' + localizedTitle(item) + ' × ' + formatNumber(item.qty);
@@ -345,18 +345,19 @@
     else lines.push(t('cart.total') + ': ' + t('cart.inquiry'));
     if (meta.notes) { lines.push(''); lines.push(t('cart.notes') + ': ' + meta.notes); }
     lines.push('');
-    lines.push(t('cart.note'));
+    lines.push(t('cart.messageFooter'));
     return lines.join('\n');
   }
 
   function submitRequest() {
     if (!cart.length) return;
     var url = CFG.contact.whatsapp + '?text=' + encodeURIComponent(buildMessage());
-    window.open(url, '_blank', 'noopener');
+    var opened = null;
+    try { opened = window.open(url, '_blank', 'noopener'); } catch (e) { opened = null; }
     var confirmation = $('[data-cart-confirmation]');
     if (confirmation) {
       confirmation.hidden = false;
-      confirmation.textContent = t('cart.confirmation') + ' ' + t('cart.notConfirmed');
+      confirmation.textContent = t('cart.confirmation') + (opened ? '' : ' ' + t('cart.fallback'));
     }
   }
 

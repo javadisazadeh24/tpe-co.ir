@@ -1,8 +1,8 @@
 {
-  "schema": 1,
-  "updated": "2026-12-11",
+  "schema": 2,
+  "updated": "2026-12-12",
   "currency": "IRT",
-  "note": "Prices are in Toman and come from the supplied RAVAND store list. Images are PNG files under assets/images/products/{slug}/, named 1.png, 2.png, 3.png (max 3).",
+  "note": "Prices are in Toman and come from the supplied RAVAND store list. Product photographs are PNG files under assets/images/products/{slug}/ (slots 1.png–3.png); assets/data/product-images.json lists the files that actually exist. description, technical and seo are left empty until real values are supplied.",
   "products": [
     {
       "id": "chabahar-watchtower",
@@ -24,6 +24,56 @@
         "en": "Chabahar Maritime Watchtower — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«تمثال برج المراقبة البحرية في چابهار» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 4000000,
@@ -32,11 +82,7 @@
         "discount": 6.5
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": true
     },
     {
@@ -59,6 +105,56 @@
         "en": "Rise Up – Unity Fist — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«منحوتة «يجب النهوض» – قبضة الوحدة» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 4000000,
@@ -67,11 +163,7 @@
         "discount": 6.5
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": true
     },
     {
@@ -94,6 +186,56 @@
         "en": "This Is by the Grace of My Lord — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم «هذا من فضل ربي»» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 700000,
@@ -102,11 +244,7 @@
         "discount": 6.2
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": true
     },
     {
@@ -129,6 +267,56 @@
         "en": "Growth & Development — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم النمو والتطوير» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 3300000,
@@ -137,11 +325,7 @@
         "discount": 5.4
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": true
     },
     {
@@ -164,6 +348,56 @@
         "en": "Peace & Freedom — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم السلام والحرية» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 3300000,
@@ -172,11 +406,7 @@
         "discount": 5.4
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": true
     },
     {
@@ -199,6 +429,56 @@
         "en": "Chabahar Martian Mountains — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم جبال چابهار المريخية» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "quote",
         "min": null,
@@ -207,11 +487,7 @@
         "discount": null
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": true
     },
     {
@@ -234,6 +510,56 @@
         "en": "Mawkeb Sculpture — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم الموكب» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 750000,
@@ -242,11 +568,7 @@
         "discount": 4.3
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": true
     },
     {
@@ -269,6 +591,56 @@
         "en": "Alam Sculpture — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم العَلَم» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 850000,
@@ -277,11 +649,7 @@
         "discount": 6.2
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": true
     },
     {
@@ -304,6 +672,56 @@
         "en": "Decorative Persian Sword — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم السيف الفارسي الزخرفي» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 950000,
@@ -312,11 +730,7 @@
         "discount": 6.8
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -339,6 +753,56 @@
         "en": "Kihan Kalhor Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«فن خطي لكيهان كلهر» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 750000,
@@ -347,11 +811,7 @@
         "discount": 4.3
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -374,6 +834,56 @@
         "en": "Female Barista Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«فن خطي لباريستا» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 750000,
@@ -382,11 +892,7 @@
         "discount": 4.3
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -409,6 +915,56 @@
         "en": "Female Doctor Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«فن خطي لطبيبة» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 750000,
@@ -417,11 +973,7 @@
         "discount": 4.3
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -444,6 +996,56 @@
         "en": "Male Doctor Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«فن خطي لطبيب» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 750000,
@@ -452,11 +1054,7 @@
         "discount": 4.3
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -479,6 +1077,56 @@
         "en": "Muhammad Calligraphy Wall Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«لوحة خط اسم النبي محمد ﷺ» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 400000,
@@ -487,11 +1135,7 @@
         "discount": 13.6
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -514,6 +1158,56 @@
         "en": "Butterfly Hair Clip — a piece from the Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مشبك شعر على شكل فراشة» من مجموعة إكسسوارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 380000,
@@ -522,11 +1216,7 @@
         "discount": 7.8
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -549,6 +1239,56 @@
         "en": "Cat Kanzashi — a piece from the Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«زينة شعر كانزاشي بشكل قطة» من مجموعة إكسسوارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 250000,
@@ -557,11 +1297,7 @@
         "discount": 10.9
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -584,6 +1320,56 @@
         "en": "General Hajizadeh Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم شخصية الفريق حاجي‌زاده» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "quote",
         "min": null,
@@ -592,11 +1378,7 @@
         "discount": null
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -619,6 +1401,56 @@
         "en": "Persian Pomegranate Lady Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم سيدة إيرانية مع رمانة» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "quote",
         "min": null,
@@ -627,11 +1459,7 @@
         "discount": null
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -654,6 +1482,56 @@
         "en": "No-Face / Spirited Away Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم نو-فيس من فيلم المخطوفة» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 500000,
@@ -662,11 +1540,7 @@
         "discount": 9
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -689,6 +1563,56 @@
         "en": "Sophie Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم صوفي» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 500000,
@@ -697,11 +1621,7 @@
         "discount": 9
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -724,6 +1644,56 @@
         "en": "Howl Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم هاول» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 500000,
@@ -732,11 +1702,7 @@
         "discount": 9
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -759,6 +1725,56 @@
         "en": "Calcifer Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«ميدالية مفاتيح كالسيفر» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 224000,
@@ -767,11 +1783,7 @@
         "discount": 17.3
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -794,6 +1806,56 @@
         "en": "Itachi Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم إيتاتشي» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 600000,
@@ -802,11 +1864,7 @@
         "discount": 12.5
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -829,6 +1887,56 @@
         "en": "Rick Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم ريك» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 320000,
@@ -837,11 +1945,7 @@
         "discount": 10
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -864,6 +1968,56 @@
         "en": "Fishing Cat Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم القط الصياد» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 350000,
@@ -872,11 +2026,7 @@
         "discount": 6.2
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -899,6 +2049,56 @@
         "en": "Panda Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجسم باندا» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 280000,
@@ -907,11 +2107,7 @@
         "discount": 10
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -934,6 +2130,56 @@
         "en": "Mushroom Frog Dashboard Decor — a piece from the Car Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«زينة لوحة القيادة – ضفدع الفطر» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 200000,
@@ -942,11 +2188,7 @@
         "discount": 6.5
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -969,6 +2211,56 @@
         "en": "Lazy / Lying Dog Dashboard Decor — a piece from the Car Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«زينة لوحة القيادة – كلب مستلقٍ» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 280000,
@@ -977,11 +2269,7 @@
         "discount": 6.2
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1004,6 +2292,56 @@
         "en": "Chingis Photo-Frame Duck — a piece from the Desk Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«بطة تشينغيز الحاملة لإطار الصور» من مجموعة ديكور مكتبي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 2700000,
@@ -1012,11 +2350,7 @@
         "discount": 5
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1039,6 +2373,56 @@
         "en": "Desk Duck Decor Collection — a piece from the Desk Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مجموعة بطات للزينة المنزلية والمكتبية» من مجموعة ديكور مكتبي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 380000,
@@ -1047,11 +2431,7 @@
         "discount": 6.8
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1074,6 +2454,56 @@
         "en": "Dashboard Bunny — a piece from the Car Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«أرنب للوحة القيادة» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 250000,
@@ -1082,11 +2512,7 @@
         "discount": 3.7
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1109,6 +2535,56 @@
         "en": "Demonic Horn Sculpture — a piece from the Artificial-Stone Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«قرن شيطاني من الحجر الصناعي» من مجموعة ديكور من الحجر الصناعي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 200000,
@@ -1117,11 +2593,7 @@
         "discount": 16.7
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1144,6 +2616,56 @@
         "en": "Harry Potter Sorting Hat — a piece from the Figures & Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«قبعة التصنيف من هاري بوتر» من مجموعة مجسمات وديكور في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 210000,
@@ -1152,11 +2674,7 @@
         "discount": 8
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1179,6 +2697,56 @@
         "en": "Angel Wings Phone Holder — a piece from the Phone Stands collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«حامل هاتف بأجنحة ملائكية» من مجموعة حوامل الهواتف في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 1000000,
@@ -1187,11 +2755,7 @@
         "discount": 8.3
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1214,6 +2778,56 @@
         "en": "Rotating Phone Stand — a piece from the Phone Stands collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«حامل هاتف دوّار» من مجموعة حوامل الهواتف في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 2800000,
@@ -1222,11 +2836,7 @@
         "discount": 4.8
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1249,6 +2859,56 @@
         "en": "Skull Eyeglasses Holder — a piece from the Organizers collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«حامل نظارات بتصميم جمجمة» من مجموعة منظمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 2700000,
@@ -1257,11 +2917,7 @@
         "discount": 5
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1284,6 +2940,56 @@
         "en": "Skull Coaster — a piece from the Desk Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«قاعدة أكواب بتصميم جمجمة» من مجموعة مستلزمات المكتب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 700000,
@@ -1292,11 +2998,7 @@
         "discount": 3.3
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1319,6 +3021,56 @@
         "en": "Wall-Mounted Coat Hook — a piece from the Organizers collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«علاقة ملابس جدارية لاصقة أو بمسامير» من مجموعة منظمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 500000,
@@ -1327,11 +3079,7 @@
         "discount": 4.5
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1354,6 +3102,56 @@
         "en": "Hollyland Lark M2 Microphone Cover — a piece from the Audio Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«غطاء ميكروفون Hollyland Lark M2» من مجموعة إكسسوارات صوتية في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 1800000,
@@ -1362,11 +3160,7 @@
         "discount": 10.9
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1389,6 +3183,56 @@
         "en": "Custom Multifunction Clipboard — a piece from the Office Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«لوح كتابة متعدد الوظائف حسب الطلب» من مجموعة مستلزمات مكتبية في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "quote",
         "min": null,
@@ -1397,11 +3241,7 @@
         "discount": null
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1424,6 +3264,56 @@
         "en": "Artificial-Stone Wall Plaque – Owl — a piece from the Wall Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«لوحة بومة جدارية من الحجر الصناعي دون إضاءة» من مجموعة ديكور جداري في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 2000000,
@@ -1432,11 +3322,7 @@
         "discount": 4.5
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1459,6 +3345,56 @@
         "en": "Mercedes-Benz G-Class Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«ميدالية مفاتيح مرسيدس G-Class» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 700000,
@@ -1467,11 +3403,7 @@
         "discount": 6.2
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1494,6 +3426,56 @@
         "en": "Toothless Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«ميدالية مفاتيح توثلس – أبيض وأسود» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 230000,
@@ -1502,11 +3484,7 @@
         "discount": 7.4
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1529,6 +3507,56 @@
         "en": "Shrimp Cat Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«ميدالية مفاتيح قط الروبيان» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 224000,
@@ -1537,11 +3565,7 @@
         "discount": 17.3
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1564,6 +3588,56 @@
         "en": "Hirono Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«ميدالية مفاتيح هيرونو» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 224000,
@@ -1572,11 +3646,7 @@
         "discount": 17.3
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1599,6 +3669,56 @@
         "en": "Minato Kunai — a piece from the Anime Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«كوناي ميناتو» من مجموعة إكسسوارات الأنمي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 600000,
@@ -1607,11 +3727,7 @@
         "discount": 7.1
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1634,6 +3750,56 @@
         "en": "Ninja Kunai — a piece from the Anime Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«كوناي نينجا» من مجموعة إكسسوارات الأنمي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 600000,
@@ -1642,11 +3808,7 @@
         "discount": 7.1
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1669,6 +3831,56 @@
         "en": "Call of Duty Wall Art — a piece from the Gaming Wall Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«لوحة Call of Duty» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 400000,
@@ -1677,11 +3889,7 @@
         "discount": 10
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1704,6 +3912,56 @@
         "en": "Counter-Strike Wall Art — a piece from the Gaming Wall Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«لوحة Counter-Strike» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 400000,
@@ -1712,11 +3970,7 @@
         "discount": 10
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1739,6 +3993,56 @@
         "en": "GTA Wall Art — a piece from the Gaming Wall Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«لوحة GTA» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 400000,
@@ -1747,11 +4051,7 @@
         "discount": 10
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     },
     {
@@ -1774,6 +4074,56 @@
         "en": "Touch Switch – Partner Product — a piece from the Partner Products collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«مفتاح لمس – منتج شريك» من مجموعة منتجات الشركاء في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
+      "description": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "technical": {
+        "dimensions": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "weight": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "material": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "productionMethod": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "use": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "customization": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "specifications": []
+      },
+      "seo": {
+        "title": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        },
+        "description": {
+          "fa": "",
+          "en": "",
+          "ar": ""
+        }
+      },
       "price": {
         "status": "priced",
         "min": 2700000,
@@ -1782,11 +4132,7 @@
         "discount": 6.5
       },
       "availability": "made-to-order",
-      "images": [
-        "1.png",
-        "2.png",
-        "3.png"
-      ],
+      "images": [],
       "featured": false
     }
   ]

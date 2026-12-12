@@ -15,6 +15,50 @@ const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'produ
 const products = data.products || [];
 const page = shell({ prefix: '../../../', storeHref: '../../' });
 
+let imageManifest = { products: {} };
+try {
+  imageManifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'product-images.json'), 'utf8'));
+} catch (e) {
+  imageManifest = { products: {} };
+}
+
+function filesOf(product) {
+  const entry = imageManifest.products && imageManifest.products[product.slug];
+  return entry && entry.files ? entry.files.slice() : [];
+}
+
+function sizeOf(product, file) {
+  const entry = imageManifest.products && imageManifest.products[product.slug];
+  return entry && entry.sizes ? entry.sizes[file] || null : null;
+}
+
+function faText(value) {
+  if (!value) return '';
+  if (typeof value === 'string') return value;
+  return value.fa || '';
+}
+
+function technicalRows(product) {
+  const tech = product.technical || {};
+  const rows = [];
+  function add(label, value) {
+    const text = faText(value);
+    if (text) rows.push({ label, value: text });
+  }
+  add('ابعاد', tech.dimensions);
+  add('وزن', tech.weight);
+  add('متریال', tech.material);
+  add('روش ساخت', tech.productionMethod);
+  add('کاربرد', tech.use);
+  add('سفارشی‌سازی', tech.customization);
+  (tech.specifications || []).forEach((spec) => {
+    const label = faText(spec.label);
+    const value = faText(spec.value);
+    if (label && value) rows.push({ label, value });
+  });
+  return rows;
+}
+
 const faNumber = new Intl.NumberFormat('fa-IR', { maximumFractionDigits: 1 });
 
 function faPrice(value) {
@@ -72,22 +116,62 @@ function build(product) {
   const url = 'https://tpe-co.ir/fablab/store/products/' + product.slug + '/';
   const name = product.name.fa;
   const summary = product.summary.fa;
+  const story = faText(product.description) || summary;
   const category = product.category.fa;
+  const seo = product.seo || {};
+  const seoTitle = faText(seo.title);
+  const seoDescription = faText(seo.description) || summary;
   const quoteText = 'سلام، دربارهٔ قیمت و موجودی «' + name + '» سؤال دارم.';
   const inquiry = 'https://wa.me/989226704205?text=' + encodeURIComponent(quoteText);
-  const files = product.images && product.images.length ? product.images : ['1.png'];
-  const image = '../../../assets/images/products/' + product.slug + '/' + files[0];
+  const files = filesOf(product);
+  const imageRel = files.length
+    ? '../../../assets/images/products/' + product.slug + '/' + files[0]
+    : '';
+  const image = imageRel
+    ? 'https://tpe-co.ir/fablab/assets/images/products/' + product.slug + '/' + files[0]
+    : 'https://tpe-co.ir/fablab/assets/brand/ravand-logo.png';
+  const specs = technicalRows(product);
+  const specMarkup = specs.map((row) =>
+    '<div class="product-specs__row"><dt>' + escapeHtml(row.label) + '</dt><dd>' + escapeHtml(row.value) + '</dd></div>'
+  ).join('');
+  const galleryFrames = files.length
+    ? files.map((file, index) => {
+        const size = sizeOf(product, file);
+        const sizeAttr = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
+        return `<figure class="product-gallery__frame${index === 0 ? ' is-active' : ''}" data-frame="${index}">
+                  ${staticArt(product, 'product-art--hero')}
+                  <img src="../../../assets/images/products/${escapeHtml(product.slug)}/${escapeHtml(file)}" alt="${escapeHtml(name)}${index ? ' — ' + (index + 1) : ''}"${sizeAttr} loading="${index === 0 ? 'eager' : 'lazy'}" decoding="async" data-catalog-image>
+                  <span class="product-gallery__frame-no" dir="ltr">${String(index + 1).padStart(2, '0')}</span>
+                </figure>`;
+      }).join('')
+    : `<figure class="product-gallery__frame is-active" data-frame="0">
+         ${staticArt(product, 'product-art--hero')}
+         <span class="product-gallery__empty">عکس محصول به‌زودی</span>
+       </figure>`;
+  const galleryThumbs = files.length > 1
+    ? files.map((file, index) => {
+        const size = sizeOf(product, file);
+        const sizeAttr = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
+        return `<button class="product-gallery__thumb${index === 0 ? ' is-active' : ''}" type="button" data-thumb="${index}" aria-pressed="${index === 0 ? 'true' : 'false'}">
+                  <span class="sr-only">تصاویر محصول </span>
+                  ${staticArt(product, 'product-art--thumb')}
+                  <img src="../../../assets/images/products/${escapeHtml(product.slug)}/${escapeHtml(file)}" alt=""${sizeAttr} loading="lazy" data-catalog-image>
+                  <span class="product-gallery__thumb-no" dir="ltr">${String(index + 1).padStart(2, '0')}</span>
+                </button>`;
+      }).join('')
+    : '';
   const productSchema = {
     '@type': 'Product',
     '@id': url + '#product',
     name,
     sku: product.id,
     category,
-    description: summary,
+    description: story,
     url,
     brand: { '@type': 'Brand', name: 'RAVAND' },
     offers: offer(product, url) || undefined
   };
+  if (files.length) productSchema.image = files.map((file) => image.replace(/[^/]+$/, file));
   if (!productSchema.offers) delete productSchema.offers;
 
   const structured = {
@@ -113,8 +197,8 @@ function build(product) {
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <script>document.documentElement.classList.add('js');</script>
 
-  <title>${escapeHtml(name)} | فروشگاه روند</title>
-  <meta name="description" content="${escapeHtml(summary)}">
+  <title>${escapeHtml(seoTitle || (name + ' | فروشگاه روند'))}</title>
+  <meta name="description" content="${escapeHtml(seoDescription)}">
   <meta name="author" content="RAVAND FabLab — Tosee Pardazan Electronic Fidar Pars Ravis">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#164D3B">
@@ -127,16 +211,17 @@ function build(product) {
 
   <meta property="og:type" content="product">
   <meta property="og:site_name" content="RAVAND FabLab">
-  <meta property="og:title" content="${escapeHtml(name)}">
-  <meta property="og:description" content="${escapeHtml(summary)}">
+  <meta property="og:title" content="${escapeHtml(seoTitle || name)}">
+  <meta property="og:description" content="${escapeHtml(seoDescription)}">
   <meta property="og:url" content="${url}">
-  <meta property="og:image" content="https://tpe-co.ir/fablab/assets/brand/ravand-logo.png">
+  <meta property="og:image" content="${escapeHtml(image)}">
+  <meta property="og:image:alt" content="${escapeHtml(name)}">
   <meta property="og:locale" content="fa_IR">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="${escapeHtml(name)}">
-  <meta name="twitter:description" content="${escapeHtml(summary)}">
-  <meta name="twitter:image" content="https://tpe-co.ir/fablab/assets/brand/ravand-logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${escapeHtml(seoTitle || name)}">
+  <meta name="twitter:description" content="${escapeHtml(seoDescription)}">
+  <meta name="twitter:image" content="${escapeHtml(image)}">
 
   <link rel="icon" href="../../../assets/brand/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="../../../assets/brand/apple-touch-icon.png">
@@ -177,19 +262,10 @@ ${jsonLd(structured)}
           <div class="product__media">
             <div class="product-gallery" role="group" aria-label="تصاویر محصول" data-i18n-aria-label="product.gallery">
               <div class="product-gallery__main" data-gallery-main>
-                <figure class="product-gallery__frame is-active" data-frame="0">
-                  ${staticArt(product, 'product-art--hero')}
-                  <img src="${escapeHtml(image)}" alt="${escapeHtml(name)}" loading="eager" decoding="async" data-catalog-image>
-                  <span class="product-gallery__frame-no" dir="ltr">01</span>
-                </figure>
+                ${galleryFrames}
               </div>
-              <div class="product-gallery__thumbs" data-gallery-thumbs>
-                <button class="product-gallery__thumb is-active" type="button" data-thumb="0" aria-pressed="true">
-                  <span class="sr-only">تصاویر محصول </span>
-                  ${staticArt(product, 'product-art--thumb')}
-                  <img src="${escapeHtml(image)}" alt="" loading="lazy" data-catalog-image>
-                  <span class="product-gallery__thumb-no" dir="ltr">01</span>
-                </button>
+              <div class="product-gallery__thumbs" data-gallery-thumbs${galleryThumbs ? '' : ' hidden'}>
+                ${galleryThumbs}
               </div>
             </div>
           </div>
@@ -249,9 +325,16 @@ ${jsonLd(structured)}
             <h2 data-product-story-title data-i18n="product.story">داستان طراحی</h2>
           </div>
           <div>
-            <p data-product-story-text>${escapeHtml(summary)}</p>
+            <p data-product-story-text>${escapeHtml(story)}</p>
             <p class="product-story__note" data-product-story-note>برای استعلام قیمت، موجودی یا سفارش تعدادی، از دکمهٔ واتساپ بالا استفاده کنید.</p>
           </div>
+        </section>
+
+        <section class="product-specs" data-product-specs${specMarkup ? '' : ' hidden'}>
+          <h2 data-i18n="product.specs">مشخصات</h2>
+          <dl class="product-specs__list" data-product-specs-list>
+            ${specMarkup}
+          </dl>
         </section>
 
         <section class="product-related">
