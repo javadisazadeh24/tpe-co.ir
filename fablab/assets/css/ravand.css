@@ -539,15 +539,7 @@ html[dir="ltr"] .nav-desktop a { --origin: left; }
   background: var(--paper);
 }
 .hero__grid {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(to right, rgba(22, 77, 59, 0.055) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(22, 77, 59, 0.055) 1px, transparent 1px);
-  background-size: 84px 84px;
-  -webkit-mask-image: radial-gradient(ellipse at 62% 42%, #000 0%, transparent 74%);
-  mask-image: radial-gradient(ellipse at 62% 42%, #000 0%, transparent 74%);
+  display: none;
 }
 .hero__wash {
   position: absolute;
@@ -558,7 +550,7 @@ html[dir="ltr"] .nav-desktop a { --origin: left; }
   border-radius: 50%;
   background: radial-gradient(circle, rgba(182, 160, 106, 0.16) 0%, rgba(182, 160, 106, 0) 62%);
   pointer-events: none;
-  animation: wash-breathe 12s ease-in-out infinite alternate;
+  animation: wash-breathe 8s ease-in-out infinite alternate;
 }
 .hero__lineart {
   position: absolute;
@@ -1846,6 +1838,7 @@ html[lang="en"] .cart-drawer__title { font-family: var(--font-en); font-size: 1.
 html[lang="ar"] .cart-drawer__title { font-family: var(--font-ar); font-size: 1.25rem; font-weight: 700; }
 .cart-drawer__count { font-size: 0.66rem; color: var(--gray); }
 .cart-drawer__close {
+
   width: 38px;
   height: 38px;
   display: grid;
