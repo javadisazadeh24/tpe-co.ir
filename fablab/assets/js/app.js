@@ -16,6 +16,7 @@
   var lastFocus = null;
   var menuOpen = false;
   var cartOpen = false;
+  var selectedPlatform = CFG.defaultOrderPlatform;
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- small utilities ---------- */
@@ -133,12 +134,13 @@
     });
 
     var current = $('[data-current-lang]');
-    if (current) current.textContent = t('lang.' + lang, lang);
+    if (current) current.textContent = lang.toUpperCase();
 
     updateMeta(lang);
-    updateWhatsAppLinks(lang);
+    updateMessengerLinks(lang);
     renderCart();
     updateRecipientLabels();
+    updateOrderPlatform();
 
     if (!opts || opts.persist !== false) {
       try { localStorage.setItem(CFG.storage.lang, lang); } catch (e) {}
@@ -161,12 +163,18 @@
 
   /* ---------- contact links ---------- */
 
-  function updateWhatsAppLinks(lang) {
-    $$('[data-whatsapp]').forEach(function (link) {
-      var text = t('contact.whatsappText', lang);
-      link.setAttribute('href', CFG.contact.whatsapp + '?text=' + encodeURIComponent(text));
-      link.setAttribute('target', '_blank');
-      link.setAttribute('rel', 'noopener');
+  function updateMessengerLinks(lang) {
+    var texts = {
+      whatsapp: t('contact.whatsappText', lang),
+      telegram: t('contact.telegramText', lang)
+    };
+    (CFG.orderPlatforms || []).forEach(function (platform) {
+      $$('[data-messenger="' + platform.id + '"], [data-' + platform.id + ']').forEach(function (link) {
+        var text = texts[platform.id] || texts.whatsapp;
+        link.setAttribute('href', platform.href(text));
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener');
+      });
     });
   }
 
@@ -266,13 +274,25 @@
 
     list.innerHTML = cart.map(function (item) {
       var title = localizedTitle(item);
-      var linePrice = item.priceFinal === null || item.priceFinal === undefined
-        ? '<span class="cart-item__pending">' + escapeHtml(t('cart.pendingPrice')) + '</span>'
-        : '<span class="cart-item__price">' + escapeHtml(formatPrice(item.priceFinal)) + '</span>';
+      var url = CFG.productUrl(item.slug);
+      var priced = item.priceFinal !== null && item.priceFinal !== undefined;
+      var linePrice = priced
+        ? '<span class="cart-item__price">' + escapeHtml(formatPrice(item.priceFinal)) + '</span>'
+        : '<span class="cart-item__pending">' + escapeHtml(t('cart.pendingPrice')) + '</span>';
+      var thumb = '' +
+        '<a class="cart-item__thumb" href="' + escapeHtml(url) + '" aria-label="' + escapeHtml(t('common.viewDetails') + ' — ' + title) + '">' +
+          '<span class="cart-item__thumb-art" aria-hidden="true">' +
+            '<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" stroke-width="1.2"/>' +
+            '<ellipse cx="24" cy="24" rx="19" ry="8" fill="none" stroke="#B6A06A" stroke-width="1.1" transform="rotate(-34 24 24)"/>' +
+            '<circle cx="24" cy="24" r="4" fill="currentColor"/></svg>' +
+          '</span>' +
+          (item.image ? '<img src="' + escapeHtml(item.image) + '" alt="" loading="lazy" decoding="async" data-fallback="' + escapeHtml(title) + '">' : '') +
+        '</a>';
       return '' +
         '<li class="cart-item" data-cart-id="' + escapeHtml(item.id) + '">' +
+          thumb +
           '<div class="cart-item__main">' +
-            '<p class="cart-item__title">' + escapeHtml(title) + '</p>' +
+            '<a class="cart-item__title" href="' + escapeHtml(url) + '">' + escapeHtml(title) + '</a>' +
             '<p class="cart-item__cat">' + escapeHtml(localizedField(item.category)) + '</p>' +
             '<div class="cart-item__row">' +
               '<div class="qty" role="group" aria-label="' + escapeHtml(t('cart.qty')) + '">' +
@@ -282,6 +302,9 @@
               '</div>' +
               linePrice +
             '</div>' +
+            '<a class="cart-item__link" href="' + escapeHtml(url) + '">' + escapeHtml(t('common.viewDetails')) +
+              '<svg aria-hidden="true"><use href="#icon-arrow"></use></svg>' +
+            '</a>' +
           '</div>' +
           '<button type="button" class="cart-item__remove" data-cart-remove="' + escapeHtml(item.id) + '" aria-label="' + escapeHtml(t('cart.remove')) + '">' +
             '<svg aria-hidden="true"><use href="#icon-close"></use></svg>' +
@@ -290,6 +313,7 @@
     }).join('');
 
     updateTotals();
+    initImageFallbacks();
   }
 
   function updateTotals() {
@@ -329,7 +353,7 @@
 
   function buildMessage() {
     var meta = cartRequestMeta();
-    var lines = [t('cart.orderIntro')];
+    var lines = [t('cart.requestTitle'), '', t('cart.orderIntro')];
     if (meta.name) lines.push(t('cart.name') + ': ' + meta.name);
     lines.push('');
     cart.forEach(function (item, index) {
@@ -349,15 +373,47 @@
     return lines.join('\n');
   }
 
+  function currentPlatform() {
+    var platforms = CFG.orderPlatforms || [];
+    return platforms.filter(function (p) { return p.id === selectedPlatform; })[0] || platforms[0] || {
+      id: 'whatsapp',
+      labelKey: 'common.whatsapp',
+      icon: 'icon-whatsapp',
+      checkoutKey: 'cart.checkoutWhatsapp',
+      noteKey: 'cart.noteWhatsapp',
+      href: function (message) { return CFG.contact.whatsapp + '?text=' + encodeURIComponent(message); }
+    };
+  }
+
+  /* The checkout button, its icon and the explanatory note follow the chosen
+     platform; the message itself always comes from the single buildMessage(). */
+  function updateOrderPlatform() {
+    var platform = currentPlatform();
+    var label = $('[data-cart-checkout-label]');
+    if (label) label.textContent = t(platform.checkoutKey);
+    var use = $('[data-cart-checkout-icon] use');
+    if (use) use.setAttribute('href', '#' + platform.icon);
+    var note = $('[data-cart-note]');
+    if (note) note.textContent = t(platform.noteKey);
+    $$('[data-order-platform]').forEach(function (input) {
+      var active = input.value === platform.id;
+      input.checked = active;
+      var choice = input.closest('[data-platform-choice]');
+      if (choice) choice.classList.toggle('is-active', active);
+    });
+  }
+
   function submitRequest() {
     if (!cart.length) return;
-    var url = CFG.contact.whatsapp + '?text=' + encodeURIComponent(buildMessage());
+    var platform = currentPlatform();
+    var url = platform.href(buildMessage());
     var opened = null;
     try { opened = window.open(url, '_blank', 'noopener'); } catch (e) { opened = null; }
     var confirmation = $('[data-cart-confirmation]');
     if (confirmation) {
       confirmation.hidden = false;
-      confirmation.textContent = t('cart.confirmation') + (opened ? '' : ' ' + t('cart.fallback'));
+      confirmation.textContent = t('cart.confirmation').replace('{platform}', t(platform.labelKey)) +
+        (opened ? '' : ' ' + t('cart.fallback'));
     }
   }
 
@@ -643,15 +699,23 @@
         var remove = e.target.closest('[data-cart-remove]');
         if (inc) {
           var item = cart.filter(function (i) { return i.id === inc.getAttribute('data-cart-inc'); })[0];
-          if (item) setQty(item.id, item.qty + 1);
+          if (item) { setQty(item.id, item.qty + 1); showToast(t('cart.qtyChanged'), 'added'); }
         }
         if (dec) {
           var item2 = cart.filter(function (i) { return i.id === dec.getAttribute('data-cart-dec'); })[0];
-          if (item2) setQty(item2.id, item2.qty - 1);
+          if (item2) { setQty(item2.id, item2.qty - 1); showToast(t('cart.qtyChanged'), 'added'); }
         }
         if (remove) removeFromCart(remove.getAttribute('data-cart-remove'));
       });
     }
+
+    $$('[data-order-platform]').forEach(function (input) {
+      input.addEventListener('change', function () {
+        if (!input.checked) return;
+        selectedPlatform = input.value;
+        updateOrderPlatform();
+      });
+    });
 
     var checkout = $('[data-cart-checkout]');
     if (checkout) checkout.addEventListener('click', submitRequest);
@@ -709,6 +773,17 @@
       clear: function () { cart = []; saveCart(); }
     },
     productUrl: CFG.productUrl,
-    imageUrl: CFG.productImage
+    imageUrl: CFG.productImage,
+    order: {
+      platforms: (CFG.orderPlatforms || []).map(function (p) { return p.id; }),
+      get platform() { return currentPlatform().id; },
+      select: function (id) {
+        if ((CFG.orderPlatforms || []).some(function (p) { return p.id === id; })) {
+          selectedPlatform = id;
+          updateOrderPlatform();
+        }
+      },
+      message: buildMessage
+    }
   };
 })();

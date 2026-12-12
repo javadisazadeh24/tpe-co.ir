@@ -70,6 +70,7 @@
       tel: 'tel:+989226704205',
       sms: 'sms:+989226704205',
       whatsapp: 'https://wa.me/989226704205',
+      telegram: 'https://t.me/RAVAND_FabLab',
       email: 'usb.tpe.co@gmail.com',
       address: {
         fa: 'زاهدان، پارک علم و فناوری سیستان و بلوچستان، فب‌لب روند',
@@ -81,8 +82,38 @@
     social: {
       instagram: 'https://instagram.com/Ravand_FabLab',
       linkedin: 'https://www.linkedin.com/company/tpe-co/',
+      telegram: 'https://t.me/RAVAND_FabLab',
       website: 'https://tpe-co.ir/'
     },
+
+    /* Order channels — the single extensible list used by the cart and the
+       product inquiry buttons. Add a platform here only; no message text is
+       ever duplicated. Bale is intentionally not present. */
+    orderPlatforms: [
+      {
+        id: 'whatsapp',
+        labelKey: 'common.whatsapp',
+        ariaKey: 'a11y.whatsapp',
+        icon: 'icon-whatsapp',
+        checkoutKey: 'cart.checkoutWhatsapp',
+        noteKey: 'cart.noteWhatsapp',
+        href: function (message) {
+          return CFG.contact.whatsapp + '?text=' + encodeURIComponent(message);
+        }
+      },
+      {
+        id: 'telegram',
+        labelKey: 'common.telegram',
+        ariaKey: 'a11y.telegram',
+        icon: 'icon-telegram',
+        checkoutKey: 'cart.checkoutTelegram',
+        noteKey: 'cart.noteTelegram',
+        href: function (message) {
+          return CFG.contact.telegram + '?text=' + encodeURIComponent(message);
+        }
+      }
+    ],
+    defaultOrderPlatform: 'whatsapp',
 
     paths: {
       home: clean(base),

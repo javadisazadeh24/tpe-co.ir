@@ -1,28 +1,34 @@
 # Hero video slot
 
-The circular hero frame is wired for the approved RAVAND introduction clip.
-No video is committed here yet — the CEO has not delivered the final file, and
-an unrelated clip must not be substituted.
+The circular hero frame plays the approved RAVAND introduction clip.
 
-## Required files
+## Current files
 
 | File | Purpose | Status |
 | --- | --- | --- |
-| `ravand-intro.mp4` | primary source (H.264, muted, loop) | awaiting CEO file |
-| `ravand-intro.webm` | optional alternative source | awaiting CEO file |
-| `../images/ravand-intro-poster.webp` | poster / reduced-motion still | awaiting CEO file |
+| `ravand-intro.mp4` | primary source (H.264, 720x1280, ~10s, silent) | active — `heroVideo` points to it |
+| `ravand-intro.webm` | optional alternative source | not supplied; inactive |
+| `../images/ravand-intro-poster.webp` | poster / reduced-motion still | not supplied; inactive |
 
-## How to activate
+## History / root cause
 
-1. Put the approved files at the paths above (keep the names exactly).
-2. In `assets/data/site-media.json`, copy those relative paths into the active
-   fields `heroVideo`, `heroVideoWebm` and `heroVideoPoster`.
-3. Fill `heroVideoAlt` in Persian, English and Arabic if the clip needs a
-   description.
+The approved clip was committed as `ravand-intro.mp4.MP4` — a double extension
+with an uppercase `.MP4`. Because the agreed path was `ravand-intro.mp4`, the
+loader never found it and `site-media.json` still had empty active fields. The
+file was verified (MP4 `ftypmp42`, playable, 720x1280, 10.02s) and restored to
+the correct path. Its content is the RAVAND workshop/process clip with the
+brand overlay; it is not the legacy root-level `/videos/hero-video.mp4`.
 
-The frame keeps `object-fit: cover`, the circular mask, muted autoplay,
-`playsinline` and loop. The video is only requested when the hero is close to
-the viewport. With `prefers-reduced-motion: reduce` it does not play
-automatically and the poster (or the designed placeholder) is shown.
+## How it behaves
 
-Do not point an active media field at a file that does not exist.
+- Inside the existing circular frame, `object-fit: cover`, muted, autoplay,
+  `playsinline`, loop, no native controls.
+- Loading starts only when the hero is near the viewport (`IntersectionObserver`).
+- `prefers-reduced-motion: reduce` keeps the clip unloaded and shows the
+  branded placeholder instead.
+- Any `error` (network or decode) falls back to the branded placeholder; it
+  never shows a misleading play button or an unrelated stock image.
+
+If a real WebM or poster is supplied later, put it at the path above and copy
+the relative path into `heroVideoWebm` / `heroVideoPoster` in
+`assets/data/site-media.json`. Never point an active field at a missing file.

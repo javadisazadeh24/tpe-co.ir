@@ -125,22 +125,41 @@
     if (promise && promise.catch) promise.catch(function () { /* poster stays visible */ });
   }
 
+  function onVideoMetadata() {
+    if (!heroVideo || !videoConfigured) return;
+    if (!heroVideo.videoWidth || !heroVideo.videoHeight) {
+      console.warn('RAVAND hero video: no usable video dimensions');
+      onVideoError();
+    }
+  }
+
   function onVideoReady() {
-    if (!videoConfigured || !heroFrame) return;
+    if (!videoConfigured || !heroFrame || !heroVideo) return;
+    if (!heroVideo.videoWidth || !heroVideo.videoHeight) {
+      onVideoError();
+      return;
+    }
     heroFrame.classList.add('has-video');
     heroFrame.classList.remove('hero__frame--pending', 'has-image');
     if (heroImage) heroImage.hidden = true;
     if (heroPlaceholder) heroPlaceholder.hidden = true;
-    if (reduceMotion && !heroVideo.poster) {
-      heroVideo.pause();
-      showPlaceholder();
-      videoConfigured = false;
-      return;
-    }
+    /* Silence and inline playback are set in markup and enforced here so
+       Safari/iOS cannot fall back to a fullscreen or audible player. */
+    heroVideo.muted = true;
+    heroVideo.defaultMuted = true;
+    heroVideo.playsInline = true;
+    heroVideo.loop = true;
+    heroVideo.removeAttribute('controls');
     tryPlay();
   }
 
-  function onVideoError() {
+  function onVideoError(event) {
+    if (event && event.target && event.target.tagName === 'SOURCE') {
+      /* A single failed <source> is normal until the next one is tried. */
+      return;
+    }
+    if (!videoConfigured) return;
+    console.warn('RAVAND hero video failed to load; showing the branded fallback');
     videoConfigured = false;
     if (heroVideo) heroVideo.pause();
     if (videoObserver) { videoObserver.disconnect(); videoObserver = null; }
@@ -169,9 +188,16 @@
     var mp4 = media && media.heroVideo ? resolveAsset(media.heroVideo) : '';
     var webm = media && media.heroVideoWebm ? resolveAsset(media.heroVideoWebm) : '';
     if (!mp4 && !webm) return;
+    /* Reduced motion: never request the clip; keep the static branded frame. */
+    if (reduceMotion) return;
 
     videoConfigured = true;
     heroVideo.poster = media && media.heroVideoPoster ? resolveAsset(media.heroVideoPoster) : '';
+    heroVideo.muted = true;
+    heroVideo.defaultMuted = true;
+    heroVideo.playsInline = true;
+    heroVideo.loop = true;
+    heroVideo.removeAttribute('controls');
     if (media && media.heroVideoAlt) {
       var alt = localized(media.heroVideoAlt, '');
       if (alt) heroVideo.setAttribute('aria-label', alt);
@@ -182,8 +208,12 @@
       else source.removeAttribute('data-src');
     });
 
+    heroVideo.addEventListener('loadedmetadata', onVideoMetadata);
     heroVideo.addEventListener('loadeddata', onVideoReady);
     heroVideo.addEventListener('error', onVideoError);
+    videoSources.forEach(function (source) {
+      source.addEventListener('error', onVideoError);
+    });
 
     if ('IntersectionObserver' in window) {
       videoObserver = new IntersectionObserver(function (entries) {
