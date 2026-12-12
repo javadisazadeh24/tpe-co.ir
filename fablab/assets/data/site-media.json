@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "updated": "2026-12-12",
-  "note": "Hero and social-preview media for the RAVAND landing page. Active paths are empty until the CEO approves and supplies the real files; the circular frame keeps its designed placeholder meanwhile. Paths in videoPlan are the agreed targets, not files that exist yet. Never point an active field at a missing file.",
+  "note": "Hero and social-preview media for the RAVAND landing page. The approved RAVAND introduction clip is committed at assets/videos/ravand-intro.mp4 (720x1280, H.264, ~10s, silent). The optional WebM and poster are still absent, so those active fields stay empty and the designed fallback is used. Never point an active field at a missing file.",
   "heroImage": "",
   "heroWidth": null,
   "heroHeight": null,
@@ -16,7 +16,7 @@
     "en": "",
     "ar": ""
   },
-  "heroVideo": "",
+  "heroVideo": "assets/videos/ravand-intro.mp4",
   "heroVideoWebm": "",
   "heroVideoPoster": "",
   "heroVideoAlt": {
@@ -25,11 +25,11 @@
     "ar": "فيديو تعريف روند"
   },
   "videoPlan": {
-    "status": "awaiting-ceo-file",
+    "status": "mp4-active-webm-and-poster-optional",
     "mp4": "assets/videos/ravand-intro.mp4",
     "webm": "assets/videos/ravand-intro.webm",
     "poster": "assets/images/ravand-intro-poster.webp",
-    "note": "Place the approved AI introduction clip at these paths, then copy the same relative paths into heroVideo / heroVideoWebm / heroVideoPoster. The legacy /videos/hero-video.mp4 at the repository root is an older TPE corporate clip and must not be used as a substitute."
+    "note": "The approved clip was committed with an accidental double extension (ravand-intro.mp4.MP4) and was therefore never found by the agreed path. It is now restored to ravand-intro.mp4 and referenced by heroVideo. WebM and poster remain optional and are not activated until real files exist. The legacy /videos/hero-video.mp4 at the repository root is an older TPE corporate clip and must not be used as a substitute."
   },
   "ogImage": "",
   "ogAlt": {

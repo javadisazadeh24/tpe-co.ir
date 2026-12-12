@@ -11,6 +11,8 @@
   var CFG = window.RAVAND_CONFIG;
   var R = window.RAVAND;
   var C = window.RAVAND_CATALOG;
+  var PLACEHOLDER = window.RAVAND_PLACEHOLDER;
+  var DIMENSIONS = window.RAVAND_DIMENSIONS;
 
   var state = {
     product: null,
@@ -56,7 +58,11 @@
       var text = R.localizedField(value);
       if (text) rows.push({ label: t(labelKey), value: text });
     }
-    add('product.dimensions', tech.dimensions);
+    var rawDimensions = tech.dimensions
+      ? (tech.dimensions.fa || tech.dimensions.en || tech.dimensions.ar || '')
+      : '';
+    var dimensions = DIMENSIONS ? DIMENSIONS.format(rawDimensions, lang()) : R.localizedField(tech.dimensions);
+    add('product.dimensions', dimensions);
     add('product.weight', tech.weight);
     add('product.material', tech.material);
     add('product.method', tech.productionMethod);
@@ -70,22 +76,34 @@
     return rows;
   }
 
+  function placeholder(className) {
+    if (!PLACEHOLDER) return '';
+    return PLACEHOLDER.markup({
+      logo: CFG.base + 'assets/brand/ravand-logo.png',
+      className: className,
+      labelKey: 'brand.mark'
+    });
+  }
+
   function galleryFrames() {
     var product = state.product;
     var files = C.filesOf(product);
+    /* The first image is high priority; the remaining ones (at most two) are
+       eager too, so switching frames never starts a download on click. */
     if (!files.length) {
-      return '' +
-        '<figure class="product-gallery__frame is-active" data-frame="0">' +
-          C.art(product, { className: 'product-art--hero' }) +
-          '<span class="product-gallery__empty">' + esc(t('product.imagePlaceholder')) + '</span>' +
-        '</figure>';
+      return '<figure class="product-gallery__frame is-active" data-frame="0" data-empty>' +
+        placeholder('ravand-placeholder--hero') +
+        '<span class="sr-only">' + esc(t('product.imagePlaceholder')) + '</span>' +
+      '</figure>';
     }
     return files.map(function (file, index) {
+      var size = C.sizeOf(product, file);
+      var sizeAttr = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
       return '' +
         '<figure class="product-gallery__frame' + (index === state.thumb ? ' is-active' : '') + '" data-frame="' + index + '">' +
-          C.art(product, { className: 'product-art--hero' }) +
-          '<img src="' + esc(C.imageUrl(product, file)) + '" alt="' + esc(nameOf(product) + ' — ' + R.formatNumber(index + 1)) + '" ' +
-            'loading="' + (index === 0 ? 'eager' : 'lazy') + '" decoding="async" data-catalog-image>' +
+          placeholder('ravand-placeholder--hero') +
+          '<img class="zoom-image" src="' + esc(C.imageUrl(product, file)) + '" alt="' + esc(nameOf(product) + ' — ' + R.formatNumber(index + 1)) + '" ' + sizeAttr +
+            ' loading="eager" decoding="async" fetchpriority="' + (index === 0 ? 'high' : 'auto') + '" data-catalog-image>' +
           '<span class="product-gallery__frame-no" dir="ltr">' + esc(String(index + 1).padStart(2, '0')) + '</span>' +
         '</figure>';
     }).join('');
@@ -96,12 +114,14 @@
     var files = C.filesOf(product);
     if (files.length < 2) return '';
     return files.map(function (file, index) {
+      var size = C.sizeOf(product, file);
+      var sizeAttr = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
       return '' +
         '<button class="product-gallery__thumb' + (index === state.thumb ? ' is-active' : '') + '" type="button" ' +
           'data-thumb="' + index + '" aria-pressed="' + (index === state.thumb ? 'true' : 'false') + '">' +
-          '<span class="sr-only">' + esc(t('product.gallery')) + ' </span>' +
-          C.art(product, { className: 'product-art--thumb' }) +
-          '<img src="' + esc(C.imageUrl(product, file)) + '" alt="" loading="lazy" data-catalog-image>' +
+          '<span class="sr-only">' + esc(t('product.gallery')) + ' ' + esc(R.formatNumber(index + 1)) + '</span>' +
+          placeholder('ravand-placeholder--thumb') +
+          '<img src="' + esc(C.imageUrl(product, file)) + '" alt="" ' + sizeAttr + ' loading="eager" decoding="async" data-catalog-image>' +
           '<span class="product-gallery__thumb-no" dir="ltr">' + esc(String(index + 1).padStart(2, '0')) + '</span>' +
         '</button>';
     }).join('');
@@ -116,6 +136,7 @@
       el.galleryThumbs.hidden = !thumbs;
     }
     if (R.refreshImages) R.refreshImages();
+    zoomReset();
   }
 
   function setThumb(index) {
@@ -129,15 +150,186 @@
       thumb.classList.toggle('is-active', active);
       thumb.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
+    /* Changing the image always returns zoom to its initial state. */
+    zoomReset();
+  }
+
+  /* ---------- mouse / touch zoom (product page only) ---------- */
+
+  var zoom = {
+    scale: 1,
+    x: 0,
+    y: 0,
+    originX: 50,
+    originY: 50,
+    pointers: {},
+    lastDistance: 0,
+    dragging: false,
+    lastX: 0,
+    lastY: 0,
+    active: false
+  };
+
+  function activeImage() {
+    return el.galleryMain ? $('[data-frame].is-active img.zoom-image', el.galleryMain) : null;
+  }
+
+  function updateZoomUI() {
+    if (el.galleryMain) {
+      el.galleryMain.classList.toggle('is-zoomable', zoom.scale === 1);
+      el.galleryMain.classList.toggle('is-zoomed', zoom.scale > 1);
+    }
+    if (el.zoomValue) {
+      var n = zoom.scale.toFixed(2).replace(/\.?0+$/, '');
+      el.zoomValue.textContent = R.formatNumber(Number(n), lang()) + '×';
+    }
+    if (el.zoomIn) el.zoomIn.disabled = zoom.scale >= 4;
+    if (el.zoomOut) el.zoomOut.disabled = zoom.scale <= 1;
+  }
+
+  function applyZoom(animate) {
+    var img = activeImage();
+    if (!img) { updateZoomUI(); return; }
+    img.classList.toggle('is-animating', !!animate);
+    img.style.transformOrigin = zoom.originX + '% ' + zoom.originY + '%';
+    img.style.transform = 'translate(' + zoom.x.toFixed(2) + 'px,' + zoom.y.toFixed(2) + 'px) scale(' + zoom.scale.toFixed(3) + ')';
+    updateZoomUI();
+  }
+
+  function setZoom(next, originX, originY, animate) {
+    var scaled = Math.min(4, Math.max(1, next));
+    if (scaled === zoom.scale && zoom.x === 0 && zoom.y === 0) { updateZoomUI(); return; }
+    zoom.scale = scaled;
+    if (typeof originX === 'number') zoom.originX = originX;
+    if (typeof originY === 'number') zoom.originY = originY;
+    if (zoom.scale === 1) { zoom.x = 0; zoom.y = 0; zoom.originX = 50; zoom.originY = 50; }
+    applyZoom(animate);
+  }
+
+  function zoomReset() {
+    zoom.scale = 1;
+    zoom.x = 0;
+    zoom.y = 0;
+    zoom.originX = 50;
+    zoom.originY = 50;
+    zoom.dragging = false;
+    zoom.pointers = {};
+    if (el.galleryMain) el.galleryMain.classList.remove('is-dragging');
+    applyZoom(false);
+  }
+
+  function pointOrigin(event) {
+    if (!el.galleryMain) return [50, 50];
+    var rect = el.galleryMain.getBoundingClientRect();
+    return [
+      Math.min(100, Math.max(0, ((event.clientX - rect.left) / rect.width) * 100)),
+      Math.min(100, Math.max(0, ((event.clientY - rect.top) / rect.height) * 100))
+    ];
+  }
+
+  function bindZoom() {
+    if (!el.galleryMain || el.galleryMain.getAttribute('data-zoom-bound')) return;
+    el.galleryMain.setAttribute('data-zoom-bound', '1');
+    zoomReset();
+
+    el.galleryMain.addEventListener('wheel', function (event) {
+      if (!activeImage()) return;
+      var origin = pointOrigin(event);
+      var step = event.deltaY < 0 ? 0.25 : -0.25;
+      var next = Math.min(4, Math.max(1, zoom.scale + step));
+      /* Let the page scroll normally unless a zoom step is actually possible. */
+      if (next === zoom.scale) return;
+      event.preventDefault();
+      setZoom(next, origin[0], origin[1], false);
+    }, { passive: false });
+
+    el.galleryMain.addEventListener('pointerenter', function () { zoom.active = true; });
+    el.galleryMain.addEventListener('pointerleave', function () {
+      zoom.active = false;
+      if (zoom.dragging) endDrag(null);
+    });
+    el.galleryMain.addEventListener('focusin', function () { zoom.active = true; });
+    el.galleryMain.addEventListener('focusout', function () { zoom.active = false; });
+
+    el.galleryMain.addEventListener('pointerdown', function (event) {
+      if (!activeImage()) return;
+      zoom.pointers[event.pointerId] = { x: event.clientX, y: event.clientY };
+      if (Object.keys(zoom.pointers).length === 2) {
+        var pts = Object.keys(zoom.pointers).map(function (id) { return zoom.pointers[id]; });
+        zoom.lastDistance = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1;
+        return;
+      }
+      if (zoom.scale <= 1) return;
+      zoom.dragging = true;
+      zoom.lastX = event.clientX;
+      zoom.lastY = event.clientY;
+      el.galleryMain.classList.add('is-dragging');
+      try { el.galleryMain.setPointerCapture(event.pointerId); } catch (e) { /* ignore */ }
+    });
+
+    el.galleryMain.addEventListener('pointermove', function (event) {
+      if (!zoom.pointers[event.pointerId]) return;
+      zoom.pointers[event.pointerId] = { x: event.clientX, y: event.clientY };
+      var ids = Object.keys(zoom.pointers);
+      if (ids.length === 2) {
+        var pts = ids.map(function (id) { return zoom.pointers[id]; });
+        var distance = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1;
+        setZoom(zoom.scale * (distance / zoom.lastDistance), 50, 50, false);
+        zoom.lastDistance = distance;
+        return;
+      }
+      if (!zoom.dragging) return;
+      zoom.x += event.clientX - zoom.lastX;
+      zoom.y += event.clientY - zoom.lastY;
+      zoom.lastX = event.clientX;
+      zoom.lastY = event.clientY;
+      applyZoom(false);
+    });
+
+    function endDrag(event) {
+      if (event) {
+        delete zoom.pointers[event.pointerId];
+        try { el.galleryMain.releasePointerCapture(event.pointerId); } catch (e) { /* ignore */ }
+      }
+      if (Object.keys(zoom.pointers).length < 2) zoom.lastDistance = 0;
+      zoom.dragging = false;
+      el.galleryMain.classList.remove('is-dragging');
+    }
+    el.galleryMain.addEventListener('pointerup', endDrag);
+    el.galleryMain.addEventListener('pointercancel', endDrag);
+
+    if (el.zoomIn) el.zoomIn.addEventListener('click', function () { setZoom(zoom.scale + 0.25, 50, 50, true); });
+    if (el.zoomOut) el.zoomOut.addEventListener('click', function () { setZoom(zoom.scale - 0.25, 50, 50, true); });
+    if (el.zoomResetBtn) el.zoomResetBtn.addEventListener('click', zoomReset);
+
+    doc.addEventListener('keydown', function (event) {
+      if (event.target && /^(INPUT|TEXTAREA|SELECT)$/.test(event.target.tagName)) return;
+      if (event.key === 'Escape' && zoom.scale > 1) { zoomReset(); return; }
+      if (!zoom.active && zoom.scale === 1) return;
+      if (event.key === '+' || event.key === '=') { event.preventDefault(); setZoom(zoom.scale + 0.25, 50, 50, true); }
+      else if (event.key === '-' || event.key === '_') { event.preventDefault(); setZoom(zoom.scale - 0.25, 50, 50, true); }
+      else if (event.key === '0') { event.preventDefault(); zoomReset(); }
+    });
   }
 
   function inquiryMessage(product) {
-    return t('product.quoteWhatsApp').replace('{name}', nameOf(product));
+    return t('product.quoteMessage')
+      .replace('{name}', nameOf(product))
+      .replace('{link}', CFG.productUrl(product.slug));
   }
 
   function updateInquiry() {
-    if (!el.inquiry || !state.product) return;
-    el.inquiry.setAttribute('href', CFG.contact.whatsapp + '?text=' + encodeURIComponent(inquiryMessage(state.product)));
+    if (!state.product) return;
+    var message = inquiryMessage(state.product);
+    $$('[data-product-inquiry]').forEach(function (link) {
+      var platform = (CFG.orderPlatforms || []).filter(function (p) {
+        return p.id === link.getAttribute('data-product-inquiry');
+      })[0];
+      if (!platform) return;
+      link.setAttribute('href', platform.href(message));
+      link.setAttribute('target', '_blank');
+      link.setAttribute('rel', 'noopener');
+    });
   }
 
   function renderSpecs() {
