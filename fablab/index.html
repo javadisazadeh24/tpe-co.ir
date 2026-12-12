@@ -135,7 +135,6 @@
         <a href="#top" data-i18n="nav.home">آغاز</a>
         <a href="#about" data-i18n="nav.about">درباره روند</a>
         <a href="#capabilities" data-i18n="nav.capabilities">توانمندی‌ها</a>
-        <a href="#work" data-i18n="nav.work">نمونه‌کارها</a>
         <a href="store/" data-i18n="nav.store">فروشگاه</a>
         <a href="#contact" data-i18n="nav.contact">تماس</a>
       </nav>
@@ -188,9 +187,8 @@
       <a href="#top" data-menu-link><span>01</span><span data-i18n="nav.home">آغاز</span></a>
       <a href="#about" data-menu-link><span>02</span><span data-i18n="nav.about">درباره روند</span></a>
       <a href="#capabilities" data-menu-link><span>03</span><span data-i18n="nav.capabilities">توانمندی‌ها</span></a>
-      <a href="#work" data-menu-link><span>04</span><span data-i18n="nav.work">نمونه‌کارها</span></a>
-      <a href="store/" data-menu-link><span>05</span><span data-i18n="nav.store">فروشگاه</span></a>
-      <a href="#contact" data-menu-link><span>06</span><span data-i18n="nav.contact">تماس</span></a>
+      <a href="store/" data-menu-link><span>04</span><span data-i18n="nav.store">فروشگاه</span></a>
+      <a href="#contact" data-menu-link><span>05</span><span data-i18n="nav.contact">تماس</span></a>
     </nav>
 
     <div class="menu-panel__foot">
@@ -276,6 +274,10 @@
           </div>
           <div class="hero__frame hero__frame--pending" data-hero-frame data-image-wrap>
             <img data-hero-image alt="" width="1200" height="1500" decoding="async" hidden>
+            <video class="hero__video" data-hero-video muted playsinline loop autoplay preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture>
+              <source data-hero-video-source="webm" type="video/webm">
+              <source data-hero-video-source="mp4" type="video/mp4">
+            </video>
             <div class="hero__placeholder" data-hero-placeholder>
               <span class="hero__placeholder-kicker" dir="ltr" data-i18n="hero.placeholderKicker">RAVAND · SELECTED IMAGE</span>
               <span class="hero__placeholder-word" aria-hidden="true">روند</span>
@@ -572,122 +574,13 @@
       </div>
     </section>
 
-    <!-- ============ Work ============ -->
-    <section class="section work" id="work">
-      <div class="shell">
-        <div class="section-head">
-          <div data-reveal>
-            <p class="section-label">
-              <span class="section-label__index">05</span>
-              <span data-i18n="work.label">نمونه‌کارها</span>
-              <span class="section-label__line" aria-hidden="true"></span>
-            </p>
-            <h2 class="section-title display" data-i18n="work.title">آثاری از دل روند</h2>
-          </div>
-          <p class="section-intro section-head__aside" data-reveal data-i18n="work.lead">چند نمونه از مسیرهایی که با هم ساخته‌ایم.</p>
-        </div>
-
-        <div class="work__filters" role="group" aria-label="Filter work">
-          <button class="work__filter is-active" type="button" data-filter="all" aria-pressed="true" data-i18n="work.filterAll">همه</button>
-          <button class="work__filter" type="button" data-filter="sculpture" aria-pressed="false" data-i18n="work.filterSculpture">تندیس و المان</button>
-          <button class="work__filter" type="button" data-filter="line" aria-pressed="false" data-i18n="work.filterLine">لاین‌آرت</button>
-          <button class="work__filter" type="button" data-filter="figure" aria-pressed="false" data-i18n="work.filterFigure">فیگور</button>
-        </div>
-
-        <div class="work__grid">
-          <article class="work-card work-card--wide" data-work="sculpture" data-reveal>
-            <div class="work-card__media" data-image-wrap>
-              <img src="assets/images/projects/taftan-trophy.jpg" alt="تندیس تفتان" data-i18n-alt="work.w1t" loading="lazy" width="1816" height="1500">
-              <span class="work-card__arrow" aria-hidden="true"><svg><use href="#icon-arrow"></use></svg></span>
-            </div>
-            <div class="work-card__body">
-              <div>
-                <h3 class="work-card__title" data-i18n="work.w1t">تندیس تفتان</h3>
-                <p class="work-card__text" data-i18n="work.w1d">تندیس نمایشگاهی؛ ساخت با تکنیک‌های دیجیتال.</p>
-              </div>
-              <span class="work-card__tag" data-i18n="work.w1tag">تندیس و المان</span>
-            </div>
-          </article>
-
-          <article class="work-card work-card--tall" data-work="line" data-reveal>
-            <div class="work-card__media work-card__media--art art--line" aria-hidden="true">
-              <svg class="work-card__art-lines" viewBox="0 0 420 520" preserveAspectRatio="none">
-                <path d="M-40 120C90 40 150 250 250 180s110-140 230-40"/>
-                <path d="M-60 210C80 140 170 330 280 260s100-120 210-50"/>
-                <path d="M-30 330C100 260 180 430 300 360s110-100 190-30"/>
-              </svg>
-              <span class="work-card__art-index">02</span>
-              <span class="work-card__art-word">کیهان</span>
-              <span class="work-card__art-en" dir="ltr">KAYHAN KALHOR</span>
-              <span class="work-card__arrow" aria-hidden="true"><svg><use href="#icon-arrow"></use></svg></span>
-            </div>
-            <div class="work-card__body">
-              <div>
-                <h3 class="work-card__title" data-i18n="work.w2t">لاین‌آرت کیهان کلهر</h3>
-                <p class="work-card__text" data-i18n="work.w2d">لاین‌آرت چهرهٔ کیهان کلهر؛ یکی از آثار خلاق روند.</p>
-              </div>
-              <span class="work-card__tag" data-i18n="work.w2tag">لاین‌آرت</span>
-            </div>
-          </article>
-
-          <article class="work-card work-card--square" data-work="figure" data-reveal>
-            <div class="work-card__media work-card__media--art art--figure" aria-hidden="true">
-              <span class="work-card__art-index">03</span>
-              <span class="work-card__art-word">سوفی</span>
-              <span class="work-card__art-en" dir="ltr">SOPHIE</span>
-              <svg class="work-card__art-lines" viewBox="0 0 420 420" preserveAspectRatio="none">
-                <circle cx="210" cy="210" r="150"/>
-                <circle cx="210" cy="210" r="104"/>
-                <path d="M20 330C140 250 230 380 400 280"/>
-              </svg>
-              <span class="work-card__arrow" aria-hidden="true"><svg><use href="#icon-arrow"></use></svg></span>
-            </div>
-            <div class="work-card__body">
-              <div>
-                <h3 class="work-card__title" data-i18n="work.w3t">اکشن فیگور سوفی</h3>
-                <p class="work-card__text" data-i18n="work.w3d">اکشن فیگور سوفی؛ یکی از فیگورهای ساخته‌شده در روند.</p>
-              </div>
-              <span class="work-card__tag" data-i18n="work.w3tag">فیگور</span>
-            </div>
-          </article>
-
-          <article class="work-card work-card--wide" data-work="sculpture" data-reveal>
-            <div class="work-card__media work-card__media--art art--sculpture" aria-hidden="true">
-              <span class="work-card__art-index">04</span>
-              <span class="work-card__art-word">چابهار</span>
-              <span class="work-card__art-en" dir="ltr">CHABAHAR WATCHTOWER</span>
-              <svg class="work-card__art-lines" viewBox="0 0 700 420" preserveAspectRatio="none">
-                <path d="M-30 340C160 240 240 390 390 320s180-160 340-80"/>
-                <path d="M-20 380C180 290 280 420 430 350s170-130 300-70"/>
-              </svg>
-              <span class="work-card__arrow" aria-hidden="true"><svg><use href="#icon-arrow"></use></svg></span>
-            </div>
-            <div class="work-card__body">
-              <div>
-                <h3 class="work-card__title" data-i18n="work.w4t">تندیس برج مراقبت دریایی چابهار</h3>
-                <p class="work-card__text" data-i18n="work.w4d">تندیس برج مراقبت دریایی چابهار؛ اثری از مجموعهٔ تندیس‌های روند.</p>
-              </div>
-              <span class="work-card__tag" data-i18n="work.w4tag">تندیس و المان</span>
-            </div>
-          </article>
-        </div>
-
-        <div style="margin-block-start:38px">
-          <a class="btn btn--ghost" href="#contact">
-            <span data-i18n="work.cta">شروع یک پروژه</span>
-            <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
-          </a>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ Store preview ============ -->
     <section class="section store-preview" id="store">
       <div class="shell">
         <div class="store-preview__head">
           <div data-reveal>
             <p class="section-label">
-              <span class="section-label__index">06</span>
+              <span class="section-label__index">05</span>
               <span data-i18n="store.label">فروشگاه</span>
               <span class="section-label__line" aria-hidden="true"></span>
             </p>
@@ -735,7 +628,7 @@
           <div class="store-preview__note-wrap">
             <p class="store-preview__note" data-i18n="store.note">محصولات به‌صورت سفارشی ساخته می‌شوند. پس از ارسال درخواست، همکاران روند برای تأیید قیمت، موجودی و زمان آماده‌سازی با شما هماهنگ می‌شوند.</p>
             <p class="industrial-cta">
-              <span data-i18n="industrial.text">خدمات صنعتی و مهندسی را در وب‌سایت شرکت دنبال کنید.</span>
+              <span data-i18n="industrial.text">برای مشاهده خدمات طراحی صنعتی، مهندسی، توسعه محصول و پروژه‌های تخصصی، به وب‌سایت اصلی شرکت مراجعه کنید.</span>
               <a href="https://tpe-co.ir/" data-website target="_blank" rel="noopener">
                 <span data-i18n="industrial.link">وب‌سایت شرکت</span>
                 <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
@@ -750,31 +643,21 @@
       </div>
     </section>
 
-    <!-- ============ Official designation ============ -->
-    <section class="section designation" id="designation">
+    <!-- ============ Official designation badge ============ -->
+    <section class="designation" id="designation" aria-label="کارگزار رسمی" data-i18n-aria-label="designation.title">
       <div class="shell">
-        <div class="designation__panel">
-          <div>
-            <p class="section-label" data-reveal>
-              <span class="section-label__index">07</span>
-              <span data-i18n="designation.label">رسمیت</span>
-              <span class="section-label__line" aria-hidden="true"></span>
-            </p>
-            <h2 class="designation__title display" data-reveal data-i18n="designation.title">کارگزار رسمی</h2>
-            <p class="designation__text" data-reveal data-i18n="designation.text">کارگزار رسمی معاونت علمی، فناوری و اقتصاد دانش‌بنیان ریاست جمهوری</p>
-            <p class="designation__company" data-reveal data-i18n="designation.company">شرکت دانش‌بنیان توسعه پردازان الکترونیک فیدار پارس راویس</p>
-            <p class="designation__reg" data-reveal data-i18n="designation.reg">شماره ثبت ۸۵۶۶ · تأسیس شرکت ۱۳۹۹</p>
-            <p class="designation__note" data-reveal data-i18n="designation.note">فب‌لب صنایع خلاق روند، زیرمجموعهٔ این شرکت دانش‌بنیان است. حکم کارگزاری رسمی در سال ۱۴۰۵ و مستقل از تأسیس شرکت و آغاز روند دریافت شده است.</p>
-          </div>
-
+        <div class="designation__badge" data-reveal>
           <div class="designation__mark" data-image-wrap>
-            <img src="assets/brand/broker-designation.png" alt="کارگزار رسمی معاونت علمی، فناوری و اقتصاد دانش‌بنیان ریاست جمهوری" data-logo data-fallback data-i18n-alt="designation.text" loading="lazy">
-            <div class="designation__mark-fallback">
-              <span class="designation__mark-kicker">OFFICIAL DESIGNATION</span>
+            <img src="assets/brand/broker-designation.png" alt="کارگزار رسمی معاونت علمی، فناوری و اقتصاد دانش‌بنیان ریاست جمهوری در حوزه طراحی صنعتی" data-logo data-fallback data-i18n-alt="designation.text" loading="lazy" decoding="async" width="120" height="120">
+            <span class="designation__mark-fallback" aria-hidden="true">
+              <span class="designation__mark-kicker" dir="ltr">OFFICIAL</span>
               <span class="designation__mark-word" data-i18n="designation.title">کارگزار رسمی</span>
-              <span class="designation__mark-line" aria-hidden="true"></span>
-              <span class="designation__mark-kicker" data-i18n="brand.latin">RAVAND FABLAB</span>
-            </div>
+            </span>
+          </div>
+          <div class="designation__copy">
+            <p class="designation__eyebrow"><span data-i18n="designation.label">رسمیت</span></p>
+            <p class="designation__text" data-i18n="designation.text">کارگزار رسمی معاونت علمی، فناوری و اقتصاد دانش‌بنیان ریاست جمهوری در حوزه طراحی صنعتی</p>
+            <p class="designation__meta"><span data-i18n="designation.reg">شماره ثبت ۸۵۶۶ · حکم ۱۴۰۵ · رویداد مستقل از تأسیس شرکت و آغاز روند</span></p>
           </div>
         </div>
       </div>
@@ -787,7 +670,7 @@
         <div class="contact__grid">
           <div>
             <p class="section-label" data-reveal>
-              <span class="section-label__index">08</span>
+              <span class="section-label__index">07</span>
               <span data-i18n="contact.label">تماس</span>
               <span class="section-label__line" aria-hidden="true"></span>
             </p>
@@ -876,7 +759,6 @@
             <a href="#top" data-i18n="nav.home">آغاز</a>
             <a href="#about" data-i18n="nav.about">درباره روند</a>
             <a href="#capabilities" data-i18n="nav.capabilities">توانمندی‌ها</a>
-            <a href="#work" data-i18n="nav.work">نمونه‌کارها</a>
             <a href="store/" data-i18n="nav.store">فروشگاه</a>
           </div>
           <div class="footer__col">

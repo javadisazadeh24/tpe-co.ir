@@ -232,7 +232,7 @@ ${jsonLd(structured)}
           <h2 class="store-request__title display" data-i18n="cart.requestTitle">درخواست سفارش از فروشگاه روند</h2>
           <p data-i18n="store.note">محصولات به‌صورت سفارشی ساخته می‌شوند. پس از ارسال درخواست، همکاران روند برای تأیید قیمت، موجودی و زمان آماده‌سازی با شما هماهنگ می‌شوند.</p>
           <p class="industrial-cta">
-            <span data-i18n="industrial.text">خدمات صنعتی و مهندسی را در وب‌سایت شرکت دنبال کنید.</span>
+            <span data-i18n="industrial.text">برای مشاهده خدمات طراحی صنعتی، مهندسی، توسعه محصول و پروژه‌های تخصصی، به وب‌سایت اصلی شرکت مراجعه کنید.</span>
             <a href="https://tpe-co.ir/" data-website target="_blank" rel="noopener">
               <span data-i18n="industrial.link">وب‌سایت شرکت</span>
               <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>

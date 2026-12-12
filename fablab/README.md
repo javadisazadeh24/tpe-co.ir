@@ -18,7 +18,7 @@ database and no payment gateway.
 
 | Route | File | Purpose |
 | --- | --- | --- |
-| `/fablab/` | `index.html` | Landing page, hero, philosophy, capabilities, creative work, product rail, designation, contact |
+| `/fablab/` | `index.html` | Landing page, hero, philosophy, capabilities, workshop, product rail, broker badge, contact |
 | `/fablab/store/` | `store/index.html` | Search, category filter, sorting, 51 products |
 | `/fablab/store/products/{slug}/` | generated | One static page per product |
 
@@ -64,6 +64,7 @@ fablab/
 │  │  ├─ product-images.json      generated list of real PNG files
 │  │  └─ site-media.json          hero and social-preview media
 │  ├─ images/products/{slug}/     real product PNGs (1.png–3.png)
+│  ├─ videos/                     hero-video slot (awaiting approved clip)
 │  ├─ brand/                      logo, favicons, broker designation mark
 │  └─ fonts/                      self-hosted WOFF2 files
 ├─ tools/                         Node build scripts
@@ -139,10 +140,19 @@ without photography use the designed typographic fallback artwork.
 Ten products currently have photography; see `PRODUCT-IMAGE-MAP.md` for the list
 and for the 41 products that still need images.
 
-## Hero and social image
+The landing-page rail picks five products at random from that valid set only.
+Its images use `data-src` and are released by an IntersectionObserver when the
+rail approaches the viewport. This replaces native lazy loading, which did not
+load the off-screen duplicate group inside the continuously translated track
+and left empty frames during the loop. A broken image gets an intentional
+typographic fallback instead of a broken frame.
 
-The final hero photograph has not been approved. `assets/data/site-media.json`
-controls it:
+## Hero image, video and social image
+
+Neither the final hero photograph nor the dedicated AI introduction clip has
+been delivered. `assets/data/site-media.json` controls all of them. Leave the
+active fields empty to keep the designed placeholder; the agreed target paths
+are recorded under `videoPlan` and in `assets/videos/README.md`.
 
 ```json
 {
@@ -150,14 +160,19 @@ controls it:
   "heroAlt": { "fa": "", "en": "", "ar": "" },
   "heroObjectPosition": "50% 45%",
   "heroCaption": { "fa": "", "en": "", "ar": "" },
+  "heroVideo": "",
+  "heroVideoWebm": "",
+  "heroVideoPoster": "",
   "ogImage": ""
 }
 ```
 
-Leave `heroImage` empty to show the designed placeholder. When an image is
-approved, set a path relative to `/fablab/` (for example
-`assets/images/hero.png`), fill all three alts and the caption, and set
-`ogImage`. Do not point to a file that does not exist.
+When files are approved, set relative paths in the active fields, fill the
+three-language alt/caption values and set `ogImage`. The video uses the
+existing circular frame with `object-fit: cover`, muted autoplay, `playsinline`
+and loop; it is requested only near the viewport, and reduced-motion users see
+the poster or placeholder. Do not point an active field at a missing file, and
+do not substitute the older TPE corporate clip at `/videos/hero-video.mp4`.
 
 ## SEO
 
@@ -173,8 +188,13 @@ approved, set a path relative to `/fablab/` (for example
 - Skip link, landmark structure, visible focus, labelled controls.
 - Closed cart drawer is `inert` and `aria-hidden`.
 - The product rail pauses on hover and focus, supports pointer/touch drag,
-  previous/next buttons and RTL/LTR direction.
-- `prefers-reduced-motion` stops automatic motion and reveal animations.
+  previous/next buttons and RTL/LTR direction. Its duplicate group is
+  `aria-hidden` and `inert`, so screen readers and tab order see each product
+  once.
+- The circular hero frame keeps subtle, slow CSS/SVG motion; small screens get
+  fewer animations.
+- `prefers-reduced-motion` stops automatic motion, hero video autoplay and
+  reveal animations.
 - Lighthouse (desktop, local static server): **100 accessibility, 100 best
   practices, 100 SEO** on landing, store and a product page.
 
@@ -196,4 +216,8 @@ API is called. Keep the folder name `fablab` if the public URL remains
 - Optional technical fields stay empty until real values are supplied; the UI
   hides empty rows instead of printing placeholders.
 - Industrial and engineering services are not sold in this store. A discreet
-  link to `https://tpe-co.ir/` introduces them.
+  reference with a link to `https://tpe-co.ir/` introduces design, engineering,
+  product development and specialist project services without changing the
+  creative-product order flow.
+- The official broker badge is limited to the field of industrial design. It
+  must not be generalised to all FabLab or company services.
