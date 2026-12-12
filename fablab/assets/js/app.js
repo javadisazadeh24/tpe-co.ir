@@ -532,27 +532,43 @@
   function initReveals() {
     var nodes = $$('[data-reveal]');
     if (!nodes.length) return;
-    if (!('IntersectionObserver' in window) || reduceMotion) {
+    var revealAll = function () {
       nodes.forEach(function (el) { el.classList.add('is-inview'); });
+    };
+    if (!('IntersectionObserver' in window) || reduceMotion) {
+      revealAll();
       return;
     }
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-inview');
-          observer.unobserve(entry.target);
-        }
+    try {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-inview');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      nodes.forEach(function (el, i) {
+        if (!el.style.getPropertyValue('--reveal-delay')) el.style.setProperty('--reveal-delay', Math.min(i % 4, 3) * 70 + 'ms');
+        observer.observe(el);
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    nodes.forEach(function (el, i) {
-      if (!el.style.getPropertyValue('--reveal-delay')) el.style.setProperty('--reveal-delay', Math.min(i % 4, 3) * 70 + 'ms');
-      observer.observe(el);
-    });
+      /* Elements already in the viewport are revealed immediately, before the
+         `reveal-enabled` class is applied, so the first paint has no hole. */
+      nodes.forEach(function (el) {
+        var rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight && rect.bottom > 0) el.classList.add('is-inview');
+      });
+    } catch (e) {
+      /* A broken observer must never hide the page. */
+      revealAll();
+    }
   }
 
   function initHero() {
     var ready = function () { doc.body.classList.add('is-loaded'); };
-    if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(ready);
+    if (doc.fonts && doc.fonts.ready && doc.fonts.ready.then) {
+      doc.fonts.ready.then(ready, ready);
+    }
     setTimeout(ready, 700);
   }
 
@@ -728,19 +744,27 @@
   /* ---------- boot ---------- */
 
   function boot() {
-    loadCart();
-    initContactLinks();
-    initImageFallbacks();
-    initEvents();
-    setLanguage(resolveLang(), { persist: false, url: false });
-    renderCart();
-    initReveals();
-    initHero();
-    initScrollEffects();
-    initShare();
-    $$('a[target="_blank"]').forEach(function (a) {
-      if (!a.getAttribute('rel')) a.setAttribute('rel', 'noopener');
-    });
+    try {
+      loadCart();
+      initContactLinks();
+      initImageFallbacks();
+      initEvents();
+      setLanguage(resolveLang(), { persist: false, url: false });
+      renderCart();
+      initReveals();
+      initHero();
+      initScrollEffects();
+      initShare();
+      $$('a[target="_blank"]').forEach(function (a) {
+        if (!a.getAttribute('rel')) a.setAttribute('rel', 'noopener');
+      });
+      /* Only enable reveal animations after boot has finished successfully.
+         Until then every section stays visible (progressive enhancement). */
+      root.classList.add('reveal-enabled');
+    } catch (err) {
+      /* Fail safe: no `reveal-enabled`, so all content remains visible. */
+      if (window.console && window.console.error) window.console.error('[RAVAND] boot failed:', err);
+    }
   }
 
   if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', boot);

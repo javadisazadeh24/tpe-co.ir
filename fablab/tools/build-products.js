@@ -123,6 +123,7 @@ function build(product) {
   const seoDescription = faText(seo.description) || summary;
   const quoteText = 'سلام، دربارهٔ قیمت و موجودی «' + name + '» سؤال دارم.';
   const inquiry = 'https://wa.me/989226704205?text=' + encodeURIComponent(quoteText);
+  const telegramInquiry = 'https://t.me/RAVAND_FabLab?text=' + encodeURIComponent(quoteText);
   const files = filesOf(product);
   const imageRel = files.length
     ? '../../../assets/images/products/' + product.slug + '/' + files[0]
@@ -140,14 +141,11 @@ function build(product) {
         const sizeAttr = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
         return `<figure class="product-gallery__frame${index === 0 ? ' is-active' : ''}" data-frame="${index}">
                   ${staticArt(product, 'product-art--hero')}
-                  <img src="../../../assets/images/products/${escapeHtml(product.slug)}/${escapeHtml(file)}" alt="${escapeHtml(name)}${index ? ' — ' + (index + 1) : ''}"${sizeAttr} loading="${index === 0 ? 'eager' : 'lazy'}" decoding="async" data-catalog-image>
+                  <img src="../../../assets/images/products/${escapeHtml(product.slug)}/${escapeHtml(file)}" alt="${escapeHtml(name)}${index ? ' — ' + (index + 1) : ''}"${sizeAttr} loading="${index === 0 ? 'eager' : 'eager'}" fetchpriority="${index === 0 ? 'high' : 'auto'}" decoding="async" data-catalog-image>
                   <span class="product-gallery__frame-no" dir="ltr">${String(index + 1).padStart(2, '0')}</span>
                 </figure>`;
       }).join('')
-    : `<figure class="product-gallery__frame is-active" data-frame="0">
-         ${staticArt(product, 'product-art--hero')}
-         <span class="product-gallery__empty">عکس محصول به‌زودی</span>
-       </figure>`;
+    : '';
   const galleryThumbs = files.length > 1
     ? files.map((file, index) => {
         const size = sizeOf(product, file);
@@ -155,7 +153,7 @@ function build(product) {
         return `<button class="product-gallery__thumb${index === 0 ? ' is-active' : ''}" type="button" data-thumb="${index}" aria-pressed="${index === 0 ? 'true' : 'false'}">
                   <span class="sr-only">تصاویر محصول </span>
                   ${staticArt(product, 'product-art--thumb')}
-                  <img src="../../../assets/images/products/${escapeHtml(product.slug)}/${escapeHtml(file)}" alt=""${sizeAttr} loading="lazy" data-catalog-image>
+                  <img src="../../../assets/images/products/${escapeHtml(product.slug)}/${escapeHtml(file)}" alt=""${sizeAttr} loading="eager" decoding="async" fetchpriority="auto" data-catalog-image>
                   <span class="product-gallery__thumb-no" dir="ltr">${String(index + 1).padStart(2, '0')}</span>
                 </button>`;
       }).join('')
@@ -305,9 +303,13 @@ ${jsonLd(structured)}
             </div>
 
             <div class="product__actions">
-              <a class="btn btn--ghost" data-product-inquiry href="${escapeHtml(inquiry)}" target="_blank" rel="noopener">
+              <a class="btn btn--ghost" data-product-inquiry="whatsapp" href="${escapeHtml(inquiry)}" target="_blank" rel="noopener">
                 <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
                 <span data-i18n="product.inquiryWhatsApp">استعلام در واتساپ</span>
+              </a>
+              <a class="btn btn--ghost" data-product-inquiry="telegram" href="${escapeHtml(telegramInquiry)}" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#icon-telegram"></use></svg>
+                <span data-i18n="product.inquiryTelegram">استعلام در تلگرام</span>
               </a>
               <button class="btn btn--ghost" type="button" data-share>
                 <svg aria-hidden="true"><use href="#icon-copy"></use></svg>

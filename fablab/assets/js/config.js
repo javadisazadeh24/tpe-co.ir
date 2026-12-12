@@ -98,7 +98,7 @@
         checkoutKey: 'cart.checkoutWhatsapp',
         noteKey: 'cart.noteWhatsapp',
         href: function (message) {
-          return CFG.contact.whatsapp + '?text=' + encodeURIComponent(message);
+          return config.contact.whatsapp + '?text=' + encodeURIComponent(message);
         }
       },
       {
@@ -109,7 +109,7 @@
         checkoutKey: 'cart.checkoutTelegram',
         noteKey: 'cart.noteTelegram',
         href: function (message) {
-          return CFG.contact.telegram + '?text=' + encodeURIComponent(message);
+          return config.contact.telegram + '?text=' + encodeURIComponent(message);
         }
       }
     ],
