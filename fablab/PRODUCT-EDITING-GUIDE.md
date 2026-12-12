@@ -93,6 +93,25 @@ Set `"status": "quote"` and `"amount": null`. The UI shows
 «در حال تعیین قیمت» / “Price pending”, omits the JSON-LD offer, and puts
 «استعلام قیمت» in the request total. Never write a guessed price.
 
+### Dimensions
+
+`technical.dimensions` is filled from the supplied workbook
+`RAVAND_Product_Market_Pricing_Research_v2 (1).xlsx`, sheet «تحلیل قیمت بازار»,
+column M «توضیحات ابعاد محصول». 46 products have a value; 5 products
+(`chabahar-martian-mountains`, `decorative-persian-sword`,
+`fishing-cat-figure`, `rotating-phone-stand`, `touch-switch-partner`) have no
+supplied dimensions and stay empty. The Persian string is kept verbatim (only
+whitespace is collapsed) and English/Arabic are direct translations. Where the
+source does not state a unit, no unit has been added. Weights stay empty: the
+workbook's «گرم محصول» column has no values. Do not guess a value for any of
+these fields.
+
+After editing dimensions, regenerate the static pages:
+
+```bash
+node fablab/tools/build-products.js
+```
+
 ## 3. Add or change photography
 
 1. Create `assets/images/products/{slug}/`.

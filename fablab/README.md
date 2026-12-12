@@ -189,6 +189,10 @@ API is called. Keep the folder name `fablab` if the public URL remains
 
 - Never invent dimensions, weights, materials, production methods, projects,
   testimonials, certifications or equipment specifications.
+- Dimensions come from the supplied pricing-research workbook (46 of 51
+  products; verbatim Persian, translated into English and Arabic). The five
+  products without a source value and every weight field stay empty; the UI
+  hides empty rows instead of printing placeholders.
 - Optional technical fields stay empty until real values are supplied; the UI
   hides empty rows instead of printing placeholders.
 - Industrial and engineering services are not sold in this store. A discreet

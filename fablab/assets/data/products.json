@@ -2,7 +2,7 @@
   "schema": 2,
   "updated": "2026-12-12",
   "currency": "IRT",
-  "note": "Prices are in Toman and come from the supplied RAVAND store list. Product photographs are PNG files under assets/images/products/{slug}/ (slots 1.png–3.png); assets/data/product-images.json lists the files that actually exist. description, technical and seo are left empty until real values are supplied.",
+  "note": "Prices are in Toman and come from the supplied RAVAND store list. Product photographs are PNG files under assets/images/products/{slug}/ (slots 1.png–3.png); assets/data/product-images.json lists the files that actually exist. Dimensions are recorded verbatim from the RAVAND Product Market Pricing Research workbook (column «توضیحات ابعاد محصول»); rows with no supplied value stay empty. description, technical fields other than dimensions, and seo are left empty until real values are supplied.",
   "products": [
     {
       "id": "chabahar-watchtower",
@@ -31,9 +31,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 11*15*4 ارتفاع:20",
+          "en": "Base: 11*15*4; height: 20",
+          "ar": "القاعدة: 11*15*4؛ الارتفاع: 20"
         },
         "weight": {
           "fa": "",
@@ -112,9 +112,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 11*11*3 ارتفاع:21",
+          "en": "Base: 11*11*3; height: 21",
+          "ar": "القاعدة: 11*11*3؛ الارتفاع: 21"
         },
         "weight": {
           "fa": "",
@@ -193,9 +193,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 13*3*4 ارتفاع:25",
+          "en": "Base: 13*3*4; height: 25",
+          "ar": "القاعدة: 13*3*4؛ الارتفاع: 25"
         },
         "weight": {
           "fa": "",
@@ -274,9 +274,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 14*8*5 ارتفاع:23",
+          "en": "Base: 14*8*5; height: 23",
+          "ar": "القاعدة: 14*8*5؛ الارتفاع: 23"
         },
         "weight": {
           "fa": "",
@@ -355,9 +355,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 3*قطر8 ارتفاع:18",
+          "en": "Base: 3*diameter 8; height: 18",
+          "ar": "القاعدة: 3*قطر 8؛ الارتفاع: 18"
         },
         "weight": {
           "fa": "",
@@ -517,9 +517,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 7*4*5 ارتفاع:15",
+          "en": "Base: 7*4*5; height: 15",
+          "ar": "القاعدة: 7*4*5؛ الارتفاع: 15"
         },
         "weight": {
           "fa": "",
@@ -598,9 +598,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 7*4*5 ارتفاع:18",
+          "en": "Base: 7*4*5; height: 18",
+          "ar": "القاعدة: 7*4*5؛ الارتفاع: 18"
         },
         "weight": {
           "fa": "",
@@ -760,9 +760,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 13*5*3 ارتفاع:17",
+          "en": "Base: 13*5*3; height: 17",
+          "ar": "القاعدة: 13*5*3؛ الارتفاع: 17"
         },
         "weight": {
           "fa": "",
@@ -841,9 +841,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 14*4*5 ارتفاع:20",
+          "en": "Base: 14*4*5; height: 20",
+          "ar": "القاعدة: 14*4*5؛ الارتفاع: 20"
         },
         "weight": {
           "fa": "",
@@ -922,9 +922,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 14*4*5 ارتفاع:20",
+          "en": "Base: 14*4*5; height: 20",
+          "ar": "القاعدة: 14*4*5؛ الارتفاع: 20"
         },
         "weight": {
           "fa": "",
@@ -1003,9 +1003,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 14*4*5 ارتفاع:20",
+          "en": "Base: 14*4*5; height: 20",
+          "ar": "القاعدة: 14*4*5؛ الارتفاع: 20"
         },
         "weight": {
           "fa": "",
@@ -1084,9 +1084,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "15*15",
+          "en": "15*15",
+          "ar": "15*15"
         },
         "weight": {
           "fa": "",
@@ -1165,9 +1165,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "13*12",
+          "en": "13*12",
+          "ar": "13*12"
         },
         "weight": {
           "fa": "",
@@ -1246,9 +1246,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "10*17 طول چوب:17",
+          "en": "10*17; stick length: 17",
+          "ar": "10*17؛ طول العود: 17"
         },
         "weight": {
           "fa": "",
@@ -1327,9 +1327,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "پایه: 10*10*3 ارتفاع:19",
+          "en": "Base: 10*10*3; height: 19",
+          "ar": "القاعدة: 10*10*3؛ الارتفاع: 19"
         },
         "weight": {
           "fa": "",
@@ -1408,9 +1408,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "11سانتی متر",
+          "en": "11 cm",
+          "ar": "11 سم"
         },
         "weight": {
           "fa": "",
@@ -1489,9 +1489,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "7*3",
+          "en": "7*3",
+          "ar": "7*3"
         },
         "weight": {
           "fa": "",
@@ -1570,9 +1570,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "6*5",
+          "en": "6*5",
+          "ar": "6*5"
         },
         "weight": {
           "fa": "",
@@ -1651,9 +1651,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "6*6",
+          "en": "6*6",
+          "ar": "6*6"
         },
         "weight": {
           "fa": "",
@@ -1732,9 +1732,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "5*3",
+          "en": "5*3",
+          "ar": "5*3"
         },
         "weight": {
           "fa": "",
@@ -1813,9 +1813,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "8*5.5",
+          "en": "8*5.5",
+          "ar": "8*5.5"
         },
         "weight": {
           "fa": "",
@@ -1894,9 +1894,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "9سانتی متر",
+          "en": "9 cm",
+          "ar": "9 سم"
         },
         "weight": {
           "fa": "",
@@ -2056,9 +2056,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "5*4",
+          "en": "5*4",
+          "ar": "5*4"
         },
         "weight": {
           "fa": "",
@@ -2137,9 +2137,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "3سانتی متر",
+          "en": "3 cm",
+          "ar": "3 سم"
         },
         "weight": {
           "fa": "",
@@ -2218,9 +2218,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "2*4*5",
+          "en": "2*4*5",
+          "ar": "2*4*5"
         },
         "weight": {
           "fa": "",
@@ -2299,9 +2299,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "ابعاد قاب: 12*9.5",
+          "en": "Frame dimensions: 12*9.5",
+          "ar": "أبعاد الإطار: 12*9.5"
         },
         "weight": {
           "fa": "",
@@ -2380,9 +2380,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "3-4سانتی متر",
+          "en": "3-4 cm",
+          "ar": "3-4 سم"
         },
         "weight": {
           "fa": "",
@@ -2461,9 +2461,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "5سانتی متر",
+          "en": "5 cm",
+          "ar": "5 سم"
         },
         "weight": {
           "fa": "",
@@ -2542,9 +2542,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "1.5سانتی متر",
+          "en": "1.5 cm",
+          "ar": "1.5 سم"
         },
         "weight": {
           "fa": "",
@@ -2623,9 +2623,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "4سانتی متر",
+          "en": "4 cm",
+          "ar": "4 سم"
         },
         "weight": {
           "fa": "",
@@ -2704,9 +2704,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "9*8",
+          "en": "9*8",
+          "ar": "9*8"
         },
         "weight": {
           "fa": "",
@@ -2866,9 +2866,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "12*11",
+          "en": "12*11",
+          "ar": "12*11"
         },
         "weight": {
           "fa": "",
@@ -2947,9 +2947,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطر 10 سانتی متر",
+          "en": "Diameter: 10 cm",
+          "ar": "القطر: 10 سم"
         },
         "weight": {
           "fa": "",
@@ -3028,9 +3028,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "2.5*3*6.5",
+          "en": "2.5*3*6.5",
+          "ar": "2.5*3*6.5"
         },
         "weight": {
           "fa": "",
@@ -3109,9 +3109,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "11*5*6",
+          "en": "11*5*6",
+          "ar": "11*5*6"
         },
         "weight": {
           "fa": "",
@@ -3190,9 +3190,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "هولدر برگه: 6.5*5 هولدر خودکار: 6*3",
+          "en": "Paper holder: 6.5*5; pen holder: 6*3",
+          "ar": "حامل الورق: 6.5*5؛ حامل القلم: 6*3"
         },
         "weight": {
           "fa": "",
@@ -3271,9 +3271,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "20*12",
+          "en": "20*12",
+          "ar": "20*12"
         },
         "weight": {
           "fa": "",
@@ -3352,9 +3352,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "5*3",
+          "en": "5*3",
+          "ar": "5*3"
         },
         "weight": {
           "fa": "",
@@ -3433,9 +3433,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "9سانتی متر",
+          "en": "9 cm",
+          "ar": "9 سم"
         },
         "weight": {
           "fa": "",
@@ -3514,9 +3514,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "4*3.5",
+          "en": "4*3.5",
+          "ar": "4*3.5"
         },
         "weight": {
           "fa": "",
@@ -3595,9 +3595,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "5*3",
+          "en": "5*3",
+          "ar": "5*3"
         },
         "weight": {
           "fa": "",
@@ -3676,9 +3676,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "18سانتی متر",
+          "en": "18 cm",
+          "ar": "18 سم"
         },
         "weight": {
           "fa": "",
@@ -3757,9 +3757,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "18سانتی متر",
+          "en": "18 cm",
+          "ar": "18 سم"
         },
         "weight": {
           "fa": "",
@@ -3838,9 +3838,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "16*3",
+          "en": "16*3",
+          "ar": "16*3"
         },
         "weight": {
           "fa": "",
@@ -3919,9 +3919,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "18*8.5",
+          "en": "18*8.5",
+          "ar": "18*8.5"
         },
         "weight": {
           "fa": "",
@@ -4000,9 +4000,9 @@
       },
       "technical": {
         "dimensions": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "13*10",
+          "en": "13*10",
+          "ar": "13*10"
         },
         "weight": {
           "fa": "",
