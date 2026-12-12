@@ -2396,8 +2396,9 @@ html[lang="ar"] .coming__title { line-height: 1.3; max-width: 13ch; }
   .footer__bottom { flex-direction: column; align-items: flex-start; }
   .cart-drawer { width: 100vw; }
   .menu-panel__nav a { font-size: clamp(1.5rem, 8vw, 2.1rem); }
-  .lang__trigger span[data-current-lang] { display: none; }
-  .lang__trigger { width: 40px; padding: 0; justify-content: center; }
+  .lang__trigger { width: 48px; min-height: 36px; padding: 0 8px; gap: 5px; justify-content: center; }
+  .lang__code { display: inline-block; font-size: 0.68rem; }
+  .lang__chevron { width: 8px; height: 8px; }
   .brand__small { display: none; }
   .header-actions { gap: 2px; }
 }
