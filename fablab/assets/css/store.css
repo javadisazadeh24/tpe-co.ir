@@ -944,6 +944,11 @@ html[lang="ar"] .product__title { line-height: 1.35; }
 .product__pricebox .price__compare { font-size: 0.84rem; }
 .product__pricebox .price--pending { font-size: 1.1rem; }
 .product__pricebox .price__note { font-size: 0.68rem; }
+.product-wood-base { margin-block: 0 22px; display: grid; gap: 8px; }
+.product-wood-base label { color: var(--forest); font-size: 0.82rem; font-weight: 600; }
+.product-wood-base select { width: 100%; min-height: 48px; padding: 10px 14px; border: 1px solid var(--line-strong); border-radius: 2px; color: var(--forest); background: var(--paper); font: inherit; }
+.product-wood-base select:focus { outline: 2px solid var(--khaki); outline-offset: 2px; }
+.product-wood-base p { margin: 0; color: var(--gray); font-size: 0.7rem; line-height: 1.8; }
 .product__meta {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

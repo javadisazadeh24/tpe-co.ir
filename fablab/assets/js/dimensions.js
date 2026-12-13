@@ -24,7 +24,7 @@
   ];
 
   var NAMES = {
-    fa: { base: 'ابعاد پایه', height: 'ارتفاع', diameter: 'قطر', stick: 'طول چوب', frame: 'ابعاد قاب', paper: 'هولدر برگه', pen: 'هولدر خودکار', unit: 'سانتی\u200cmتر', sep: '؛ ' },
+    fa: { base: 'ابعاد پایه', height: 'ارتفاع', diameter: 'قطر', stick: 'طول چوب', frame: 'ابعاد قاب', paper: 'هولدر برگه', pen: 'هولدر خودکار', unit: 'سانتی\u200cمتر', sep: '؛ ' },
     en: { base: 'Base', height: 'Height', diameter: 'Diameter', stick: 'Stick length', frame: 'Frame dimensions', paper: 'Paper holder', pen: 'Pen holder', unit: 'cm', sep: '; ' },
     ar: { base: 'القاعدة', height: 'الارتفاع', diameter: 'القطر', stick: 'طول العود', frame: 'أبعاد الإطار', paper: 'حامل الورق', pen: 'حامل القلم', unit: 'سم', sep: '؛ ' }
   };

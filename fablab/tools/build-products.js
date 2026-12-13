@@ -9,6 +9,7 @@
 const fs = require('fs');
 const path = require('path');
 const { shell, escapeHtml, jsonLd } = require('./layout');
+const DIMENSIONS = require('../assets/js/dimensions');
 
 const ROOT = path.resolve(__dirname, '..');
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'products.json'), 'utf8'));
@@ -45,7 +46,8 @@ function technicalRows(product) {
     const text = faText(value);
     if (text) rows.push({ label, value: text });
   }
-  add('ابعاد', tech.dimensions);
+  const rawDimensions = faText(tech.dimensions);
+  if (rawDimensions) rows.push({ label: 'ابعاد محصول', value: DIMENSIONS.format(rawDimensions, 'fa') });
   add('وزن', tech.weight);
   add('متریال', tech.material);
   add('روش ساخت', tech.productionMethod);
@@ -57,6 +59,19 @@ function technicalRows(product) {
     if (label && value) rows.push({ label, value });
   });
   return rows;
+}
+
+function woodBaseMarkup(product) {
+  if (!product.woodBaseOptions || !product.woodBaseOptions.length) return '';
+  return `<div class="product-wood-base">
+    <label for="wood-base" data-i18n="product.woodBaseLabel">جنس پایه</label>
+    <select id="wood-base" data-wood-base required>
+      <option value="" data-i18n="product.woodBasePrompt">نوع چوب پایه را انتخاب کنید</option>
+      <option value="russian-pine" data-i18n="product.russianPine">چوب روس · اقتصادی‌تر</option>
+      <option value="walnut" data-i18n="product.walnut">چوب گردو · بافت طبیعی و لوکس‌تر؛ قیمت با استعلام</option>
+    </select>
+    <p data-i18n="product.woodBaseNote">قیمت پایه نمایش‌داده‌شده برای چوب روس است. قیمت پایهٔ گردو پس از تأیید روند اعلام می‌شود.</p>
+  </div>`;
 }
 
 const faNumber = new Intl.NumberFormat('fa-IR', { maximumFractionDigits: 1 });
@@ -141,7 +156,7 @@ function build(product) {
         const sizeAttr = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
         return `<figure class="product-gallery__frame${index === 0 ? ' is-active' : ''}" data-frame="${index}">
                   ${staticArt(product, 'product-art--hero')}
-                  <img src="../../../assets/images/products/${escapeHtml(product.slug)}/${escapeHtml(file)}" alt="${escapeHtml(name)}${index ? ' — ' + (index + 1) : ''}"${sizeAttr} loading="${index === 0 ? 'eager' : 'eager'}" fetchpriority="${index === 0 ? 'high' : 'auto'}" decoding="async" data-catalog-image>
+                  <img src="../../../assets/images/products/${escapeHtml(product.slug)}/${escapeHtml(file)}" alt="${escapeHtml(name)}، ${escapeHtml(category)}، تصویر ${index + 1}"${sizeAttr} loading="${index === 0 ? 'eager' : 'lazy'}" fetchpriority="${index === 0 ? 'high' : 'auto'}" decoding="async" data-catalog-image>
                   <span class="product-gallery__frame-no" dir="ltr">${String(index + 1).padStart(2, '0')}</span>
                 </figure>`;
       }).join('')
@@ -167,7 +182,9 @@ function build(product) {
     description: story,
     url,
     brand: { '@type': 'Brand', name: 'RAVAND' },
-    offers: offer(product, url) || undefined
+    offers: product.woodBaseOptions && product.woodBaseOptions.length
+      ? undefined
+      : (offer(product, url) || undefined)
   };
   if (files.length) productSchema.image = files.map((file) => image.replace(/[^/]+$/, file));
   if (!productSchema.offers) delete productSchema.offers;
@@ -274,6 +291,7 @@ ${jsonLd(structured)}
             <p class="product__summary" data-product-summary>${escapeHtml(summary)}</p>
 
             <div class="product__pricebox" data-product-price>${staticPrice(product)}</div>
+            ${woodBaseMarkup(product)}
 
             <dl class="product__meta">
               <div>
@@ -324,11 +342,10 @@ ${jsonLd(structured)}
         <section class="product-story">
           <div>
             <p class="product-story__label" dir="ltr">RAVAND · STORY</p>
-            <h2 data-product-story-title data-i18n="product.story">داستان طراحی</h2>
+            <h2 data-product-story-title data-i18n="product.story">داستان محصول</h2>
           </div>
           <div>
             <p data-product-story-text>${escapeHtml(story)}</p>
-            <p class="product-story__note" data-product-story-note>برای استعلام قیمت، موجودی یا سفارش تعدادی، از دکمهٔ واتساپ بالا استفاده کنید.</p>
           </div>
         </section>
 

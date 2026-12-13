@@ -94,6 +94,17 @@
     if (ogDesc) ogDesc.setAttribute('content', t('meta.description', lang));
     var ogLocale = $('meta[property="og:locale"]');
     if (ogLocale) ogLocale.setAttribute('content', lang === 'fa' ? 'fa_IR' : (lang === 'ar' ? 'ar_SA' : 'en_US'));
+    var canonical = $('link[rel="canonical"]');
+    if (canonical) {
+      try {
+        var localizedUrl = new URL(canonical.href);
+        localizedUrl.searchParams.delete('lang');
+        if (lang !== CFG.defaultLang) localizedUrl.searchParams.set('lang', lang);
+        canonical.href = localizedUrl.href;
+        var ogUrl = $('meta[property="og:url"]');
+        if (ogUrl) ogUrl.setAttribute('content', localizedUrl.href);
+      } catch (e) { /* keep the static canonical */ }
+    }
   }
 
   function writeUrlLang(lang) {
@@ -215,6 +226,7 @@
       priceOriginal: item.priceOriginal === undefined ? null : item.priceOriginal,
       priceFinal: item.priceFinal === undefined ? null : item.priceFinal,
       pricingStatus: item.pricingStatus || (item.priceFinal === null || item.priceFinal === undefined ? 'pending' : 'confirmed'),
+      woodBase: item.woodBase || null,
       category: item.category || '',
       image: item.image || '',
       qty: Math.max(1, parseInt(item.qty, 10) || 1)
@@ -274,6 +286,7 @@
 
     list.innerHTML = cart.map(function (item) {
       var title = localizedTitle(item);
+      var woodBaseName = item.woodBase && item.woodBase.name ? localizedField(item.woodBase.name) : '';
       var url = CFG.productUrl(item.slug);
       var priced = item.priceFinal !== null && item.priceFinal !== undefined;
       var linePrice = priced
@@ -294,6 +307,7 @@
           '<div class="cart-item__main">' +
             '<a class="cart-item__title" href="' + escapeHtml(url) + '">' + escapeHtml(title) + '</a>' +
             '<p class="cart-item__cat">' + escapeHtml(localizedField(item.category)) + '</p>' +
+            (woodBaseName ? '<p class="cart-item__option">' + escapeHtml(t('product.woodBaseLabel')) + ': ' + escapeHtml(woodBaseName) + '</p>' : '') +
             '<div class="cart-item__row">' +
               '<div class="qty" role="group" aria-label="' + escapeHtml(t('cart.qty')) + '">' +
                 '<button type="button" class="qty__btn" data-cart-dec="' + escapeHtml(item.id) + '" aria-label="' + escapeHtml(t('cart.qty')) + ' −">−</button>' +
@@ -358,6 +372,7 @@
     lines.push('');
     cart.forEach(function (item, index) {
       var line = (index + 1) + '. ' + localizedTitle(item) + ' × ' + formatNumber(item.qty);
+      if (item.woodBase && item.woodBase.name) line += ' — ' + t('product.woodBaseLabel') + ': ' + localizedField(item.woodBase.name);
       if (item.priceFinal !== null && item.priceFinal !== undefined) line += ' — ' + formatPrice(item.priceFinal * item.qty);
       else line += ' — ' + t('cart.pendingPrice');
       lines.push(line);

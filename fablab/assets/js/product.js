@@ -18,6 +18,7 @@
     product: null,
     products: [],
     qty: 1,
+    woodBase: '',
     thumb: 0,
     ready: false
   };
@@ -45,10 +46,10 @@
 
   function descriptionOf(product, l) {
     if (product.description) {
-      var text = product.description[l || lang()] || product.description.fa || '';
+      var text = product.description[l || lang()] || '';
       if (text) return text;
     }
-    return summaryOf(product, l);
+    return summaryOf(product, l) || (product.description && product.description.fa) || '';
   }
 
   function specsOf(product) {
@@ -313,9 +314,13 @@
   }
 
   function inquiryMessage(product) {
-    return t('product.quoteMessage')
+    var message = t('product.quoteMessage')
       .replace('{name}', nameOf(product))
       .replace('{link}', CFG.productUrl(product.slug));
+    if (product.woodBaseOptions && state.woodBase) {
+      message += '\n' + t('product.woodBaseLabel') + ': ' + (state.woodBase === 'walnut' ? t('product.walnut') : t('product.russianPine'));
+    }
+    return message;
   }
 
   function updateInquiry() {
@@ -330,6 +335,16 @@
       link.setAttribute('target', '_blank');
       link.setAttribute('rel', 'noopener');
     });
+  }
+
+  function renderPrice() {
+    if (!el.price || !state.product) return;
+    if (state.woodBase === 'walnut') {
+      el.price.innerHTML = '<span class="price price--pending">' + esc(t('cart.pendingPrice')) + '</span>' +
+        '<span class="price__note">' + esc(t('product.walnutPricePending')) + '</span>';
+    } else {
+      el.price.innerHTML = C.price(state.product, { withBadge: true });
+    }
   }
 
   function renderSpecs() {
@@ -359,7 +374,7 @@
     if (el.name) el.name.textContent = nameOf(product);
     if (el.summary) el.summary.textContent = summaryOf(product);
     if (el.price) {
-      el.price.innerHTML = C.price(product, { withBadge: true });
+      renderPrice();
       if (R.refreshImages) R.refreshImages();
     }
     if (el.availability) el.availability.textContent = t('store.madeToOrder');
@@ -380,6 +395,7 @@
           : 'برای استعلام قیمت، موجودی یا سفارش تعدادی، از دکمهٔ واتساپ بالا استفاده کنید.');
     }
     if (el.add) el.add.setAttribute('data-product-add', product.id);
+    if (el.woodBase) el.woodBase.value = state.woodBase;
     if (el.qtyValue) el.qtyValue.textContent = R.formatNumber(state.qty);
 
     renderSpecs();
@@ -390,6 +406,34 @@
       var seo = product.seo || {};
       var seoTitle = R.localizedField(seo.title);
       var seoDesc = R.localizedField(seo.description) || descriptionOf(product);
+      var canonical = $('link[rel="canonical"]');
+      if (canonical) {
+        var canonicalUrl = new URL(canonical.href);
+        canonicalUrl.searchParams.delete('lang');
+        if (lang() !== CFG.defaultLang) canonicalUrl.searchParams.set('lang', lang());
+        canonical.href = canonicalUrl.href;
+        var ogUrl = $('meta[property="og:url"]');
+        if (ogUrl) ogUrl.setAttribute('content', canonicalUrl.href);
+        var jsonLd = $('script[type="application/ld+json"]');
+        if (jsonLd) {
+          var structured = JSON.parse(jsonLd.textContent);
+          var graph = structured['@graph'] || [];
+          graph.forEach(function (node) {
+            if (node['@type'] === 'Product') {
+              node.name = nameOf(product);
+              node.description = descriptionOf(product);
+              node.category = categoryOf(product);
+              node.url = canonicalUrl.href;
+            } else if (node['@type'] === 'BreadcrumbList' && node.itemListElement) {
+              node.itemListElement[0].name = t('brand.mark');
+              node.itemListElement[1].name = t('product.storeCrumb');
+              node.itemListElement[2].name = categoryOf(product);
+              node.itemListElement[3].name = nameOf(product);
+            }
+          });
+          jsonLd.textContent = JSON.stringify(structured).replace(/</g, '\\u003c');
+        }
+      }
       var cost = product.price && product.price.amount != null
         ? ' — ' + R.formatPrice(product.price.amount)
         : '';
@@ -420,7 +464,9 @@
     if (!el.related || !state.product) return;
     var current = state.product;
     var pool = state.products.filter(function (p) {
-      return p.id !== current.id && p.categoryKey === current.categoryKey;
+      var currentCategories = current.categoryKeys || [current.categoryKey];
+      var productCategories = p.categoryKeys || [p.categoryKey];
+      return p.id !== current.id && productCategories.some(function (key) { return currentCategories.indexOf(key) !== -1; });
     });
     if (pool.length < 4) {
       state.products.forEach(function (p) {
@@ -438,17 +484,22 @@
   function addToRequest() {
     var product = state.product;
     if (!product) return;
+    if (product.woodBaseOptions && !state.woodBase) {
+      if (el.woodBase) el.woodBase.reportValidity();
+      return;
+    }
     var priced = product.price && product.price.amount != null;
     R.cart.add({
-      id: product.id,
+      id: product.id + (state.woodBase ? '::' + state.woodBase : ''),
       slug: product.slug,
       title: product.name,
       priceOriginal: product.price ? product.price.compareAt : null,
-      priceFinal: priced ? product.price.amount : null,
-      pricingStatus: priced ? 'confirmed' : 'pending',
+      priceFinal: priced && state.woodBase !== 'walnut' ? product.price.amount : null,
+      pricingStatus: priced && state.woodBase !== 'walnut' ? 'confirmed' : 'pending',
       category: product.category,
       image: C.firstImage(product),
-      qty: state.qty
+      qty: state.qty,
+      woodBase: state.woodBase ? { key: state.woodBase, name: state.woodBase === 'walnut' ? { fa: 'چوب گردو', en: 'Walnut', ar: 'خشب الجوز' } : { fa: 'چوب روس', en: 'Russian pine', ar: 'الصنوبر الروسي' } } : null
     });
   }
 
@@ -497,6 +548,7 @@
     el.name = $('[data-product-name]');
     el.summary = $('[data-product-summary]');
     el.price = $('[data-product-price]');
+    el.woodBase = $('[data-wood-base]');
     el.availability = $('[data-product-availability]');
     el.category = $('[data-product-category]');
     el.sku = $('[data-product-sku]');
@@ -539,6 +591,14 @@
       el.add.addEventListener('click', function () { addToRequest(); });
     }
 
+    if (el.woodBase) {
+      el.woodBase.addEventListener('change', function () {
+        state.woodBase = el.woodBase.value;
+        renderPrice();
+        updateInquiry();
+      });
+    }
+
     if (el.related) {
       el.related.addEventListener('click', function (e) {
         var add = e.target.closest('[data-catalog-add]');
@@ -548,6 +608,10 @@
           return p.id === add.getAttribute('data-catalog-add');
         })[0];
         if (!product) return;
+      if (product.woodBaseOptions && product.woodBaseOptions.length) {
+        window.location.href = CFG.productUrl(product.slug);
+        return;
+      }
         var priced = product.price && product.price.amount != null;
         R.cart.add({
           id: product.id,

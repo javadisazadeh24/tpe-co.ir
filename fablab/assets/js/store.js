@@ -43,6 +43,7 @@
     return normalize([
       product.name.fa, product.name.en, product.name.ar,
       product.category.fa, product.category.en, product.category.ar,
+      (product.categoryKeys || []).join(' '),
       product.slug
     ].join(' '));
   }
@@ -53,7 +54,8 @@
   }
 
   function matches(product) {
-    if (state.category !== 'all' && product.categoryKey !== state.category) return false;
+    var categories = product.categoryKeys || [product.categoryKey];
+    if (state.category !== 'all' && categories.indexOf(state.category) === -1) return false;
     if (!state.query) return true;
     return searchText(product).indexOf(state.query) !== -1;
   }
@@ -122,7 +124,48 @@
   }
 
   function updateTitle() {
-    try { document.title = t('store.pageTitle') + ' — ' + t('store.title'); } catch (e) {}
+    try {
+      document.title = t('store.pageTitle') + ' — ' + t('store.title');
+      var canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical) {
+        var url = new URL(canonical.href);
+        url.searchParams.delete('lang');
+        if (lang() !== CFG.defaultLang) url.searchParams.set('lang', lang());
+        canonical.href = url.href;
+        var ogUrl = document.querySelector('meta[property="og:url"]');
+        if (ogUrl) ogUrl.setAttribute('content', url.href);
+      }
+    } catch (e) {}
+  }
+
+  function updateStructuredData() {
+    var script = $('script[type="application/ld+json"]');
+    if (!script) return;
+    try {
+      var structured = JSON.parse(script.textContent);
+      (structured['@graph'] || []).forEach(function (node) {
+        if (node['@type'] === 'CollectionPage') {
+          var canonical = new URL(node.url);
+          canonical.searchParams.delete('lang');
+          if (lang() !== CFG.defaultLang) canonical.searchParams.set('lang', lang());
+          node.url = canonical.href;
+          node.name = t('store.pageTitle');
+          node.description = t('store.schemaDescription');
+          var items = node.mainEntity && node.mainEntity.itemListElement || [];
+          items.forEach(function (item) {
+            var url = new URL(item.url);
+            var parts = url.pathname.split('/').filter(Boolean);
+            var slug = parts.pop();
+            var product = state.products.filter(function (candidate) { return candidate.slug === slug; })[0];
+            if (product) item.name = C.nameOf(product);
+            url.searchParams.delete('lang');
+            if (lang() !== CFG.defaultLang) url.searchParams.set('lang', lang());
+            item.url = url.href;
+          });
+        }
+      });
+      script.textContent = JSON.stringify(structured).replace(/</g, '\\u003c');
+    } catch (e) { /* keep static structured data if parsing fails */ }
   }
 
   function renderCategories() {
@@ -136,7 +179,7 @@
       return {
         key: cat.key,
         name: cat.name[lang()] || cat.name.fa,
-        count: state.products.filter(function (p) { return p.categoryKey === cat.key; }).length
+        count: state.products.filter(function (p) { return (p.categoryKeys || [p.categoryKey]).indexOf(cat.key) !== -1; }).length
       };
     }));
 
@@ -240,6 +283,7 @@
 
       updateStats();
       renderAll();
+      updateStructuredData();
     }).catch(function () {
       state.error = true;
       render();
@@ -249,6 +293,10 @@
   function addToRequest(id) {
     var product = state.byId[id];
     if (!product) return;
+    if (product.woodBaseOptions && product.woodBaseOptions.length) {
+      window.location.href = CFG.productUrl(product.slug);
+      return;
+    }
     var priced = product.price && product.price.amount != null;
     R.cart.add({
       id: product.id,
@@ -341,6 +389,7 @@
       renderAll();
       updateSearchClear();
       updateTitle();
+      updateStructuredData();
     });
   }
 
