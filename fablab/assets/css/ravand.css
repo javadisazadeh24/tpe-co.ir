@@ -892,6 +892,7 @@ html[lang="en"] .marquee__item { letter-spacing: 0.18em; text-transform: upperca
   gap: clamp(40px, 7vw, 108px);
   align-items: start;
 }
+.philosophy__grid--single { grid-template-columns: minmax(0, 1fr); }
 .philosophy__quote {
   position: relative;
   padding-block-start: 8px;

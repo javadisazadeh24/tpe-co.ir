@@ -32,6 +32,7 @@ Or search the Persian name in `products.json`.
     "ar": "منحوتات وتذكارات"
   },
   "categoryKey": "sculptures-and-trophies",
+  "categoryKeys": ["sculptures-and-trophies", "wall-decor"],
   "summary": {
     "fa": "…",
     "en": "…",
@@ -74,10 +75,13 @@ Or search the Persian name in `products.json`.
 | `id`, `slug` | Stable latin identifier. Used in the URL and image folder. Do not change after publishing. |
 | `order` | Display order; also drives the fallback artwork number. |
 | `name` | Required in fa, en and ar. |
-| `category` / `categoryKey` | Must match `categories.json`. `categoryKey` is the filter URL value. |
+| `category` / `categoryKey` | Primary category. Must match `categories.json`; `categoryKey` remains the breadcrumb and filter URL value. |
+| `categoryKeys` | Primary and secondary filter categories, all keys from `categories.json`. |
 | `summary` | Short card/store text. Required in all three languages. |
-| `description` | Optional long story shown on the product page. Empty means the summary is used. |
+| `description` | Product story. Drafts that need owner verification are marked in `contentReview`; empty translations fall back to the localized summary. |
 | `technical` | Leave any unknown value as an empty string. Empty rows are hidden. |
+| `technical.material` | PLA Plus applies to 3D-printed parts per the product owner; do not describe the whole product as plastic. |
+| `woodBaseOptions` | Use only for products with a wooden base. Available values: `russian-pine` and `walnut`. Keep walnut price pending until verified. |
 | `technical.specifications` | Optional extra rows; a row is shown only when both label and value exist. |
 | `seo` | Optional overrides. Empty means the product name/summary fallback is used. |
 | `price.status` | `"priced"` or `"quote"`. |
@@ -102,7 +106,9 @@ column M «توضیحات ابعاد محصول». 46 products have a value; 5 p
 `fishing-cat-figure`, `rotating-phone-stand`, `touch-switch-partner`) have no
 supplied dimensions and stay empty. The Persian string is kept verbatim (only
 whitespace is collapsed) and English/Arabic are direct translations. Where the
-source does not state a unit, no unit has been added. Weights stay empty: the
+source does not state a unit, the display adds centimetres per the product
+owner's instruction while preserving every recorded number and order. The
+display localizes labels and digits in fa/en/ar. Weights stay empty: the
 workbook's «گرم محصول» column has no values. Do not guess a value for any of
 these fields.
 
@@ -147,7 +153,8 @@ node fablab/tools/build-image-map.js
 5. Open `/fablab/store/` and the new product URL; test fa, en and ar.
 
 **Warning:** `build-data.js` rebuilds from the external price list and preserves
-only `description`, `technical`, `seo` and `featured`. A product that exists only
+`description`, `technical`, `seo`, `featured`, secondary categories, review
+notes and wood-base options. A product that exists only
 in `products.json` but not in the external list would be dropped by that command.
 Add new products to the external source list first, or avoid running
 `build-data.js` after hand-adding products.
@@ -164,8 +171,8 @@ Add new products to the external source list first, or avoid running
 }
 ```
 
-`key` must be latin, lowercase and URL-safe. It must match every product's
-`categoryKey`.
+`key` must be latin, lowercase and URL-safe. It must match a product's
+`categoryKey` or one of its `categoryKeys`.
 
 ## 6. Localized copy rules
 
@@ -186,6 +193,8 @@ Add new products to the external source list first, or avoid running
 - [ ] Product page has correct name, price/quote state and gallery.
 - [ ] Missing photos show fallback art, never a broken image.
 - [ ] Add to request → drawer → WhatsApp message includes the product URL.
+- [ ] Wood selection is required where offered; walnut remains price-pending and
+      its selected value appears in the cart and outgoing request.
 - [ ] English is LTR; Persian and Arabic are RTL.
 - [ ] No invented dimensions, weights, materials or certifications.
 - [ ] Lighthouse accessibility, best practices and SEO remain 100.

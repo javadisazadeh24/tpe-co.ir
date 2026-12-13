@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "currency": "IRT",
   "note": "Prices are in Toman and come from the supplied RAVAND store list. Product photographs are PNG files under assets/images/products/{slug}/ (slots 1.png–3.png); assets/data/product-images.json lists the files that actually exist. Dimensions are recorded verbatim from the RAVAND Product Market Pricing Research workbook (column «توضیحات ابعاد محصول»); rows with no supplied value stay empty. description, technical fields other than dimensions, and seo are left empty until real values are supplied.",
   "products": [
@@ -25,9 +25,9 @@
         "ar": "«تمثال برج المراقبة البحرية في چابهار» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
-        "en": "",
-        "ar": ""
+        "fa": "گاهی یک سازه از کارکرد روزمره‌اش فراتر می‌رود و به بخشی از حافظهٔ یک شهر تبدیل می‌شود. این تندیس، تصویری کوچک از برجی شاخص در چابهار است؛ تلاشی برای نگه‌داشتن خاطرهٔ یک نشانهٔ شهری در قالب اثری برای نمایش. نام دقیق سازه و روایت تاریخی آن، به‌ویژه دربارهٔ آسیب‌دیدن در جنگ، پیش از انتشار نهایی نیازمند تأیید است.",
+        "en": "A small-scale tribute to a landmark tower in Chabahar. The current base plaque identifies Chabahar International Airport, so the exact building and any wartime history need confirmation before publication.",
+        "ar": "عمل مصغّر يستعيد برجًا بارزًا في چابهار. تشير اللوحة الحالية على القاعدة إلى مطار چابهار الدولي، لذا يجب التحقق من المبنى المقصود وروايته التاريخية قبل النشر."
       },
       "technical": {
         "dimensions": {
@@ -41,14 +41,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -64,14 +64,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تندیس برج مراقبت دریایی چابهار | فروشگاه روند",
+          "en": "Chabahar Maritime Watchtower | RAVAND Store",
+          "ar": "تمثال برج المراقبة البحرية في چابهار | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تندیس برج مراقبت دریایی چابهار؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Chabahar Maritime Watchtower — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "تمثال برج المراقبة البحرية في چابهار — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -83,7 +83,20 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": true
+      "featured": true,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "تصویر پایه عبارت Chabahar Int’l Airport دارد، اما نام محصول به برج دریایی اشاره می‌کند؛ تأیید هویت سازه و روایت آسیب جنگی، سپس تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "sculptures-and-trophies",
+        "wall-decor"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "rise-up-unity-fist",
@@ -106,9 +119,9 @@
         "ar": "«منحوتة «يجب النهوض» – قبضة الوحدة» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
-        "en": "",
-        "ar": ""
+        "fa": "«باید برخاست» از لحظه‌ای می‌گوید که اراده، سکون را پس می‌زند. مشتِ گره‌کرده در این تندیس یادمانی، نشانه‌ای فشرده از ایستادگی و همبستگی است؛ اثری برای به‌یادآوردن قاعد شهید و معنای برخاستن، بی‌آنکه به شعار بسنده کند.",
+        "en": "A commemorative object about resolve, standing firm and unity, centered on the idea of rising again. Confirm the intended reference to Qaed Shahid before publication.",
+        "ar": "قطعة تذكارية عن العزيمة والثبات والوحدة، تتمحور حول معنى النهوض. يرجى تأكيد الإشارة المقصودة إلى القائد الشهيد قبل النشر."
       },
       "technical": {
         "dimensions": {
@@ -122,14 +135,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -145,14 +158,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تندیس باید برخاست؛ مشت قاعد شهید | فروشگاه روند",
+          "en": "Rise Up – Unity Fist | RAVAND Store",
+          "ar": "منحوتة «يجب النهوض» – قبضة الوحدة | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تندیس باید برخاست؛ مشت قاعد شهید؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Rise Up – Unity Fist — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "منحوتة «يجب النهوض» – قبضة الوحدة — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -164,7 +177,20 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": true
+      "featured": true,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "تأیید مرجع «قاعد شهید» و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "sculptures-and-trophies",
+        "wall-decor"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "grace-of-my-lord",
@@ -187,7 +213,7 @@
         "ar": "«مجسم «هذا من فضل ربي»» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "عبارت «هذا من فضل ربی» محور این المان است؛ یادآوری کوتاه از قدردانی و نسبت انسان با آنچه به دست آورده است. فرم نوشتاری، پیام را به شیئی دیدنی برای فضای شخصی یا هدیه‌ای معنادار تبدیل می‌کند.",
         "en": "",
         "ar": ""
       },
@@ -203,14 +229,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -226,14 +252,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان «هذا من فضل ربی» | فروشگاه روند",
+          "en": "This Is by the Grace of My Lord | RAVAND Store",
+          "ar": "مجسم «هذا من فضل ربي» | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان «هذا من فضل ربی»؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "This Is by the Grace of My Lord — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم «هذا من فضل ربي» — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -245,7 +271,20 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": true
+      "featured": true,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "sculptures-and-trophies",
+        "wall-decor"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "growth-development",
@@ -268,7 +307,7 @@
         "ar": "«مجسم النمو والتطوير» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "فرم این المان به ایدهٔ رشد و توسعه تکیه دارد: حرکت پیوسته از وضع موجود به امکان تازه. عنوان، مسیر اثر را روشن می‌کند و آن را به نشانه‌ای برای میز کار، فضای آموزشی یا هدیه‌ای برای آغاز یک مرحلهٔ جدید بدل می‌سازد.",
         "en": "",
         "ar": ""
       },
@@ -284,14 +323,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -307,14 +346,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان رشد و توسعه | فروشگاه روند",
+          "en": "Growth & Development | RAVAND Store",
+          "ar": "مجسم النمو والتطوير | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان رشد و توسعه؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Growth & Development — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم النمو والتطوير — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -326,7 +365,20 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": true
+      "featured": true,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "sculptures-and-trophies",
+        "desk-accessories"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "peace-freedom",
@@ -349,7 +401,7 @@
         "ar": "«مجسم السلام والحرية» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "صلح و آزادی دو مفهوم انتزاعی‌اند که در این المان به حضوری ملموس برای فضای روزمره تبدیل شده‌اند. سادگی عنوان، مجال می‌دهد هر بیننده معنای شخصی خود را در اثر پیدا کند؛ انتخابی برای دکور یا هدیه‌ای با پیامی روشن.",
         "en": "",
         "ar": ""
       },
@@ -365,14 +417,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -388,14 +440,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان صلح و آزادی | فروشگاه روند",
+          "en": "Peace & Freedom | RAVAND Store",
+          "ar": "مجسم السلام والحرية | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان صلح و آزادی؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Peace & Freedom — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم السلام والحرية — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -407,7 +459,20 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": true
+      "featured": true,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "sculptures-and-trophies",
+        "wall-decor"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "chabahar-martian-mountains",
@@ -430,7 +495,7 @@
         "ar": "«مجسم جبال چابهار المريخية» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این تندیس به نام کوه‌های مریخی چابهار ارجاع می‌دهد؛ چشم‌اندازی که نامش از ظاهر نامعمول و فرازمینی آن می‌آید. اثر می‌تواند یادگاری کوچک از جغرافیای شاخص جنوب ایران باشد. جزئیات شکل و روایت محلی برای تکمیل داستان نیازمند بازبینی محصول است.",
         "en": "",
         "ar": ""
       },
@@ -446,14 +511,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -469,14 +534,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تندیس کوه‌های مریخی چابهار | فروشگاه روند",
+          "en": "Chabahar Martian Mountains | RAVAND Store",
+          "ar": "مجسم جبال چابهار المريخية | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تندیس کوه‌های مریخی چابهار؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Chabahar Martian Mountains — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم جبال چابهار المريخية — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -488,7 +553,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": true
+      "featured": true,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "sculptures-and-trophies",
+        "wall-decor"
+      ]
     },
     {
       "id": "mawkeb-sculpture",
@@ -511,7 +584,7 @@
         "ar": "«مجسم الموكب» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "المان موکب، نشانی کوچک از فضایی جمعی و فرهنگ میزبانی است. این اثر با نام خود به تجربه‌ای مشترک اشاره می‌کند و می‌تواند در مناسبت‌ها یا فضای شخصی، یادآور همراهی و خدمت باشد؛ جزئیات نمادهای به‌کاررفته باید با سازنده تطبیق داده شود.",
         "en": "",
         "ar": ""
       },
@@ -527,14 +600,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -550,14 +623,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان موکب | فروشگاه روند",
+          "en": "Mawkeb Sculpture | RAVAND Store",
+          "ar": "مجسم الموكب | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان موکب؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Mawkeb Sculpture — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم الموكب — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -569,7 +642,20 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": true
+      "featured": true,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "sculptures-and-trophies",
+        "wall-decor"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "alam-sculpture",
@@ -592,7 +678,7 @@
         "ar": "«مجسم العَلَم» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "علم در حافظهٔ آیینی، نشانه‌ای از همراهی و یادآوری است. این المان، آن نشانه را در قالبی کوچک برای نگهداری در خانه یا محل کار بازنمایی می‌کند؛ روایتی که جزئیات نمادین آن با توضیح سازنده کامل‌تر خواهد شد.",
         "en": "",
         "ar": ""
       },
@@ -608,14 +694,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -631,14 +717,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان علم | فروشگاه روند",
+          "en": "Alam Sculpture | RAVAND Store",
+          "ar": "مجسم العَلَم | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان علم؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Alam Sculpture — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم العَلَم — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -650,7 +736,20 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": true
+      "featured": true,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "sculptures-and-trophies",
+        "wall-decor"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "decorative-persian-sword",
@@ -673,7 +772,7 @@
         "ar": "«مجسم السيف الفارسي الزخرفي» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "شمشیر در این محصول از ابزار نبرد به عنصر دکوراتیو تبدیل شده است. فرم آشنای آن، پیوندی بصری با هنر و نقش‌مایه‌های ایرانی می‌سازد؛ اندازه و جزئیات تزئینی برای توصیف دقیق‌تر باید از تصاویر و نظر سازنده تأیید شوند.",
         "en": "",
         "ar": ""
       },
@@ -689,14 +788,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -712,14 +811,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان شمشیر | فروشگاه روند",
+          "en": "Decorative Persian Sword | RAVAND Store",
+          "ar": "مجسم السيف الفارسي الزخرفي | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "المان شمشیر؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Decorative Persian Sword — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم السيف الفارسي الزخرفي — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -731,7 +830,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "sculptures-and-trophies",
+        "wall-decor"
+      ]
     },
     {
       "id": "kihan-kalhor-line-art",
@@ -754,7 +861,7 @@
         "ar": "«فن خطي لكيهان كلهر» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این لاین‌آرت، نام کیهان کلهر را با زبانی خطی و خلوت به تصویر می‌کشد. انتخاب خطوط پیوسته، تمرکز را بر هویت چهره و موسیقی می‌گذارد و اثر را به ادای احترامی تصویری برای مخاطبان موسیقی بدل می‌کند.",
         "en": "",
         "ar": ""
       },
@@ -770,14 +877,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -793,14 +900,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "لاین‌آرت کیهان کلهر | فروشگاه روند",
+          "en": "Kihan Kalhor Line Art | RAVAND Store",
+          "ar": "فن خطي لكيهان كلهر | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "لاین‌آرت کیهان کلهر؛ لاین‌آرت از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Kihan Kalhor Line Art — Line Art from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "فن خطي لكيهان كلهر — فن خطي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -812,7 +919,19 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "line-art"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "female-barista-line-art",
@@ -835,7 +954,7 @@
         "ar": "«فن خطي لباريستا» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "چهرهٔ باریستا در چند خط ساده روایت می‌شود؛ حرفه‌ای که با دقت، ریتم و تعامل روزانه با آدم‌ها شکل می‌گیرد. این اثر کوچک می‌تواند برای کافه، میز کار یا هدیه‌ای برای کسی که در این حرفه فعالیت می‌کند مناسب باشد.",
         "en": "",
         "ar": ""
       },
@@ -851,14 +970,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -874,14 +993,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "لاین‌آرت باریستای خانم | فروشگاه روند",
+          "en": "Female Barista Line Art | RAVAND Store",
+          "ar": "فن خطي لباريستا | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "لاین‌آرت باریستای خانم؛ لاین‌آرت از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Female Barista Line Art — Line Art from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "فن خطي لباريستا — فن خطي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -893,7 +1012,19 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "line-art"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "female-doctor-line-art",
@@ -916,7 +1047,7 @@
         "ar": "«فن خطي لطبيبة» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این لاین‌آرت، هویت حرفه‌ای پزشک را در فرمی مینیمال نگه می‌دارد. خطوط کم‌شمار، توجه را به شخصیت و نقش مراقبتی این حرفه جلب می‌کنند؛ هدیه‌ای برای فضای کار یا یادبودی شخصی برای یک پزشک.",
         "en": "",
         "ar": ""
       },
@@ -932,14 +1063,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -955,14 +1086,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "لاین‌آرت پزشک خانم | فروشگاه روند",
+          "en": "Female Doctor Line Art | RAVAND Store",
+          "ar": "فن خطي لطبيبة | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "لاین‌آرت پزشک خانم؛ لاین‌آرت از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Female Doctor Line Art — Line Art from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "فن خطي لطبيبة — فن خطي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -974,7 +1105,19 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "line-art"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "male-doctor-line-art",
@@ -997,7 +1140,7 @@
         "ar": "«فن خطي لطبيب» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "در این لاین‌آرت، چهرهٔ پزشک به نشانه‌ای ساده و قابل‌تشخیص تبدیل شده است. اثر به‌جای شلوغی جزئیات، بر هویت حرفه‌ای و حضور انسانی پزشک تکیه می‌کند و برای هدیه یا دکور فضای کار در نظر گرفته شده است.",
         "en": "",
         "ar": ""
       },
@@ -1013,14 +1156,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1036,14 +1179,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "لاین‌آرت پزشک آقا | فروشگاه روند",
+          "en": "Male Doctor Line Art | RAVAND Store",
+          "ar": "فن خطي لطبيب | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "لاین‌آرت پزشک آقا؛ لاین‌آرت از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Male Doctor Line Art — Line Art from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "فن خطي لطبيب — فن خطي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1055,7 +1198,19 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "line-art"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "muhammad-calligraphy-wall-art",
@@ -1078,7 +1233,7 @@
         "ar": "«لوحة خط اسم النبي محمد ﷺ» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "نام حضرت محمد (ص) در قالب تابلویی برای نصب روی دیوار ارائه شده است. ترکیب خوشنویسی و حضور در فضای خانه، محصول را به اثری فرهنگی و معنوی بدل می‌کند؛ جزئیات خط و زمینه را می‌توان از تصاویر محصول بررسی کرد.",
         "en": "",
         "ar": ""
       },
@@ -1094,14 +1249,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1117,14 +1272,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تابلوی نام حضرت محمد (ص) | فروشگاه روند",
+          "en": "Muhammad Calligraphy Wall Art | RAVAND Store",
+          "ar": "لوحة خط اسم النبي محمد ﷺ | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تابلوی نام حضرت محمد (ص)؛ لاین‌آرت از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Muhammad Calligraphy Wall Art — Line Art from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "لوحة خط اسم النبي محمد ﷺ — فن خطي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1136,7 +1291,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "line-art",
+        "wall-decor"
+      ]
     },
     {
       "id": "butterfly-hair-clip",
@@ -1159,7 +1322,7 @@
         "ar": "«مشبك شعر على شكل فراشة» من مجموعة إكسسوارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "پروانه، فرم اصلی این کلیپس است: شکلی سبک و آشنا که به‌جای تزئین پرکار، یک نشانهٔ طبیعی را به اکسسوری روزمره می‌آورد. رنگ و جزئیات نسخهٔ موجود را تصویر محصول مشخص می‌کند.",
         "en": "",
         "ar": ""
       },
@@ -1175,14 +1338,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1198,14 +1361,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کلیپس موی پروانه‌ای | فروشگاه روند",
+          "en": "Butterfly Hair Clip | RAVAND Store",
+          "ar": "مشبك شعر على شكل فراشة | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کلیپس موی پروانه‌ای؛ اکسسوری از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Butterfly Hair Clip — Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مشبك شعر على شكل فراشة — إكسسوارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1217,7 +1380,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "accessories",
+        "figures"
+      ]
     },
     {
       "id": "cat-kanzashi",
@@ -1240,7 +1411,7 @@
         "ar": "«زينة شعر كانزاشي بشكل قطة» من مجموعة إكسسوارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "کانزاشی گربه، ایدهٔ یک گیرهٔ موی الهام‌گرفته از گربه را با فرم اکسسوری پیوند می‌دهد. طول چوب ثبت‌شده در مشخصات بخشی از ساختار آن است؛ شیئی کوچک برای استفاده یا هدیه به دوستداران گربه.",
         "en": "",
         "ar": ""
       },
@@ -1256,14 +1427,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1279,14 +1450,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کانزاشی گربه | فروشگاه روند",
+          "en": "Cat Kanzashi | RAVAND Store",
+          "ar": "زينة شعر كانزاشي بشكل قطة | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کانزاشی گربه؛ اکسسوری از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Cat Kanzashi — Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "زينة شعر كانزاشي بشكل قطة — إكسسوارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1298,7 +1469,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "accessories",
+        "figures"
+      ]
     },
     {
       "id": "hajizadeh-figure",
@@ -1321,7 +1500,7 @@
         "ar": "«مجسم شخصية الفريق حاجي‌زاده» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این اکشن‌فیگور، چهرهٔ سردار حاجی‌زاده را در قالبی کلکسیونی بازنمایی می‌کند. مقیاس کوچک اثر، امکان نگهداری و نمایش آن را فراهم می‌کند؛ نسبت‌ها و جزئیات چهره پیش از انتشار روایت تکمیلی باید با مرجع تصویری تأیید شوند.",
         "en": "",
         "ar": ""
       },
@@ -1337,14 +1516,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1360,14 +1539,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور سردار حاجی‌زاده | فروشگاه روند",
+          "en": "General Hajizadeh Figure | RAVAND Store",
+          "ar": "مجسم شخصية الفريق حاجي‌زاده | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور سردار حاجی‌زاده؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "General Hajizadeh Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم شخصية الفريق حاجي‌زاده — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1379,7 +1558,20 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "figures",
+        "figures-and-decor"
+      ],
+      "woodBaseOptions": [
+        "russian-pine",
+        "walnut"
+      ],
+      "woodBaseReview": "NEEDS REVIEW: جنس چوب پایه از دادهٔ موجود قابل تأیید نیست."
     },
     {
       "id": "persian-pomegranate-lady",
@@ -1402,7 +1594,7 @@
         "ar": "«مجسم سيدة إيرانية مع رمانة» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "بانوی ایرانی با انار، دو نشانهٔ آشنا را کنار هم قرار می‌دهد: پوشش و زیبایی‌شناسی ایرانی در کنار میوه‌ای ریشه‌دار در فرهنگ تصویری این سرزمین. این فیگور برای نمایش و هدیه طراحی شده و جزئیات روایت آن نیازمند تأیید طراح است.",
         "en": "",
         "ar": ""
       },
@@ -1418,14 +1610,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1441,14 +1633,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور بانوی ایرانی با انار | فروشگاه روند",
+          "en": "Persian Pomegranate Lady Figure | RAVAND Store",
+          "ar": "مجسم سيدة إيرانية مع رمانة | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور بانوی ایرانی با انار؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Persian Pomegranate Lady Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم سيدة إيرانية مع رمانة — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1460,7 +1652,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "figures",
+        "figures-and-decor"
+      ]
     },
     {
       "id": "no-face-figure",
@@ -1483,7 +1683,7 @@
         "ar": "«مجسم نو-فيس من فيلم المخطوفة» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "نو‌فیسِ شهر اشباح با چهرهٔ پوشیده و حضور رازآلودش شناخته می‌شود. این فیگور، یادآور شخصیت انیمیشن است و برای علاقه‌مندان به جهان بصری آن و مجموعه‌داران آثار شخصیت‌محور ساخته شده است.",
         "en": "",
         "ar": ""
       },
@@ -1499,14 +1699,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1522,14 +1722,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور نو‌فیس؛ شهر اشباح | فروشگاه روند",
+          "en": "No-Face / Spirited Away Figure | RAVAND Store",
+          "ar": "مجسم نو-فيس من فيلم المخطوفة | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور نو‌فیس؛ شهر اشباح؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "No-Face / Spirited Away Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم نو-فيس من فيلم المخطوفة — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1541,7 +1741,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "figures",
+        "figures-and-decor"
+      ]
     },
     {
       "id": "sophie-figure",
@@ -1564,7 +1772,7 @@
         "ar": "«مجسم صوفي» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "سوفی، شخصیت محوری داستان «قلعهٔ متحرک هاول»، در این فیگور به شیئی برای نگهداری و نمایش تبدیل شده است. محصول برای مخاطبانی معنا دارد که با مسیر و جهان داستانی این شخصیت آشنایند.",
         "en": "",
         "ar": ""
       },
@@ -1580,14 +1788,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1603,14 +1811,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور سوفی | فروشگاه روند",
+          "en": "Sophie Figure | RAVAND Store",
+          "ar": "مجسم صوفي | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور سوفی؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Sophie Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم صوفي — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1622,7 +1830,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "figures",
+        "figures-and-decor"
+      ]
     },
     {
       "id": "howl-figure",
@@ -1645,7 +1861,7 @@
         "ar": "«مجسم هاول» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این فیگور به هاول، شخصیت دنیای «قلعهٔ متحرک هاول»، اشاره دارد. حضور شخصیت در قالبی کوچک، امکان ساخت مجموعه‌ای کنار سوفی را فراهم می‌کند؛ جزئیات پوشش و ژست را تصویر محصول نشان می‌دهد.",
         "en": "",
         "ar": ""
       },
@@ -1661,14 +1877,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1684,14 +1900,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور هاول | فروشگاه روند",
+          "en": "Howl Figure | RAVAND Store",
+          "ar": "مجسم هاول | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور هاول؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Howl Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم هاول — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1703,7 +1919,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "figures",
+        "figures-and-decor"
+      ]
     },
     {
       "id": "calcifer-keychain",
@@ -1726,7 +1950,7 @@
         "ar": "«ميدالية مفاتيح كالسيفر» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "کالسیفر، شعلهٔ پرجنب‌وجوش دنیای «قلعهٔ متحرک هاول»، در این جاکلیدی همراه روزانه می‌شود. محصول پیوندی کوچک با جهان انیمیشن می‌سازد و برای طرفداران آن یا هدیه‌ای جمع‌وجور مناسب است.",
         "en": "",
         "ar": ""
       },
@@ -1742,14 +1966,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1765,14 +1989,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جاکلیدی کالسیفر | فروشگاه روند",
+          "en": "Calcifer Keychain | RAVAND Store",
+          "ar": "ميدالية مفاتيح كالسيفر | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جاکلیدی کالسیفر؛ جاکلیدی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Calcifer Keychain — Keychains from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "ميدالية مفاتيح كالسيفر — ميداليات مفاتيح من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1784,7 +2008,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "keychains"
+      ]
     },
     {
       "id": "itachi-figure",
@@ -1807,7 +2038,7 @@
         "ar": "«مجسم إيتاتشي» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "اکشن‌فیگور ایتاچی برای نمایش چهره‌ای شناخته‌شده از جهان ناروتو ساخته شده است. فرم کلکسیونی، شخصیت را از صفحهٔ داستان به قفسه یا میز می‌آورد؛ جزئیات لباس و حالت از تصویر محصول قابل بررسی است.",
         "en": "",
         "ar": ""
       },
@@ -1823,14 +2054,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1846,14 +2077,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور ایتاچی | فروشگاه روند",
+          "en": "Itachi Figure | RAVAND Store",
+          "ar": "مجسم إيتاتشي | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور ایتاچی؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Itachi Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم إيتاتشي — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1865,7 +2096,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "figures",
+        "figures-and-decor"
+      ]
     },
     {
       "id": "rick-figure",
@@ -1888,7 +2127,7 @@
         "ar": "«مجسم ريك» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "ریک از مجموعهٔ Rick and Morty در قالب فیگوری کوچک برای نمایش عرضه شده است. شخصیت‌پردازی متمایز او، محصول را برای هواداران سریال و مجموعه‌داران فیگورهای فرهنگ عامه جذاب می‌کند.",
         "en": "",
         "ar": ""
       },
@@ -1904,14 +2143,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -1927,14 +2166,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور ریک؛ Rick and Morty | فروشگاه روند",
+          "en": "Rick Figure | RAVAND Store",
+          "ar": "مجسم ريك | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور ریک؛ Rick and Morty؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Rick Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم ريك — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -1946,7 +2185,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "figures",
+        "figures-and-decor"
+      ]
     },
     {
       "id": "fishing-cat-figure",
@@ -1969,7 +2216,7 @@
         "ar": "«مجسم القط الصياد» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "گربهٔ ماهیگیر، صحنه‌ای روزمره و بازیگوش را به یک فیگور تبدیل می‌کند. کنار هم قرار گرفتن گربه و ابزار ماهیگیری، به اثر روایتی تصویری می‌دهد؛ جزئیات حالت و وسایل همراه نیازمند تطبیق با تصویر محصول است.",
         "en": "",
         "ar": ""
       },
@@ -1985,14 +2232,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2008,14 +2255,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور گربه ماهیگیر | فروشگاه روند",
+          "en": "Fishing Cat Figure | RAVAND Store",
+          "ar": "مجسم القط الصياد | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور گربه ماهیگیر؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Fishing Cat Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم القط الصياد — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2027,7 +2274,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "figures",
+        "figures-and-decor"
+      ]
     },
     {
       "id": "panda-figure",
@@ -2050,7 +2305,7 @@
         "ar": "«مجسم باندا» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "فیگور پاندا بر جذابیت آرام و فرم آشنای این جانور تکیه دارد. اندازهٔ کوچک آن برای نمایش روی میز یا قفسه مناسب است و می‌تواند هدیه‌ای ساده برای دوستداران حیوانات باشد.",
         "en": "",
         "ar": ""
       },
@@ -2066,14 +2321,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2089,14 +2344,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور پاندا | فروشگاه روند",
+          "en": "Panda Figure | RAVAND Store",
+          "ar": "مجسم باندا | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اکشن فیگور پاندا؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Panda Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجسم باندا — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2108,7 +2363,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "figures",
+        "figures-and-decor"
+      ]
     },
     {
       "id": "mushroom-frog-dashboard",
@@ -2131,7 +2394,7 @@
         "ar": "«زينة لوحة القيادة – ضفدع الفطر» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "قورباغهٔ قارچی برای همراهی در فضای خودرو طراحی شده است؛ ترکیبی از دو فرم بازیگوش که به داشبورد شخصیت می‌دهد. این محصول دکوراتیو است و روایت آن به ظاهر ثبت‌شده در تصاویر محدود می‌ماند.",
         "en": "",
         "ar": ""
       },
@@ -2147,14 +2410,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2170,14 +2433,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قورباغه قارچی داشبوردی | فروشگاه روند",
+          "en": "Mushroom Frog Dashboard Decor | RAVAND Store",
+          "ar": "زينة لوحة القيادة – ضفدع الفطر | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قورباغه قارچی داشبوردی؛ دکور خودرو از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Mushroom Frog Dashboard Decor — Car Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "زينة لوحة القيادة – ضفدع الفطر — زينة السيارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2189,7 +2452,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "car-decor"
+      ]
     },
     {
       "id": "lazy-dog-dashboard",
@@ -2212,7 +2482,7 @@
         "ar": "«زينة لوحة القيادة – كلب مستلقٍ» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "سگ لمیده، لحظه‌ای از آسودگی را به دکور داشبورد می‌آورد. ژست آرام و فرم کوچک آن، تضادی دلنشین با حرکت روزانهٔ خودرو می‌سازد و برای دوستداران حیوانات انتخابی بامزه است.",
         "en": "",
         "ar": ""
       },
@@ -2228,14 +2498,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2251,14 +2521,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "سگ لمیده / ولو داشبوردی | فروشگاه روند",
+          "en": "Lazy / Lying Dog Dashboard Decor | RAVAND Store",
+          "ar": "زينة لوحة القيادة – كلب مستلقٍ | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "سگ لمیده / ولو داشبوردی؛ دکور خودرو از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Lazy / Lying Dog Dashboard Decor — Car Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "زينة لوحة القيادة – كلب مستلقٍ — زينة السيارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2270,7 +2540,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "car-decor"
+      ]
     },
     {
       "id": "chingis-photo-duck",
@@ -2293,7 +2570,7 @@
         "ar": "«بطة تشينغيز الحاملة لإطار الصور» من مجموعة ديكور مكتبي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "چنگیز، اردکی که قاب عکس را نگه می‌دارد، کاربرد و شخصیت را در یک شیء رومیزی جمع می‌کند. قاب می‌تواند تصویری شخصی را در کنار این کاراکتر نگه دارد؛ ابعاد قاب در مشخصات فنی آمده است.",
         "en": "",
         "ar": ""
       },
@@ -2309,14 +2586,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2332,14 +2609,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اردک قاب‌عکس نگهدار؛ چنگیز | فروشگاه روند",
+          "en": "Chingis Photo-Frame Duck | RAVAND Store",
+          "ar": "بطة تشينغيز الحاملة لإطار الصور | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اردک قاب‌عکس نگهدار؛ چنگیز؛ دکور رومیزی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Chingis Photo-Frame Duck — Desk Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "بطة تشينغيز الحاملة لإطار الصور — ديكور مكتبي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2351,7 +2628,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "desk-decor",
+        "figures-and-decor"
+      ]
     },
     {
       "id": "desk-duck-collection",
@@ -2374,7 +2659,7 @@
         "ar": "«مجموعة بطات للزينة المنزلية والمكتبية» من مجموعة ديكور مكتبي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این مجموعه از اردک‌های دکوراتیو برای ساخت ترکیبی شخصی روی میز یا در خانه در نظر گرفته شده است. اختلاف اندازهٔ ثبت‌شده، به چیدمان لایه‌دار کمک می‌کند؛ تعداد و گونه‌های دقیق مجموعه را تصاویر فروشگاه مشخص می‌کنند.",
         "en": "",
         "ar": ""
       },
@@ -2390,14 +2675,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2413,14 +2698,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اردک‌های دکوراتیو رومیزی و خانگی | فروشگاه روند",
+          "en": "Desk Duck Decor Collection | RAVAND Store",
+          "ar": "مجموعة بطات للزينة المنزلية والمكتبية | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "اردک‌های دکوراتیو رومیزی و خانگی؛ دکور رومیزی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Desk Duck Decor Collection — Desk Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مجموعة بطات للزينة المنزلية والمكتبية — ديكور مكتبي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2432,7 +2717,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "desk-decor",
+        "figures-and-decor"
+      ]
     },
     {
       "id": "dashboard-bunny",
@@ -2455,7 +2748,7 @@
         "ar": "«أرنب للوحة القيادة» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "خرگوش داشبوردی، یک فرم آشنا و دوست‌داشتنی را به فضای خودرو می‌آورد. اندازهٔ کوچک آن برای دکور روزمره در نظر گرفته شده و تصویر محصول شکل و رنگ نسخهٔ عرضه‌شده را نشان می‌دهد.",
         "en": "",
         "ar": ""
       },
@@ -2471,14 +2764,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2494,14 +2787,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "خرگوش داشبوردی | فروشگاه روند",
+          "en": "Dashboard Bunny | RAVAND Store",
+          "ar": "أرنب للوحة القيادة | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "خرگوش داشبوردی؛ دکور خودرو از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Dashboard Bunny — Car Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "أرنب للوحة القيادة — زينة السيارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2513,7 +2806,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "car-decor"
+      ]
     },
     {
       "id": "demonic-horn-sculpture",
@@ -2536,7 +2836,7 @@
         "ar": "«قرن شيطاني من الحجر الصناعي» من مجموعة ديكور من الحجر الصناعي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این قطعهٔ دکوراتیو سنگ مصنوعی از فرم شاخ برای ساخت حضوری رازآلود و متفاوت استفاده می‌کند. سطح و ظاهر سنگی، آن را به نقطه‌ای شاخص در چیدمان تبدیل می‌کند؛ کاربرد آن تزئینی است.",
         "en": "",
         "ar": ""
       },
@@ -2552,14 +2852,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2575,14 +2875,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "شاخ شیطانی سنگ مصنوعی | فروشگاه روند",
+          "en": "Demonic Horn Sculpture | RAVAND Store",
+          "ar": "قرن شيطاني من الحجر الصناعي | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "شاخ شیطانی سنگ مصنوعی؛ دکور سنگ مصنوعی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Demonic Horn Sculpture — Artificial-Stone Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "قرن شيطاني من الحجر الصناعي — ديكور من الحجر الصناعي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2594,7 +2894,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "artificial-stone-decor"
+      ]
     },
     {
       "id": "sorting-hat",
@@ -2617,7 +2924,7 @@
         "ar": "«قبعة التصنيف من هاري بوتر» من مجموعة مجسمات وديكور في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "کلاه گروه‌بندی هری پاتر، یکی از نمادهای آشنای دنیای جادوگری را به شکل یک فیگور دکوراتیو بازمی‌آورد. برای طرفداران داستان، این شیء یادآور لحظهٔ انتخاب گروه و آغاز ماجراجویی است.",
         "en": "",
         "ar": ""
       },
@@ -2633,14 +2940,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2656,14 +2963,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کلاه گروه‌بندی هری پاتر | فروشگاه روند",
+          "en": "Harry Potter Sorting Hat | RAVAND Store",
+          "ar": "قبعة التصنيف من هاري بوتر | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کلاه گروه‌بندی هری پاتر؛ فیگور و دکور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Harry Potter Sorting Hat — Figures & Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "قبعة التصنيف من هاري بوتر — مجسمات وديكور من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2675,7 +2982,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "figures-and-decor",
+        "figures"
+      ]
     },
     {
       "id": "angel-wings-phone-holder",
@@ -2698,7 +3013,7 @@
         "ar": "«حامل هاتف بأجنحة ملائكية» من مجموعة حوامل الهواتف في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "بال‌های فرشته، تکیه‌گاه موبایل را به عنصری دکوراتیو تبدیل می‌کنند. محصول دو نقش را کنار هم می‌گذارد: نگهداری گوشی و افزودن فرمی نمادین به میز یا فضای شخصی.",
         "en": "",
         "ar": ""
       },
@@ -2714,14 +3029,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2737,14 +3052,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "هولدر موبایل بال فرشته | فروشگاه روند",
+          "en": "Angel Wings Phone Holder | RAVAND Store",
+          "ar": "حامل هاتف بأجنحة ملائكية | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "هولدر موبایل بال فرشته؛ هولدر موبایل از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Angel Wings Phone Holder — Phone Stands from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "حامل هاتف بأجنحة ملائكية — حوامل الهواتف من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2756,7 +3071,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "phone-stands"
+      ]
     },
     {
       "id": "rotating-phone-stand",
@@ -2779,7 +3101,7 @@
         "ar": "«حامل هاتف دوّار» من مجموعة حوامل الهواتف في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این استند چرخنده برای نگهداری موبایل با امکان چرخش طراحی شده است. حرکت‌پذیری، تنظیم جهت دید را آسان‌تر می‌کند؛ سازگاری و دامنهٔ چرخش باید پیش از ثبت سفارش بر اساس نمونهٔ محصول تأیید شود.",
         "en": "",
         "ar": ""
       },
@@ -2795,14 +3117,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2818,14 +3140,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "استند موبایل چرخنده | فروشگاه روند",
+          "en": "Rotating Phone Stand | RAVAND Store",
+          "ar": "حامل هاتف دوّار | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "استند موبایل چرخنده؛ هولدر موبایل از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Rotating Phone Stand — Phone Stands from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "حامل هاتف دوّار — حوامل الهواتف من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2837,7 +3159,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "phone-stands"
+      ]
     },
     {
       "id": "skull-eyeglasses-holder",
@@ -2860,7 +3189,7 @@
         "ar": "«حامل نظارات بتصميم جمجمة» من مجموعة منظمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "جمجمه در این محصول نقش نگهدارندهٔ عینک را دارد؛ شیئی کاربردی که جای مشخصی برای عینک روی میز فراهم می‌کند و هم‌زمان شخصیتی متفاوت به چیدمان می‌دهد.",
         "en": "",
         "ar": ""
       },
@@ -2876,14 +3205,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2899,14 +3228,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جای عینکی طرح جمجمه | فروشگاه روند",
+          "en": "Skull Eyeglasses Holder | RAVAND Store",
+          "ar": "حامل نظارات بتصميم جمجمة | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جای عینکی طرح جمجمه؛ نظم‌دهنده از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Skull Eyeglasses Holder — Organizers from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "حامل نظارات بتصميم جمجمة — منظمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2918,7 +3247,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "organizers"
+      ]
     },
     {
       "id": "skull-coaster",
@@ -2941,7 +3277,7 @@
         "ar": "«قاعدة أكواب بتصميم جمجمة» من مجموعة مستلزمات المكتب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "زیرلیوانی جمجمه، کارکرد محافظت از سطح میز را با فرمی متفاوت همراه می‌کند. طرح آن برای کسانی است که لوازم روزمره را بخشی از بیان سلیقهٔ شخصی می‌دانند.",
         "en": "",
         "ar": ""
       },
@@ -2957,14 +3293,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -2980,14 +3316,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "زیرلیوانی طرح جمجمه | فروشگاه روند",
+          "en": "Skull Coaster | RAVAND Store",
+          "ar": "قاعدة أكواب بتصميم جمجمة | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "زیرلیوانی طرح جمجمه؛ لوازم میز از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Skull Coaster — Desk Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "قاعدة أكواب بتصميم جمجمة — مستلزمات المكتب من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -2999,7 +3335,15 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "desk-accessories",
+        "organizers"
+      ]
     },
     {
       "id": "wall-coat-hook",
@@ -3022,7 +3366,7 @@
         "ar": "«علاقة ملابس جدارية لاصقة أو بمسامير» من مجموعة منظمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این آویز دیواری برای نظم‌دادن به لباس و وسایل سبک طراحی شده و دو شیوهٔ نصب چسبی و پیچی دارد. انتخاب روش نصب باید با توجه به سطح دیوار و شرایط محل انجام شود.",
         "en": "",
         "ar": ""
       },
@@ -3038,14 +3382,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3061,14 +3405,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "آویز دیواری لباس؛ چسبی و پیچی | فروشگاه روند",
+          "en": "Wall-Mounted Coat Hook | RAVAND Store",
+          "ar": "علاقة ملابس جدارية لاصقة أو بمسامير | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "آویز دیواری لباس؛ چسبی و پیچی؛ نظم‌دهنده از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Wall-Mounted Coat Hook — Organizers from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "علاقة ملابس جدارية لاصقة أو بمسامير — منظمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3080,7 +3424,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "organizers"
+      ]
     },
     {
       "id": "hollyland-lark-m2-cover",
@@ -3103,7 +3454,7 @@
         "ar": "«غطاء ميكروفون Hollyland Lark M2» من مجموعة إكسسوارات صوتية في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این کاور برای میکروفون Hollyland Lark M2 ساخته شده تا پوششی متناسب با شکل دستگاه فراهم کند. پیش از سفارش، تطبیق با نسخهٔ دقیق میکروفون و دسترسی به اجزای آن را بررسی کنید.",
         "en": "",
         "ar": ""
       },
@@ -3119,14 +3470,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3142,14 +3493,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کاور میکروفون Hollyland Lark M2 | فروشگاه روند",
+          "en": "Hollyland Lark M2 Microphone Cover | RAVAND Store",
+          "ar": "غطاء ميكروفون Hollyland Lark M2 | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کاور میکروفون Hollyland Lark M2؛ اکسسوری صوتی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Hollyland Lark M2 Microphone Cover — Audio Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "غطاء ميكروفون Hollyland Lark M2 — إكسسوارات صوتية من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3161,7 +3512,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "audio-accessories"
+      ]
     },
     {
       "id": "multifunction-clipboard",
@@ -3184,7 +3542,7 @@
         "ar": "«لوح كتابة متعدد الوظائف حسب الطلب» من مجموعة مستلزمات مكتبية في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "تخته‌شاسی چندمنظوره، نگهداری برگه را با محل قرارگیری موبایل و خودکار ترکیب می‌کند. چیدمان اجزا برای دسترسی روزانه در میز کار طراحی شده و امکان سفارشی‌سازی آن در ثبت سفارش قابل پیگیری است.",
         "en": "",
         "ar": ""
       },
@@ -3200,14 +3558,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3223,14 +3581,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تخته‌شاسی چندمنظوره سفارشی با هولدر موبایل و خودکار | فروشگاه روند",
+          "en": "Custom Multifunction Clipboard | RAVAND Store",
+          "ar": "لوح كتابة متعدد الوظائف حسب الطلب | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تخته‌شاسی چندمنظوره سفارشی با هولدر موبایل و خودکار؛ لوازم اداری از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Custom Multifunction Clipboard — Office Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "لوح كتابة متعدد الوظائف حسب الطلب — مستلزمات مكتبية من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3242,7 +3600,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "office-accessories"
+      ]
     },
     {
       "id": "artificial-stone-owl-plaque",
@@ -3265,7 +3630,7 @@
         "ar": "«لوحة بومة جدارية من الحجر الصناعي دون إضاءة» من مجموعة ديكور جداري في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "جغد دیواری از جنس سنگ مصنوعی، فرمی نمادین را برای نصب روی دیوار ارائه می‌کند. این نسخه بدون لامپ است؛ بافت و جزئیات تزئینی در تصویر محصول قابل مشاهده‌اند.",
         "en": "",
         "ar": ""
       },
@@ -3281,14 +3646,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3304,14 +3669,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جغد دیواری سنگ مصنوعی بدون لامپ | فروشگاه روند",
+          "en": "Artificial-Stone Wall Plaque – Owl | RAVAND Store",
+          "ar": "لوحة بومة جدارية من الحجر الصناعي دون إضاءة | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جغد دیواری سنگ مصنوعی بدون لامپ؛ دکور دیواری از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Artificial-Stone Wall Plaque – Owl — Wall Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "لوحة بومة جدارية من الحجر الصناعي دون إضاءة — ديكور جداري من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3323,7 +3688,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "wall-decor"
+      ]
     },
     {
       "id": "g-class-keychain",
@@ -3346,7 +3718,7 @@
         "ar": "«ميدالية مفاتيح مرسيدس G-Class» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "جاکلیدی G-Class، سیلوئت یکی از خودروهای شناخته‌شدهٔ مرسدس بنز را به همراهی روزانه تبدیل می‌کند. فرم خودرو برای علاقه‌مندان به طراحی خودرو و کلکسیون‌های کوچک جذاب است.",
         "en": "",
         "ar": ""
       },
@@ -3362,14 +3734,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3385,14 +3757,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جاکلیدی مرسدس بنز G-Class | فروشگاه روند",
+          "en": "Mercedes-Benz G-Class Keychain | RAVAND Store",
+          "ar": "ميدالية مفاتيح مرسيدس G-Class | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جاکلیدی مرسدس بنز G-Class؛ جاکلیدی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Mercedes-Benz G-Class Keychain — Keychains from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "ميدالية مفاتيح مرسيدس G-Class — ميداليات مفاتيح من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3404,7 +3776,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "keychains"
+      ]
     },
     {
       "id": "toothless-keychain",
@@ -3427,7 +3806,7 @@
         "ar": "«ميدالية مفاتيح توثلس – أبيض وأسود» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "بی‌دندون، اژدهای محبوب مجموعهٔ «چگونه اژدهای خود را تربیت کنیم»، در این جاکلیدی همراه روزانه می‌شود. نسخه‌های سفید و مشکی، دو بیان بصری از همان شخصیت را عرضه می‌کنند.",
         "en": "",
         "ar": ""
       },
@@ -3443,14 +3822,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3466,14 +3845,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جاکلیدی بی‌دندون؛ سفید و مشکی | فروشگاه روند",
+          "en": "Toothless Keychain | RAVAND Store",
+          "ar": "ميدالية مفاتيح توثلس – أبيض وأسود | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جاکلیدی بی‌دندون؛ سفید و مشکی؛ جاکلیدی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Toothless Keychain — Keychains from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "ميدالية مفاتيح توثلس – أبيض وأسود — ميداليات مفاتيح من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3485,7 +3864,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "keychains"
+      ]
     },
     {
       "id": "shrimp-cat-keychain",
@@ -3508,7 +3894,7 @@
         "ar": "«ميدالية مفاتيح قط الروبيان» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "گربهٔ میگویی با ترکیب دو تصویر آشنا، کاراکتری خیال‌انگیز و شوخ می‌سازد. فرم غیرمنتظره‌اش آن را از جاکلیدی‌های معمول متمایز می‌کند و به هدیه‌ای کوچک و به‌یادماندنی تبدیل می‌سازد.",
         "en": "",
         "ar": ""
       },
@@ -3524,14 +3910,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3547,14 +3933,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جاکلیدی گربه میگویی | فروشگاه روند",
+          "en": "Shrimp Cat Keychain | RAVAND Store",
+          "ar": "ميدالية مفاتيح قط الروبيان | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جاکلیدی گربه میگویی؛ جاکلیدی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Shrimp Cat Keychain — Keychains from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "ميدالية مفاتيح قط الروبيان — ميداليات مفاتيح من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3566,7 +3952,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "keychains"
+      ]
     },
     {
       "id": "hirono-keychain",
@@ -3589,7 +3982,7 @@
         "ar": "«ميدالية مفاتيح هيرونو» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این جاکلیدی به شخصیت هیرونو ارجاع می‌دهد؛ کاراکتری با حال‌وهوای تأمل‌برانگیز و طراحی متمایز. نسخهٔ کوچک آن برای همراهی روزمره یا تکمیل مجموعهٔ طرفداران در نظر گرفته شده است.",
         "en": "",
         "ar": ""
       },
@@ -3605,14 +3998,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3628,14 +4021,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جاکلیدی هیرونو | فروشگاه روند",
+          "en": "Hirono Keychain | RAVAND Store",
+          "ar": "ميدالية مفاتيح هيرونو | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "جاکلیدی هیرونو؛ جاکلیدی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Hirono Keychain — Keychains from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "ميدالية مفاتيح هيرونو — ميداليات مفاتيح من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3647,7 +4040,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "keychains"
+      ]
     },
     {
       "id": "minato-kunai",
@@ -3670,7 +4070,7 @@
         "ar": "«كوناي ميناتو» من مجموعة إكسسوارات الأنمي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "کونای میناتو، ابزار نمادین شخصیت میناتو در جهان ناروتو را بازنمایی می‌کند. این اکسسوری برای نمایش یا تکمیل مجموعهٔ هواداران ساخته شده؛ استفادهٔ آن تزئینی و کلکسیونی است.",
         "en": "",
         "ar": ""
       },
@@ -3686,14 +4086,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3709,14 +4109,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کونای میناتو | فروشگاه روند",
+          "en": "Minato Kunai | RAVAND Store",
+          "ar": "كوناي ميناتو | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کونای میناتو؛ اکسسوری انیمه از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Minato Kunai — Anime Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "كوناي ميناتو — إكسسوارات الأنمي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3728,7 +4128,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "anime-accessories"
+      ]
     },
     {
       "id": "ninja-kunai",
@@ -3751,7 +4158,7 @@
         "ar": "«كوناي نينجا» من مجموعة إكسسوارات الأنمي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "کونای ساده، فرم آشنای ابزار نینجا را در قالب اکسسوری بازآفرینی می‌کند. طراحی بی‌نامِ شخصیت، آن را برای دکور و مجموعه‌های عمومی انیمه مناسب می‌سازد؛ محصول جنبهٔ تزئینی دارد.",
         "en": "",
         "ar": ""
       },
@@ -3767,14 +4174,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3790,14 +4197,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کونای ساده | فروشگاه روند",
+          "en": "Ninja Kunai | RAVAND Store",
+          "ar": "كوناي نينجا | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کونای ساده؛ اکسسوری انیمه از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Ninja Kunai — Anime Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "كوناي نينجا — إكسسوارات الأنمي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3809,7 +4216,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "anime-accessories"
+      ]
     },
     {
       "id": "call-of-duty-wall-art",
@@ -3832,7 +4246,7 @@
         "ar": "«لوحة Call of Duty» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این تابلوی دیواری نام Call of Duty را به فضای بازی و سرگرمی می‌آورد. انتخابی برای چیدمان اتاق بازی یا هدیه به هواداران مجموعه؛ جزئیات گرافیکی را تصاویر محصول مشخص می‌کنند.",
         "en": "",
         "ar": ""
       },
@@ -3848,14 +4262,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3871,14 +4285,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تابلوی Call of Duty | فروشگاه روند",
+          "en": "Call of Duty Wall Art | RAVAND Store",
+          "ar": "لوحة Call of Duty | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تابلوی Call of Duty؛ تابلو گیمینگ از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Call of Duty Wall Art — Gaming Wall Art from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "لوحة Call of Duty — لوحات الألعاب من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3890,7 +4304,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "gaming-wall-art"
+      ]
     },
     {
       "id": "counter-strike-wall-art",
@@ -3913,7 +4334,7 @@
         "ar": "«لوحة Counter-Strike» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "تابلوی Counter-Strike برای طرفداران بازی‌ای ساخته شده که خاطرهٔ رقابت و همکاری تیمی را در نسل‌های مختلف زنده نگه داشته است. نام بازی در قالبی دکوراتیو برای فضای شخصی عرضه می‌شود.",
         "en": "",
         "ar": ""
       },
@@ -3929,14 +4350,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -3952,14 +4373,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تابلوی Counter-Strike | فروشگاه روند",
+          "en": "Counter-Strike Wall Art | RAVAND Store",
+          "ar": "لوحة Counter-Strike | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تابلوی Counter-Strike؛ تابلو گیمینگ از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Counter-Strike Wall Art — Gaming Wall Art from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "لوحة Counter-Strike — لوحات الألعاب من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -3971,7 +4392,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "gaming-wall-art"
+      ]
     },
     {
       "id": "gta-wall-art",
@@ -3994,7 +4422,7 @@
         "ar": "«لوحة GTA» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "تابلوی GTA، نام و هویت بصری مجموعهٔ بازی را به دکور فضای بازی پیوند می‌دهد. این اثر برای هواداران و مجموعه‌داران یادگاری‌ای دیواری است؛ جزئیات تصویر را نمونهٔ محصول روشن می‌کند.",
         "en": "",
         "ar": ""
       },
@@ -4010,14 +4438,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -4033,14 +4461,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تابلوی GTA | فروشگاه روند",
+          "en": "GTA Wall Art | RAVAND Store",
+          "ar": "لوحة GTA | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "تابلوی GTA؛ تابلو گیمینگ از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "GTA Wall Art — Gaming Wall Art from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "لوحة GTA — لوحات الألعاب من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -4052,7 +4480,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "gaming-wall-art"
+      ]
     },
     {
       "id": "touch-switch-partner",
@@ -4075,7 +4510,7 @@
         "ar": "«مفتاح لمس – منتج شريك» من مجموعة منتجات الشركاء في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "",
+        "fa": "این کلید لمسی محصول یکی از همکاران روند است. معرفی و ثبت سفارش آن از مسیر فروشگاه انجام می‌شود، اما جزئیات طراحی و ساخت باید از اطلاعات تأییدشدهٔ تأمین‌کننده تکمیل شود.",
         "en": "",
         "ar": ""
       },
@@ -4091,14 +4526,14 @@
           "ar": ""
         },
         "material": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "قطعات چاپ سه‌بعدی این محصول با فیلامنت PLA Plus ساخته می‌شوند. PLA Plus از خانوادهٔ پلیمرهای PLA است و برای چاپ مناسب و ایجاد جزئیات دقیق به‌کار می‌رود. روش ساخت: چاپ سه‌بعدی FDM. این مشخصه فقط به قطعات چاپ‌شده اشاره دارد؛ ویژگی‌های مقاومت یا استاندارد صنعتی ادعا نمی‌شود.",
+          "en": "The 3D-printed parts of this product use PLA Plus filament, a member of the PLA polymer family, selected for printability and fine detail. Process: FDM 3D printing. This applies only to printed parts; no strength or industrial-standard claim is made.",
+          "ar": "تُصنع الأجزاء المطبوعة ثلاثيًا لهذا المنتج بخيط PLA Plus، وهو من عائلة بوليمرات PLA ويُستخدم لقابلية الطباعة وإظهار التفاصيل الدقيقة. طريقة التصنيع: الطباعة ثلاثية الأبعاد بتقنية FDM. تنطبق هذه المواصفة على الأجزاء المطبوعة فقط ولا تتضمن ادعاءً بمقاومة محددة أو معيار صناعي."
         },
         "productionMethod": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "چاپ سه‌بعدی FDM برای قطعات چاپ‌شده",
+          "en": "FDM 3D printing for printed parts",
+          "ar": "الطباعة ثلاثية الأبعاد بتقنية FDM للأجزاء المطبوعة"
         },
         "use": {
           "fa": "",
@@ -4114,14 +4549,14 @@
       },
       "seo": {
         "title": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کلید لمسی؛ محصول همکار | فروشگاه روند",
+          "en": "Touch Switch – Partner Product | RAVAND Store",
+          "ar": "مفتاح لمس – منتج شريك | متجر روند"
         },
         "description": {
-          "fa": "",
-          "en": "",
-          "ar": ""
+          "fa": "کلید لمسی؛ محصول همکار؛ محصول همکار از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
+          "en": "Touch Switch – Partner Product — Partner Products from the RAVAND FabLab store. Submit a request for current price and availability.",
+          "ar": "مفتاح لمس – منتج شريك — منتجات الشركاء من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
         }
       },
       "price": {
@@ -4133,7 +4568,14 @@
       },
       "availability": "made-to-order",
       "images": [],
-      "featured": false
+      "featured": false,
+      "contentReview": {
+        "status": "needs-review",
+        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+      },
+      "categoryKeys": [
+        "partner-products"
+      ]
     }
   ]
 }

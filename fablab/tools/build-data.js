@@ -53,7 +53,7 @@ const raw = readConst('PRODUCTS');
 const catEn = readConst('CAT_EN');
 const catAr = readConst('CAT_AR');
 
-/* Locally authored copy (description, technical data, SEO overrides) must
+/* Locally authored copy, category assignments and purchase options must
    survive a rebuild from the external price list. We merge by slug. */
 const dataDir = path.resolve(__dirname, '..', 'assets', 'data');
 const existingBySlug = {};
@@ -69,7 +69,8 @@ try {
 function copyLocal(previous) {
   const out = {};
   if (!previous) return out;
-  ['description', 'technical', 'seo', 'featured'].forEach((key) => {
+  ['description', 'technical', 'seo', 'featured', 'categoryKeys', 'contentReview',
+    'woodBaseOptions', 'woodBaseReview'].forEach((key) => {
     if (previous[key] !== undefined) out[key] = previous[key];
   });
   return out;
@@ -170,7 +171,7 @@ const out = {
   schema: 2,
   updated: '2026-12-12',
   currency: 'IRT',
-  note: 'Prices are in Toman and come from the supplied RAVAND store list. Product photographs are PNG files under assets/images/products/{slug}/ (slots 1.png–3.png); assets/data/product-images.json lists the files that actually exist. description, technical and seo are left empty until real values are supplied.',
+  note: 'Prices are in Toman and come from the supplied RAVAND store list. Product photographs are PNG files under assets/images/products/{slug}/ (slots 1.png–3.png); assets/data/product-images.json lists files that actually exist. Locally authored stories, technical details, SEO fields, category assignments, content review notes and wood base options are preserved by slug.',
   products
 };
 
