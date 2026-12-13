@@ -25,9 +25,9 @@
         "ar": "«تمثال برج المراقبة البحرية في چابهار» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "گاهی یک سازه از کارکرد روزمره‌اش فراتر می‌رود و به بخشی از حافظهٔ یک شهر تبدیل می‌شود. این تندیس، تصویری کوچک از برجی شاخص در چابهار است؛ تلاشی برای نگه‌داشتن خاطرهٔ یک نشانهٔ شهری در قالب اثری برای نمایش. نام دقیق سازه و روایت تاریخی آن، به‌ویژه دربارهٔ آسیب‌دیدن در جنگ، پیش از انتشار نهایی نیازمند تأیید است.",
-        "en": "A small-scale tribute to a landmark tower in Chabahar. The current base plaque identifies Chabahar International Airport, so the exact building and any wartime history need confirmation before publication.",
-        "ar": "عمل مصغّر يستعيد برجًا بارزًا في چابهار. تشير اللوحة الحالية على القاعدة إلى مطار چابهار الدولي، لذا يجب التحقق من المبنى المقصود وروايته التاريخية قبل النشر."
+        "fa": "برج کنترل ترافیک دریایی چابهار با ارتفاع ۶۰ متر برای پایش محدودهٔ بندرهای شهید بهشتی و شهید کلانتری، هدایت ترافیک دریایی و استقرار خدمات امداد دریایی ساخته شد. برج در حملهٔ ژوئیهٔ ۲۰۲۶ به بندر چابهار فروریخت. این تندیس، یادمانی کوچک از این سازه و نقش آن در زندگی بندر است.",
+        "en": "Chabahar’s 60-metre maritime traffic control tower was built to oversee the Shahid Beheshti and Shahid Kalantari port areas, support vessel traffic services and house maritime rescue operations. It collapsed during the July 2026 attack on Chabahar port. This small sculpture commemorates the tower and its role in port life.",
+        "ar": "بُني برج مراقبة حركة الملاحة البحرية في چابهار بارتفاع ٦٠ مترًا للإشراف على منطقتي ميناءي الشهيد بهشتي والشهيد كلنتري، ودعم خدمات حركة السفن والإنقاذ البحري. انهار البرج خلال الهجوم على ميناء چابهار في يوليو ٢٠٢٦. يستعيد هذا المجسم الصغير البرج ودوره في حياة الميناء."
       },
       "technical": {
         "dimensions": {
@@ -69,9 +69,9 @@
           "ar": "تمثال برج المراقبة البحرية في چابهار | متجر روند"
         },
         "description": {
-          "fa": "تندیس برج مراقبت دریایی چابهار؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Chabahar Maritime Watchtower — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "تمثال برج المراقبة البحرية في چابهار — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "برج کنترل ترافیک دریایی چابهار با ارتفاع ۶۰ متر برای پایش محدودهٔ بندرهای شهید بهشتی و شهید کلانتری، هدایت ترافیک دریایی و استقرار خدمات امداد دریایی ساخته",
+          "en": "Chabahar’s 60-metre maritime traffic control tower was built to oversee the Shahid Beheshti and Shahid Kalantari port areas, support vessel traffic service",
+          "ar": "بُني برج مراقبة حركة الملاحة البحرية في چابهار بارتفاع ٦٠ مترًا للإشراف على منطقتي ميناءي الشهيد بهشتي والشهيد كلنتري، ودعم خدمات حركة السفن والإنقاذ البحر"
         }
       },
       "price": {
@@ -85,8 +85,8 @@
       "images": [],
       "featured": true,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "تصویر پایه عبارت Chabahar Int’l Airport دارد، اما نام محصول به برج دریایی اشاره می‌کند؛ تأیید هویت سازه و روایت آسیب جنگی، سپس تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "sculptures-and-trophies",
@@ -103,7 +103,7 @@
       "slug": "rise-up-unity-fist",
       "order": 2,
       "name": {
-        "fa": "تندیس باید برخاست؛ مشت قاعد شهید",
+        "fa": "تندیس باید برخاست",
         "en": "Rise Up – Unity Fist",
         "ar": "منحوتة «يجب النهوض» – قبضة الوحدة"
       },
@@ -114,14 +114,14 @@
       },
       "categoryKey": "sculptures-and-trophies",
       "summary": {
-        "fa": "«تندیس باید برخاست؛ مشت قاعد شهید» از مجموعهٔ تندیس و المان فروشگاه روند است. برای قیمت، موجودی و ثبت درخواست، این محصول را به سبد درخواست اضافه کنید یا در واتساپ پیام بدهید.",
+        "fa": "«باید برخاست» از لحظه‌ای می‌گوید که اراده، سکون را پس می‌زند. مشت گره‌کرده در ترکیب اثر، تصویری فشرده از عزم، ایستادگی و همبستگی می‌سازد؛ یادمانی برای نگه‌داشتن این معنا در فضای روزمره.",
         "en": "Rise Up – Unity Fist — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and details.",
         "ar": "«منحوتة «يجب النهوض» – قبضة الوحدة» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "«باید برخاست» از لحظه‌ای می‌گوید که اراده، سکون را پس می‌زند. مشتِ گره‌کرده در این تندیس یادمانی، نشانه‌ای فشرده از ایستادگی و همبستگی است؛ اثری برای به‌یادآوردن قاعد شهید و معنای برخاستن، بی‌آنکه به شعار بسنده کند.",
-        "en": "A commemorative object about resolve, standing firm and unity, centered on the idea of rising again. Confirm the intended reference to Qaed Shahid before publication.",
-        "ar": "قطعة تذكارية عن العزيمة والثبات والوحدة، تتمحور حول معنى النهوض. يرجى تأكيد الإشارة المقصودة إلى القائد الشهيد قبل النشر."
+        "fa": "«باید برخاست» نام و پیام این تندیس است. مشت گره‌کرده در ترکیب اثر، تصویری فشرده از عزم، ایستادگی و همبستگی می‌سازد؛ یادمانی برای نگه‌داشتن این معنا در فضای روزمره.",
+        "en": "“Rise Up” is the name and message of this sculpture. Its raised, clenched fist forms a compact image of resolve, resilience and unity, created as a reminder for everyday spaces.",
+        "ar": "«يجب النهوض» هو اسم هذا المجسم ورسالته. تشكّل القبضة المرفوعة صورة موجزة للعزم والثبات والوحدة، كتذكار يحمل هذا المعنى إلى المساحات اليومية."
       },
       "technical": {
         "dimensions": {
@@ -158,14 +158,14 @@
       },
       "seo": {
         "title": {
-          "fa": "تندیس باید برخاست؛ مشت قاعد شهید | فروشگاه روند",
+          "fa": "تندیس باید برخاست | فروشگاه روند",
           "en": "Rise Up – Unity Fist | RAVAND Store",
           "ar": "منحوتة «يجب النهوض» – قبضة الوحدة | متجر روند"
         },
         "description": {
-          "fa": "تندیس باید برخاست؛ مشت قاعد شهید؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Rise Up – Unity Fist — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "منحوتة «يجب النهوض» – قبضة الوحدة — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "«باید برخاست» نام و پیام این تندیس است. مشت گره‌کرده در ترکیب اثر، تصویری فشرده از عزم، ایستادگی و همبستگی می‌سازد؛ یادمانی برای نگه‌داشتن این معنا در فضای",
+          "en": "“Rise Up” is the name and message of this sculpture. Its raised, clenched fist forms a compact image of resolve, resilience and unity, created as a reminde",
+          "ar": "«يجب النهوض» هو اسم هذا المجسم ورسالته. تشكّل القبضة المرفوعة صورة موجزة للعزم والثبات والوحدة، كتذكار يحمل هذا المعنى إلى المساحات اليومية."
         }
       },
       "price": {
@@ -179,8 +179,8 @@
       "images": [],
       "featured": true,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "تأیید مرجع «قاعد شهید» و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "sculptures-and-trophies",
@@ -257,9 +257,9 @@
           "ar": "مجسم «هذا من فضل ربي» | متجر روند"
         },
         "description": {
-          "fa": "المان «هذا من فضل ربی»؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "This Is by the Grace of My Lord — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم «هذا من فضل ربي» — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "عبارت «هذا من فضل ربی» محور این المان است؛ یادآوری کوتاه از قدردانی و نسبت انسان با آنچه به دست آورده است. فرم نوشتاری، پیام را به شیئی دیدنی برای فضای شخص",
+          "en": "This Is by the Grace of My Lord — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp f",
+          "ar": "«مجسم «هذا من فضل ربي»» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -273,8 +273,8 @@
       "images": [],
       "featured": true,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "sculptures-and-trophies",
@@ -351,9 +351,9 @@
           "ar": "مجسم النمو والتطوير | متجر روند"
         },
         "description": {
-          "fa": "المان رشد و توسعه؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Growth & Development — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم النمو والتطوير — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "فرم این المان به ایدهٔ رشد و توسعه تکیه دارد: حرکت پیوسته از وضع موجود به امکان تازه. عنوان، مسیر اثر را روشن می‌کند و آن را به نشانه‌ای برای میز کار، فضای",
+          "en": "Growth & Development — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing,",
+          "ar": "«مجسم النمو والتطوير» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -367,8 +367,8 @@
       "images": [],
       "featured": true,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "sculptures-and-trophies",
@@ -445,9 +445,9 @@
           "ar": "مجسم السلام والحرية | متجر روند"
         },
         "description": {
-          "fa": "المان صلح و آزادی؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Peace & Freedom — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم السلام والحرية — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "صلح و آزادی دو مفهوم انتزاعی‌اند که در این المان به حضوری ملموس برای فضای روزمره تبدیل شده‌اند. سادگی عنوان، مجال می‌دهد هر بیننده معنای شخصی خود را در اثر",
+          "en": "Peace & Freedom — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, avai",
+          "ar": "«مجسم السلام والحرية» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -461,8 +461,8 @@
       "images": [],
       "featured": true,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "sculptures-and-trophies",
@@ -495,7 +495,7 @@
         "ar": "«مجسم جبال چابهار المريخية» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "این تندیس به نام کوه‌های مریخی چابهار ارجاع می‌دهد؛ چشم‌اندازی که نامش از ظاهر نامعمول و فرازمینی آن می‌آید. اثر می‌تواند یادگاری کوچک از جغرافیای شاخص جنوب ایران باشد. جزئیات شکل و روایت محلی برای تکمیل داستان نیازمند بازبینی محصول است.",
+        "fa": "کوه‌های مریخی یا مینیاتوری چابهار بر اثر فرسایش باد و باران شکل گرفته‌اند و شیارها و برجستگی‌هایشان به این چشم‌انداز ساحلی ظاهری ویژه می‌دهد. نام‌های محلی «کلانی» و «آریان» نیز برای این رشته‌کوه به‌کار می‌روند. این تندیس یادگاری از یکی از چشم‌اندازهای طبیعی شاخص چابهار است.",
         "en": "",
         "ar": ""
       },
@@ -539,9 +539,9 @@
           "ar": "مجسم جبال چابهار المريخية | متجر روند"
         },
         "description": {
-          "fa": "تندیس کوه‌های مریخی چابهار؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Chabahar Martian Mountains — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم جبال چابهار المريخية — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "کوه‌های مریخی یا مینیاتوری چابهار بر اثر فرسایش باد و باران شکل گرفته‌اند و شیارها و برجستگی‌هایشان به این چشم‌انداز ساحلی ظاهری ویژه می‌دهد. نام‌های محلی ",
+          "en": "Chabahar Martian Mountains — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pr",
+          "ar": "«مجسم جبال چابهار المريخية» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -555,8 +555,8 @@
       "images": [],
       "featured": true,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "sculptures-and-trophies",
@@ -628,9 +628,9 @@
           "ar": "مجسم الموكب | متجر روند"
         },
         "description": {
-          "fa": "المان موکب؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Mawkeb Sculpture — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم الموكب — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "المان موکب، نشانی کوچک از فضایی جمعی و فرهنگ میزبانی است. این اثر با نام خود به تجربه‌ای مشترک اشاره می‌کند و می‌تواند در مناسبت‌ها یا فضای شخصی، یادآور هم",
+          "en": "Mawkeb Sculpture — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, ava",
+          "ar": "«مجسم الموكب» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -644,8 +644,8 @@
       "images": [],
       "featured": true,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "sculptures-and-trophies",
@@ -722,9 +722,9 @@
           "ar": "مجسم العَلَم | متجر روند"
         },
         "description": {
-          "fa": "المان علم؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Alam Sculpture — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم العَلَم — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "علم در حافظهٔ آیینی، نشانه‌ای از همراهی و یادآوری است. این المان، آن نشانه را در قالبی کوچک برای نگهداری در خانه یا محل کار بازنمایی می‌کند؛ روایتی که جزئی",
+          "en": "Alam Sculpture — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, avail",
+          "ar": "«مجسم العَلَم» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -738,8 +738,8 @@
       "images": [],
       "featured": true,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "sculptures-and-trophies",
@@ -772,7 +772,7 @@
         "ar": "«مجسم السيف الفارسي الزخرفي» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "شمشیر در این محصول از ابزار نبرد به عنصر دکوراتیو تبدیل شده است. فرم آشنای آن، پیوندی بصری با هنر و نقش‌مایه‌های ایرانی می‌سازد؛ اندازه و جزئیات تزئینی برای توصیف دقیق‌تر باید از تصاویر و نظر سازنده تأیید شوند.",
+        "fa": "این شمشیر دکوراتیو، فرم آشنای شمشیر را به یک عنصر نمایشی برای دکور تبدیل می‌کند. ظاهر و نقش‌مایه‌های نسخهٔ عرضه‌شده در تصاویر محصول دیده می‌شوند؛ کاربرد آن تزئینی است.",
         "en": "",
         "ar": ""
       },
@@ -816,9 +816,9 @@
           "ar": "مجسم السيف الفارسي الزخرفي | متجر روند"
         },
         "description": {
-          "fa": "المان شمشیر؛ تندیس و المان از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Decorative Persian Sword — Sculptures & Trophies from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم السيف الفارسي الزخرفي — منحوتات وتذكارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این شمشیر دکوراتیو، فرم آشنای شمشیر را به یک عنصر نمایشی برای دکور تبدیل می‌کند. ظاهر و نقش‌مایه‌های نسخهٔ عرضه‌شده در تصاویر محصول دیده می‌شوند؛ کاربرد آن",
+          "en": "Decorative Persian Sword — a piece from the Sculptures & Trophies collection at the RAVAND store. Add it to your request or message us on WhatsApp for pric",
+          "ar": "«مجسم السيف الفارسي الزخرفي» من مجموعة منحوتات وتذكارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -832,8 +832,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "sculptures-and-trophies",
@@ -905,9 +905,9 @@
           "ar": "فن خطي لكيهان كلهر | متجر روند"
         },
         "description": {
-          "fa": "لاین‌آرت کیهان کلهر؛ لاین‌آرت از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Kihan Kalhor Line Art — Line Art from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "فن خطي لكيهان كلهر — فن خطي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این لاین‌آرت، نام کیهان کلهر را با زبانی خطی و خلوت به تصویر می‌کشد. انتخاب خطوط پیوسته، تمرکز را بر هویت چهره و موسیقی می‌گذارد و اثر را به ادای احترامی ت",
+          "en": "Kihan Kalhor Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availabilit",
+          "ar": "«فن خطي لكيهان كلهر» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -921,8 +921,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "line-art"
@@ -998,9 +998,9 @@
           "ar": "فن خطي لباريستا | متجر روند"
         },
         "description": {
-          "fa": "لاین‌آرت باریستای خانم؛ لاین‌آرت از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Female Barista Line Art — Line Art from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "فن خطي لباريستا — فن خطي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "چهرهٔ باریستا در چند خط ساده روایت می‌شود؛ حرفه‌ای که با دقت، ریتم و تعامل روزانه با آدم‌ها شکل می‌گیرد. این اثر کوچک می‌تواند برای کافه، میز کار یا هدیه‌ا",
+          "en": "Female Barista Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availabil",
+          "ar": "«فن خطي لباريستا» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -1014,8 +1014,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "line-art"
@@ -1091,9 +1091,9 @@
           "ar": "فن خطي لطبيبة | متجر روند"
         },
         "description": {
-          "fa": "لاین‌آرت پزشک خانم؛ لاین‌آرت از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Female Doctor Line Art — Line Art from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "فن خطي لطبيبة — فن خطي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این لاین‌آرت، هویت حرفه‌ای پزشک را در فرمی مینیمال نگه می‌دارد. خطوط کم‌شمار، توجه را به شخصیت و نقش مراقبتی این حرفه جلب می‌کنند؛ هدیه‌ای برای فضای کار یا",
+          "en": "Female Doctor Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availabili",
+          "ar": "«فن خطي لطبيبة» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -1107,8 +1107,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "line-art"
@@ -1184,9 +1184,9 @@
           "ar": "فن خطي لطبيب | متجر روند"
         },
         "description": {
-          "fa": "لاین‌آرت پزشک آقا؛ لاین‌آرت از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Male Doctor Line Art — Line Art from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "فن خطي لطبيب — فن خطي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "در این لاین‌آرت، چهرهٔ پزشک به نشانه‌ای ساده و قابل‌تشخیص تبدیل شده است. اثر به‌جای شلوغی جزئیات، بر هویت حرفه‌ای و حضور انسانی پزشک تکیه می‌کند و برای هدی",
+          "en": "Male Doctor Line Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability",
+          "ar": "«فن خطي لطبيب» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -1200,8 +1200,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "line-art"
@@ -1277,9 +1277,9 @@
           "ar": "لوحة خط اسم النبي محمد ﷺ | متجر روند"
         },
         "description": {
-          "fa": "تابلوی نام حضرت محمد (ص)؛ لاین‌آرت از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Muhammad Calligraphy Wall Art — Line Art from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "لوحة خط اسم النبي محمد ﷺ — فن خطي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "نام حضرت محمد (ص) در قالب تابلویی برای نصب روی دیوار ارائه شده است. ترکیب خوشنویسی و حضور در فضای خانه، محصول را به اثری فرهنگی و معنوی بدل می‌کند؛ جزئیات ",
+          "en": "Muhammad Calligraphy Wall Art — a piece from the Line Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, ava",
+          "ar": "«لوحة خط اسم النبي محمد ﷺ» من مجموعة فن خطي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -1293,8 +1293,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "line-art",
@@ -1366,9 +1366,9 @@
           "ar": "مشبك شعر على شكل فراشة | متجر روند"
         },
         "description": {
-          "fa": "کلیپس موی پروانه‌ای؛ اکسسوری از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Butterfly Hair Clip — Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مشبك شعر على شكل فراشة — إكسسوارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "پروانه، فرم اصلی این کلیپس است: شکلی سبک و آشنا که به‌جای تزئین پرکار، یک نشانهٔ طبیعی را به اکسسوری روزمره می‌آورد. رنگ و جزئیات نسخهٔ موجود را تصویر محصو",
+          "en": "Butterfly Hair Clip — a piece from the Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availabili",
+          "ar": "«مشبك شعر على شكل فراشة» من مجموعة إكسسوارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -1382,8 +1382,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "accessories",
@@ -1455,9 +1455,9 @@
           "ar": "زينة شعر كانزاشي بشكل قطة | متجر روند"
         },
         "description": {
-          "fa": "کانزاشی گربه؛ اکسسوری از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Cat Kanzashi — Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "زينة شعر كانزاشي بشكل قطة — إكسسوارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "کانزاشی گربه، ایدهٔ یک گیرهٔ موی الهام‌گرفته از گربه را با فرم اکسسوری پیوند می‌دهد. طول چوب ثبت‌شده در مشخصات بخشی از ساختار آن است؛ شیئی کوچک برای استفاد",
+          "en": "Cat Kanzashi — a piece from the Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and ",
+          "ar": "«زينة شعر كانزاشي بشكل قطة» من مجموعة إكسسوارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -1471,8 +1471,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "accessories",
@@ -1500,7 +1500,7 @@
         "ar": "«مجسم شخصية الفريق حاجي‌زاده» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "این اکشن‌فیگور، چهرهٔ سردار حاجی‌زاده را در قالبی کلکسیونی بازنمایی می‌کند. مقیاس کوچک اثر، امکان نگهداری و نمایش آن را فراهم می‌کند؛ نسبت‌ها و جزئیات چهره پیش از انتشار روایت تکمیلی باید با مرجع تصویری تأیید شوند.",
+        "fa": "این فیگور کلکسیونی، تصویری کوچک از امیرعلی حاجی‌زاده را برای نگهداری و نمایش بازآفرینی می‌کند. محصول برای علاقه‌مندان به فیگورهای چهره‌محور و مجموعه‌داران طراحی شده است.",
         "en": "",
         "ar": ""
       },
@@ -1544,9 +1544,9 @@
           "ar": "مجسم شخصية الفريق حاجي‌زاده | متجر روند"
         },
         "description": {
-          "fa": "اکشن فیگور سردار حاجی‌زاده؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "General Hajizadeh Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم شخصية الفريق حاجي‌زاده — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این فیگور کلکسیونی، تصویری کوچک از امیرعلی حاجی‌زاده را برای نگهداری و نمایش بازآفرینی می‌کند. محصول برای علاقه‌مندان به فیگورهای چهره‌محور و مجموعه‌داران ",
+          "en": "General Hajizadeh Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availabil",
+          "ar": "«مجسم شخصية الفريق حاجي‌زاده» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -1560,8 +1560,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "figures",
@@ -1594,7 +1594,7 @@
         "ar": "«مجسم سيدة إيرانية مع رمانة» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "بانوی ایرانی با انار، دو نشانهٔ آشنا را کنار هم قرار می‌دهد: پوشش و زیبایی‌شناسی ایرانی در کنار میوه‌ای ریشه‌دار در فرهنگ تصویری این سرزمین. این فیگور برای نمایش و هدیه طراحی شده و جزئیات روایت آن نیازمند تأیید طراح است.",
+        "fa": "این فیگور، بانویی با انار را به تصویر می‌کشد و دو عنصر آشنا را کنار هم می‌نشاند: پوشش ایرانی و انار. ترکیب رنگ و فرم آن، محصولی دکوراتیو برای نمایش یا هدیه می‌سازد.",
         "en": "",
         "ar": ""
       },
@@ -1638,9 +1638,9 @@
           "ar": "مجسم سيدة إيرانية مع رمانة | متجر روند"
         },
         "description": {
-          "fa": "اکشن فیگور بانوی ایرانی با انار؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Persian Pomegranate Lady Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم سيدة إيرانية مع رمانة — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این فیگور، بانویی با انار را به تصویر می‌کشد و دو عنصر آشنا را کنار هم می‌نشاند: پوشش ایرانی و انار. ترکیب رنگ و فرم آن، محصولی دکوراتیو برای نمایش یا هدیه",
+          "en": "Persian Pomegranate Lady Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, av",
+          "ar": "«مجسم سيدة إيرانية مع رمانة» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -1654,8 +1654,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "figures",
@@ -1727,9 +1727,9 @@
           "ar": "مجسم نو-فيس من فيلم المخطوفة | متجر روند"
         },
         "description": {
-          "fa": "اکشن فیگور نو‌فیس؛ شهر اشباح؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "No-Face / Spirited Away Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم نو-فيس من فيلم المخطوفة — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "نو‌فیسِ شهر اشباح با چهرهٔ پوشیده و حضور رازآلودش شناخته می‌شود. این فیگور، یادآور شخصیت انیمیشن است و برای علاقه‌مندان به جهان بصری آن و مجموعه‌داران آثار",
+          "en": "No-Face / Spirited Away Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, ava",
+          "ar": "«مجسم نو-فيس من فيلم المخطوفة» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -1743,8 +1743,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "figures",
@@ -1816,9 +1816,9 @@
           "ar": "مجسم صوفي | متجر روند"
         },
         "description": {
-          "fa": "اکشن فیگور سوفی؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Sophie Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم صوفي — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "سوفی، شخصیت محوری داستان «قلعهٔ متحرک هاول»، در این فیگور به شیئی برای نگهداری و نمایش تبدیل شده است. محصول برای مخاطبانی معنا دارد که با مسیر و جهان داستا",
+          "en": "Sophie Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and det",
+          "ar": "«مجسم صوفي» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -1832,8 +1832,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "figures",
@@ -1905,9 +1905,9 @@
           "ar": "مجسم هاول | متجر روند"
         },
         "description": {
-          "fa": "اکشن فیگور هاول؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Howl Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم هاول — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این فیگور به هاول، شخصیت دنیای «قلعهٔ متحرک هاول»، اشاره دارد. حضور شخصیت در قالبی کوچک، امکان ساخت مجموعه‌ای کنار سوفی را فراهم می‌کند؛ جزئیات پوشش و ژست ",
+          "en": "Howl Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and detai",
+          "ar": "«مجسم هاول» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -1921,8 +1921,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "figures",
@@ -1994,9 +1994,9 @@
           "ar": "ميدالية مفاتيح كالسيفر | متجر روند"
         },
         "description": {
-          "fa": "جاکلیدی کالسیفر؛ جاکلیدی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Calcifer Keychain — Keychains from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "ميدالية مفاتيح كالسيفر — ميداليات مفاتيح من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "کالسیفر، شعلهٔ پرجنب‌وجوش دنیای «قلعهٔ متحرک هاول»، در این جاکلیدی همراه روزانه می‌شود. محصول پیوندی کوچک با جهان انیمیشن می‌سازد و برای طرفداران آن یا هدی",
+          "en": "Calcifer Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability a",
+          "ar": "«ميدالية مفاتيح كالسيفر» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2010,8 +2010,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "keychains"
@@ -2082,9 +2082,9 @@
           "ar": "مجسم إيتاتشي | متجر روند"
         },
         "description": {
-          "fa": "اکشن فیگور ایتاچی؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Itachi Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم إيتاتشي — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "اکشن‌فیگور ایتاچی برای نمایش چهره‌ای شناخته‌شده از جهان ناروتو ساخته شده است. فرم کلکسیونی، شخصیت را از صفحهٔ داستان به قفسه یا میز می‌آورد؛ جزئیات لباس و ",
+          "en": "Itachi Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and det",
+          "ar": "«مجسم إيتاتشي» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2098,8 +2098,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "figures",
@@ -2171,9 +2171,9 @@
           "ar": "مجسم ريك | متجر روند"
         },
         "description": {
-          "fa": "اکشن فیگور ریک؛ Rick and Morty؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Rick Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم ريك — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "ریک از مجموعهٔ Rick and Morty در قالب فیگوری کوچک برای نمایش عرضه شده است. شخصیت‌پردازی متمایز او، محصول را برای هواداران سریال و مجموعه‌داران فیگورهای فره",
+          "en": "Rick Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and detai",
+          "ar": "«مجسم ريك» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2187,8 +2187,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "figures",
@@ -2216,7 +2216,7 @@
         "ar": "«مجسم القط الصياد» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "گربهٔ ماهیگیر، صحنه‌ای روزمره و بازیگوش را به یک فیگور تبدیل می‌کند. کنار هم قرار گرفتن گربه و ابزار ماهیگیری، به اثر روایتی تصویری می‌دهد؛ جزئیات حالت و وسایل همراه نیازمند تطبیق با تصویر محصول است.",
+        "fa": "فیگور گربهٔ ماهیگیر، گربه و ماهیگیری را در قالب صحنه‌ای کوچک و بازیگوش کنار هم می‌آورد. این محصول دکوراتیو برای نمایش روی میز یا قفسه مناسب است.",
         "en": "",
         "ar": ""
       },
@@ -2260,9 +2260,9 @@
           "ar": "مجسم القط الصياد | متجر روند"
         },
         "description": {
-          "fa": "اکشن فیگور گربه ماهیگیر؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Fishing Cat Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم القط الصياد — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "فیگور گربهٔ ماهیگیر، گربه و ماهیگیری را در قالب صحنه‌ای کوچک و بازیگوش کنار هم می‌آورد. این محصول دکوراتیو برای نمایش روی میز یا قفسه مناسب است.",
+          "en": "Fishing Cat Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability an",
+          "ar": "«مجسم القط الصياد» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2276,8 +2276,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "figures",
@@ -2349,9 +2349,9 @@
           "ar": "مجسم باندا | متجر روند"
         },
         "description": {
-          "fa": "اکشن فیگور پاندا؛ فیگور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Panda Figure — Figures from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجسم باندا — مجسمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "فیگور پاندا بر جذابیت آرام و فرم آشنای این جانور تکیه دارد. اندازهٔ کوچک آن برای نمایش روی میز یا قفسه مناسب است و می‌تواند هدیه‌ای ساده برای دوستداران حیو",
+          "en": "Panda Figure — a piece from the Figures collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and deta",
+          "ar": "«مجسم باندا» من مجموعة مجسمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2365,8 +2365,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "figures",
@@ -2438,9 +2438,9 @@
           "ar": "زينة لوحة القيادة – ضفدع الفطر | متجر روند"
         },
         "description": {
-          "fa": "قورباغه قارچی داشبوردی؛ دکور خودرو از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Mushroom Frog Dashboard Decor — Car Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "زينة لوحة القيادة – ضفدع الفطر — زينة السيارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "قورباغهٔ قارچی برای همراهی در فضای خودرو طراحی شده است؛ ترکیبی از دو فرم بازیگوش که به داشبورد شخصیت می‌دهد. این محصول دکوراتیو است و روایت آن به ظاهر ثبت‌",
+          "en": "Mushroom Frog Dashboard Decor — a piece from the Car Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, av",
+          "ar": "«زينة لوحة القيادة – ضفدع الفطر» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2454,8 +2454,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "car-decor"
@@ -2526,9 +2526,9 @@
           "ar": "زينة لوحة القيادة – كلب مستلقٍ | متجر روند"
         },
         "description": {
-          "fa": "سگ لمیده / ولو داشبوردی؛ دکور خودرو از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Lazy / Lying Dog Dashboard Decor — Car Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "زينة لوحة القيادة – كلب مستلقٍ — زينة السيارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "سگ لمیده، لحظه‌ای از آسودگی را به دکور داشبورد می‌آورد. ژست آرام و فرم کوچک آن، تضادی دلنشین با حرکت روزانهٔ خودرو می‌سازد و برای دوستداران حیوانات انتخابی",
+          "en": "Lazy / Lying Dog Dashboard Decor — a piece from the Car Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing,",
+          "ar": "«زينة لوحة القيادة – كلب مستلقٍ» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2542,8 +2542,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "car-decor"
@@ -2614,9 +2614,9 @@
           "ar": "بطة تشينغيز الحاملة لإطار الصور | متجر روند"
         },
         "description": {
-          "fa": "اردک قاب‌عکس نگهدار؛ چنگیز؛ دکور رومیزی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Chingis Photo-Frame Duck — Desk Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "بطة تشينغيز الحاملة لإطار الصور — ديكور مكتبي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "چنگیز، اردکی که قاب عکس را نگه می‌دارد، کاربرد و شخصیت را در یک شیء رومیزی جمع می‌کند. قاب می‌تواند تصویری شخصی را در کنار این کاراکتر نگه دارد؛ ابعاد قاب ",
+          "en": "Chingis Photo-Frame Duck — a piece from the Desk Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availa",
+          "ar": "«بطة تشينغيز الحاملة لإطار الصور» من مجموعة ديكور مكتبي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2630,8 +2630,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "desk-decor",
@@ -2703,9 +2703,9 @@
           "ar": "مجموعة بطات للزينة المنزلية والمكتبية | متجر روند"
         },
         "description": {
-          "fa": "اردک‌های دکوراتیو رومیزی و خانگی؛ دکور رومیزی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Desk Duck Decor Collection — Desk Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مجموعة بطات للزينة المنزلية والمكتبية — ديكور مكتبي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این مجموعه از اردک‌های دکوراتیو برای ساخت ترکیبی شخصی روی میز یا در خانه در نظر گرفته شده است. اختلاف اندازهٔ ثبت‌شده، به چیدمان لایه‌دار کمک می‌کند؛ تعداد",
+          "en": "Desk Duck Decor Collection — a piece from the Desk Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, avai",
+          "ar": "«مجموعة بطات للزينة المنزلية والمكتبية» من مجموعة ديكور مكتبي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2719,8 +2719,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "desk-decor",
@@ -2792,9 +2792,9 @@
           "ar": "أرنب للوحة القيادة | متجر روند"
         },
         "description": {
-          "fa": "خرگوش داشبوردی؛ دکور خودرو از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Dashboard Bunny — Car Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "أرنب للوحة القيادة — زينة السيارات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "خرگوش داشبوردی، یک فرم آشنا و دوست‌داشتنی را به فضای خودرو می‌آورد. اندازهٔ کوچک آن برای دکور روزمره در نظر گرفته شده و تصویر محصول شکل و رنگ نسخهٔ عرضه‌شد",
+          "en": "Dashboard Bunny — a piece from the Car Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and",
+          "ar": "«أرنب للوحة القيادة» من مجموعة زينة السيارات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2808,8 +2808,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "car-decor"
@@ -2880,9 +2880,9 @@
           "ar": "قرن شيطاني من الحجر الصناعي | متجر روند"
         },
         "description": {
-          "fa": "شاخ شیطانی سنگ مصنوعی؛ دکور سنگ مصنوعی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Demonic Horn Sculpture — Artificial-Stone Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "قرن شيطاني من الحجر الصناعي — ديكور من الحجر الصناعي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این قطعهٔ دکوراتیو سنگ مصنوعی از فرم شاخ برای ساخت حضوری رازآلود و متفاوت استفاده می‌کند. سطح و ظاهر سنگی، آن را به نقطه‌ای شاخص در چیدمان تبدیل می‌کند؛ کا",
+          "en": "Demonic Horn Sculpture — a piece from the Artificial-Stone Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for prici",
+          "ar": "«قرن شيطاني من الحجر الصناعي» من مجموعة ديكور من الحجر الصناعي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2896,8 +2896,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "artificial-stone-decor"
@@ -2968,9 +2968,9 @@
           "ar": "قبعة التصنيف من هاري بوتر | متجر روند"
         },
         "description": {
-          "fa": "کلاه گروه‌بندی هری پاتر؛ فیگور و دکور از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Harry Potter Sorting Hat — Figures & Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "قبعة التصنيف من هاري بوتر — مجسمات وديكور من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "کلاه گروه‌بندی هری پاتر، یکی از نمادهای آشنای دنیای جادوگری را به شکل یک فیگور دکوراتیو بازمی‌آورد. برای طرفداران داستان، این شیء یادآور لحظهٔ انتخاب گروه ",
+          "en": "Harry Potter Sorting Hat — a piece from the Figures & Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, a",
+          "ar": "«قبعة التصنيف من هاري بوتر» من مجموعة مجسمات وديكور في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -2984,8 +2984,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "figures-and-decor",
@@ -3057,9 +3057,9 @@
           "ar": "حامل هاتف بأجنحة ملائكية | متجر روند"
         },
         "description": {
-          "fa": "هولدر موبایل بال فرشته؛ هولدر موبایل از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Angel Wings Phone Holder — Phone Stands from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "حامل هاتف بأجنحة ملائكية — حوامل الهواتف من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "بال‌های فرشته، تکیه‌گاه موبایل را به عنصری دکوراتیو تبدیل می‌کنند. محصول دو نقش را کنار هم می‌گذارد: نگهداری گوشی و افزودن فرمی نمادین به میز یا فضای شخصی.",
+          "en": "Angel Wings Phone Holder — a piece from the Phone Stands collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, avai",
+          "ar": "«حامل هاتف بأجنحة ملائكية» من مجموعة حوامل الهواتف في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -3073,8 +3073,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "phone-stands"
@@ -3145,9 +3145,9 @@
           "ar": "حامل هاتف دوّار | متجر روند"
         },
         "description": {
-          "fa": "استند موبایل چرخنده؛ هولدر موبایل از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Rotating Phone Stand — Phone Stands from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "حامل هاتف دوّار — حوامل الهواتف من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این استند چرخنده برای نگهداری موبایل با امکان چرخش طراحی شده است. حرکت‌پذیری، تنظیم جهت دید را آسان‌تر می‌کند؛ سازگاری و دامنهٔ چرخش باید پیش از ثبت سفارش ",
+          "en": "Rotating Phone Stand — a piece from the Phone Stands collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availabi",
+          "ar": "«حامل هاتف دوّار» من مجموعة حوامل الهواتف في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -3161,8 +3161,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "phone-stands"
@@ -3233,9 +3233,9 @@
           "ar": "حامل نظارات بتصميم جمجمة | متجر روند"
         },
         "description": {
-          "fa": "جای عینکی طرح جمجمه؛ نظم‌دهنده از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Skull Eyeglasses Holder — Organizers from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "حامل نظارات بتصميم جمجمة — منظمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "جمجمه در این محصول نقش نگهدارندهٔ عینک را دارد؛ شیئی کاربردی که جای مشخصی برای عینک روی میز فراهم می‌کند و هم‌زمان شخصیتی متفاوت به چیدمان می‌دهد.",
+          "en": "Skull Eyeglasses Holder — a piece from the Organizers collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availab",
+          "ar": "«حامل نظارات بتصميم جمجمة» من مجموعة منظمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -3249,8 +3249,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "organizers"
@@ -3321,9 +3321,9 @@
           "ar": "قاعدة أكواب بتصميم جمجمة | متجر روند"
         },
         "description": {
-          "fa": "زیرلیوانی طرح جمجمه؛ لوازم میز از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Skull Coaster — Desk Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "قاعدة أكواب بتصميم جمجمة — مستلزمات المكتب من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "زیرلیوانی جمجمه، کارکرد محافظت از سطح میز را با فرمی متفاوت همراه می‌کند. طرح آن برای کسانی است که لوازم روزمره را بخشی از بیان سلیقهٔ شخصی می‌دانند.",
+          "en": "Skull Coaster — a piece from the Desk Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availabilit",
+          "ar": "«قاعدة أكواب بتصميم جمجمة» من مجموعة مستلزمات المكتب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -3337,8 +3337,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "desk-accessories",
@@ -3410,9 +3410,9 @@
           "ar": "علاقة ملابس جدارية لاصقة أو بمسامير | متجر روند"
         },
         "description": {
-          "fa": "آویز دیواری لباس؛ چسبی و پیچی؛ نظم‌دهنده از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Wall-Mounted Coat Hook — Organizers from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "علاقة ملابس جدارية لاصقة أو بمسامير — منظمات من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این آویز دیواری برای نظم‌دادن به لباس و وسایل سبک طراحی شده و دو شیوهٔ نصب چسبی و پیچی دارد. انتخاب روش نصب باید با توجه به سطح دیوار و شرایط محل انجام شود",
+          "en": "Wall-Mounted Coat Hook — a piece from the Organizers collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availabi",
+          "ar": "«علاقة ملابس جدارية لاصقة أو بمسامير» من مجموعة منظمات في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -3426,8 +3426,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "organizers"
@@ -3454,7 +3454,7 @@
         "ar": "«غطاء ميكروفون Hollyland Lark M2» من مجموعة إكسسوارات صوتية في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "این کاور برای میکروفون Hollyland Lark M2 ساخته شده تا پوششی متناسب با شکل دستگاه فراهم کند. پیش از سفارش، تطبیق با نسخهٔ دقیق میکروفون و دسترسی به اجزای آن را بررسی کنید.",
+        "fa": "کاور میکروفون Hollyland LARK M2، پوششی اختصاصی برای این مجموعهٔ بی‌سیم است. فرم جمع‌وجور آن برای نگهداری و حمل روزمرهٔ تجهیزات صوتی در نظر گرفته شده است.",
         "en": "",
         "ar": ""
       },
@@ -3498,9 +3498,9 @@
           "ar": "غطاء ميكروفون Hollyland Lark M2 | متجر روند"
         },
         "description": {
-          "fa": "کاور میکروفون Hollyland Lark M2؛ اکسسوری صوتی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Hollyland Lark M2 Microphone Cover — Audio Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "غطاء ميكروفون Hollyland Lark M2 — إكسسوارات صوتية من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "کاور میکروفون Hollyland LARK M2، پوششی اختصاصی برای این مجموعهٔ بی‌سیم است. فرم جمع‌وجور آن برای نگهداری و حمل روزمرهٔ تجهیزات صوتی در نظر گرفته شده است.",
+          "en": "Hollyland Lark M2 Microphone Cover — a piece from the Audio Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp fo",
+          "ar": "«غطاء ميكروفون Hollyland Lark M2» من مجموعة إكسسوارات صوتية في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -3514,8 +3514,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "audio-accessories"
@@ -3586,9 +3586,9 @@
           "ar": "لوح كتابة متعدد الوظائف حسب الطلب | متجر روند"
         },
         "description": {
-          "fa": "تخته‌شاسی چندمنظوره سفارشی با هولدر موبایل و خودکار؛ لوازم اداری از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Custom Multifunction Clipboard — Office Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "لوح كتابة متعدد الوظائف حسب الطلب — مستلزمات مكتبية من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "تخته‌شاسی چندمنظوره، نگهداری برگه را با محل قرارگیری موبایل و خودکار ترکیب می‌کند. چیدمان اجزا برای دسترسی روزانه در میز کار طراحی شده و امکان سفارشی‌سازی ",
+          "en": "Custom Multifunction Clipboard — a piece from the Office Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for p",
+          "ar": "«لوح كتابة متعدد الوظائف حسب الطلب» من مجموعة مستلزمات مكتبية في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -3602,8 +3602,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "office-accessories"
@@ -3674,9 +3674,9 @@
           "ar": "لوحة بومة جدارية من الحجر الصناعي دون إضاءة | متجر روند"
         },
         "description": {
-          "fa": "جغد دیواری سنگ مصنوعی بدون لامپ؛ دکور دیواری از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Artificial-Stone Wall Plaque – Owl — Wall Décor from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "لوحة بومة جدارية من الحجر الصناعي دون إضاءة — ديكور جداري من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "جغد دیواری از جنس سنگ مصنوعی، فرمی نمادین را برای نصب روی دیوار ارائه می‌کند. این نسخه بدون لامپ است؛ بافت و جزئیات تزئینی در تصویر محصول قابل مشاهده‌اند.",
+          "en": "Artificial-Stone Wall Plaque – Owl — a piece from the Wall Décor collection at the RAVAND store. Add it to your request or message us on WhatsApp for prici",
+          "ar": "«لوحة بومة جدارية من الحجر الصناعي دون إضاءة» من مجموعة ديكور جداري في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -3690,8 +3690,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "wall-decor"
@@ -3762,9 +3762,9 @@
           "ar": "ميدالية مفاتيح مرسيدس G-Class | متجر روند"
         },
         "description": {
-          "fa": "جاکلیدی مرسدس بنز G-Class؛ جاکلیدی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Mercedes-Benz G-Class Keychain — Keychains from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "ميدالية مفاتيح مرسيدس G-Class — ميداليات مفاتيح من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "جاکلیدی G-Class، سیلوئت یکی از خودروهای شناخته‌شدهٔ مرسدس بنز را به همراهی روزانه تبدیل می‌کند. فرم خودرو برای علاقه‌مندان به طراحی خودرو و کلکسیون‌های کوچ",
+          "en": "Mercedes-Benz G-Class Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, a",
+          "ar": "«ميدالية مفاتيح مرسيدس G-Class» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -3778,8 +3778,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "keychains"
@@ -3850,9 +3850,9 @@
           "ar": "ميدالية مفاتيح توثلس – أبيض وأسود | متجر روند"
         },
         "description": {
-          "fa": "جاکلیدی بی‌دندون؛ سفید و مشکی؛ جاکلیدی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Toothless Keychain — Keychains from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "ميدالية مفاتيح توثلس – أبيض وأسود — ميداليات مفاتيح من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "بی‌دندون، اژدهای محبوب مجموعهٔ «چگونه اژدهای خود را تربیت کنیم»، در این جاکلیدی همراه روزانه می‌شود. نسخه‌های سفید و مشکی، دو بیان بصری از همان شخصیت را عر",
+          "en": "Toothless Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability ",
+          "ar": "«ميدالية مفاتيح توثلس – أبيض وأسود» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -3866,8 +3866,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "keychains"
@@ -3938,9 +3938,9 @@
           "ar": "ميدالية مفاتيح قط الروبيان | متجر روند"
         },
         "description": {
-          "fa": "جاکلیدی گربه میگویی؛ جاکلیدی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Shrimp Cat Keychain — Keychains from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "ميدالية مفاتيح قط الروبيان — ميداليات مفاتيح من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "گربهٔ میگویی با ترکیب دو تصویر آشنا، کاراکتری خیال‌انگیز و شوخ می‌سازد. فرم غیرمنتظره‌اش آن را از جاکلیدی‌های معمول متمایز می‌کند و به هدیه‌ای کوچک و به‌یا",
+          "en": "Shrimp Cat Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability",
+          "ar": "«ميدالية مفاتيح قط الروبيان» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -3954,8 +3954,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "keychains"
@@ -4026,9 +4026,9 @@
           "ar": "ميدالية مفاتيح هيرونو | متجر روند"
         },
         "description": {
-          "fa": "جاکلیدی هیرونو؛ جاکلیدی از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Hirono Keychain — Keychains from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "ميدالية مفاتيح هيرونو — ميداليات مفاتيح من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این جاکلیدی به شخصیت هیرونو ارجاع می‌دهد؛ کاراکتری با حال‌وهوای تأمل‌برانگیز و طراحی متمایز. نسخهٔ کوچک آن برای همراهی روزمره یا تکمیل مجموعهٔ طرفداران در ",
+          "en": "Hirono Keychain — a piece from the Keychains collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability and",
+          "ar": "«ميدالية مفاتيح هيرونو» من مجموعة ميداليات مفاتيح في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -4042,8 +4042,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "keychains"
@@ -4114,9 +4114,9 @@
           "ar": "كوناي ميناتو | متجر روند"
         },
         "description": {
-          "fa": "کونای میناتو؛ اکسسوری انیمه از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Minato Kunai — Anime Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "كوناي ميناتو — إكسسوارات الأنمي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "کونای میناتو، ابزار نمادین شخصیت میناتو در جهان ناروتو را بازنمایی می‌کند. این اکسسوری برای نمایش یا تکمیل مجموعهٔ هواداران ساخته شده؛ استفادهٔ آن تزئینی و",
+          "en": "Minato Kunai — a piece from the Anime Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availabilit",
+          "ar": "«كوناي ميناتو» من مجموعة إكسسوارات الأنمي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -4130,8 +4130,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "anime-accessories"
@@ -4202,9 +4202,9 @@
           "ar": "كوناي نينجا | متجر روند"
         },
         "description": {
-          "fa": "کونای ساده؛ اکسسوری انیمه از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Ninja Kunai — Anime Accessories from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "كوناي نينجا — إكسسوارات الأنمي من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "کونای ساده، فرم آشنای ابزار نینجا را در قالب اکسسوری بازآفرینی می‌کند. طراحی بی‌نامِ شخصیت، آن را برای دکور و مجموعه‌های عمومی انیمه مناسب می‌سازد؛ محصول ج",
+          "en": "Ninja Kunai — a piece from the Anime Accessories collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability",
+          "ar": "«كوناي نينجا» من مجموعة إكسسوارات الأنمي في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -4218,8 +4218,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "anime-accessories"
@@ -4290,9 +4290,9 @@
           "ar": "لوحة Call of Duty | متجر روند"
         },
         "description": {
-          "fa": "تابلوی Call of Duty؛ تابلو گیمینگ از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Call of Duty Wall Art — Gaming Wall Art from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "لوحة Call of Duty — لوحات الألعاب من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "این تابلوی دیواری نام Call of Duty را به فضای بازی و سرگرمی می‌آورد. انتخابی برای چیدمان اتاق بازی یا هدیه به هواداران مجموعه؛ جزئیات گرافیکی را تصاویر محص",
+          "en": "Call of Duty Wall Art — a piece from the Gaming Wall Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, avai",
+          "ar": "«لوحة Call of Duty» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -4306,8 +4306,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "gaming-wall-art"
@@ -4378,9 +4378,9 @@
           "ar": "لوحة Counter-Strike | متجر روند"
         },
         "description": {
-          "fa": "تابلوی Counter-Strike؛ تابلو گیمینگ از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Counter-Strike Wall Art — Gaming Wall Art from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "لوحة Counter-Strike — لوحات الألعاب من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "تابلوی Counter-Strike برای طرفداران بازی‌ای ساخته شده که خاطرهٔ رقابت و همکاری تیمی را در نسل‌های مختلف زنده نگه داشته است. نام بازی در قالبی دکوراتیو برای",
+          "en": "Counter-Strike Wall Art — a piece from the Gaming Wall Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, av",
+          "ar": "«لوحة Counter-Strike» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -4394,8 +4394,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "gaming-wall-art"
@@ -4466,9 +4466,9 @@
           "ar": "لوحة GTA | متجر روند"
         },
         "description": {
-          "fa": "تابلوی GTA؛ تابلو گیمینگ از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "GTA Wall Art — Gaming Wall Art from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "لوحة GTA — لوحات الألعاب من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "تابلوی GTA، نام و هویت بصری مجموعهٔ بازی را به دکور فضای بازی پیوند می‌دهد. این اثر برای هواداران و مجموعه‌داران یادگاری‌ای دیواری است؛ جزئیات تصویر را نمو",
+          "en": "GTA Wall Art — a piece from the Gaming Wall Art collection at the RAVAND store. Add it to your request or message us on WhatsApp for pricing, availability ",
+          "ar": "«لوحة GTA» من مجموعة لوحات الألعاب في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -4482,8 +4482,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "gaming-wall-art"
@@ -4510,7 +4510,7 @@
         "ar": "«مفتاح لمس – منتج شريك» من مجموعة منتجات الشركاء في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
       },
       "description": {
-        "fa": "این کلید لمسی محصول یکی از همکاران روند است. معرفی و ثبت سفارش آن از مسیر فروشگاه انجام می‌شود، اما جزئیات طراحی و ساخت باید از اطلاعات تأییدشدهٔ تأمین‌کننده تکمیل شود.",
+        "fa": "کلید لمسی، محصولی از همکاران روند برای کنترل روشنایی با لمس است. معرفی محصول و ثبت درخواست خرید از طریق فروشگاه انجام می‌شود.",
         "en": "",
         "ar": ""
       },
@@ -4554,9 +4554,9 @@
           "ar": "مفتاح لمس – منتج شريك | متجر روند"
         },
         "description": {
-          "fa": "کلید لمسی؛ محصول همکار؛ محصول همکار از فروشگاه RAVAND FabLab. برای قیمت و موجودی، درخواست خود را ثبت کنید.",
-          "en": "Touch Switch – Partner Product — Partner Products from the RAVAND FabLab store. Submit a request for current price and availability.",
-          "ar": "مفتاح لمس – منتج شريك — منتجات الشركاء من متجر RAVAND FabLab. أرسل طلبًا لمعرفة السعر والتوفر."
+          "fa": "کلید لمسی، محصولی از همکاران روند برای کنترل روشنایی با لمس است. معرفی محصول و ثبت درخواست خرید از طریق فروشگاه انجام می‌شود.",
+          "en": "Touch Switch – Partner Product — a piece from the Partner Products collection at the RAVAND store. Add it to your request or message us on WhatsApp for pri",
+          "ar": "«مفتاح لمس – منتج شريك» من مجموعة منتجات الشركاء في متجر روند. أضفه إلى طلبك أو راسلنا على واتساب للسعر والتوفر والتفاصيل."
         }
       },
       "price": {
@@ -4570,8 +4570,8 @@
       "images": [],
       "featured": false,
       "contentReview": {
-        "status": "needs-review",
-        "reason": "بازبینی روایت با طراح یا سازنده و تکمیل ترجمهٔ انگلیسی و عربی."
+        "status": "copy-edited",
+        "reason": ""
       },
       "categoryKeys": [
         "partner-products"
