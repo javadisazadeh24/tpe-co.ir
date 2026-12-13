@@ -857,6 +857,7 @@ html[lang="en"] .hero__placeholder-text { font-size: 0.64rem; }
 }
 .marquee__track {
   display: flex;
+  direction: ltr;
   width: max-content;
   align-items: center;
   animation: marquee 42s linear infinite;
@@ -869,6 +870,7 @@ html[lang="en"] .hero__placeholder-text { font-size: 0.64rem; }
 .marquee__item {
   display: inline-flex;
   align-items: center;
+  unicode-bidi: plaintext;
   gap: 28px;
   padding: 17px 28px;
   font-size: 0.72rem;
