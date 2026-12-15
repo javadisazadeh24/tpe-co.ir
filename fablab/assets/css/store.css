@@ -785,6 +785,19 @@ html[lang="en"] .store-request__title { line-height: 1.05; }
 .product-gallery__thumb .product-art__index,
 .product-gallery__thumb .product-art__grid { display: none; }
 
+/* Preserve media boxes on Safari versions without aspect-ratio support. */
+@supports not (aspect-ratio: 1 / 1) {
+  .product-card__media,
+  .product-gallery__main {
+    height: 0;
+    padding-bottom: 125%;
+  }
+  .product-gallery__thumb {
+    height: 0;
+    padding-bottom: 88px;
+  }
+}
+
 /* Branded fallback for empty or failed product media */
 .ravand-placeholder {
   position: absolute;

@@ -24,7 +24,9 @@
   }
 
   function imageUrl(product, file) {
-    return CFG.productImage(product.slug, file);
+    var entry = manifest && manifest[product.slug];
+    var hash = entry && entry.hashes && entry.hashes[file];
+    return CFG.productImage(product.slug, file) + (hash ? '?v=' + encodeURIComponent(hash) : '');
   }
 
   function setImageManifest(map) {

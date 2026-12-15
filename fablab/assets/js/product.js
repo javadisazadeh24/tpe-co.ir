@@ -89,8 +89,8 @@
   function galleryFrames() {
     var product = state.product;
     var files = C.filesOf(product);
-    /* The first image is high priority; the remaining ones (at most two) are
-       eager too, so switching frames never starts a download on click. */
+     /* Load the selected frame first; defer other large images to reduce mobile
+       memory/network pressure, especially on iOS Safari. */
     if (!files.length) {
       return '<figure class="product-gallery__frame is-active" data-frame="0" data-empty>' +
         placeholder('ravand-placeholder--hero') +
@@ -104,7 +104,7 @@
         '<figure class="product-gallery__frame' + (index === state.thumb ? ' is-active' : '') + '" data-frame="' + index + '">' +
           placeholder('ravand-placeholder--hero') +
           '<img class="zoom-image" src="' + esc(C.imageUrl(product, file)) + '" alt="' + esc(nameOf(product) + ' — ' + R.formatNumber(index + 1)) + '" ' + sizeAttr +
-            ' loading="eager" decoding="async" fetchpriority="' + (index === 0 ? 'high' : 'auto') + '" data-catalog-image>' +
+            ' loading="' + (index === state.thumb ? 'eager' : 'lazy') + '" decoding="async" fetchpriority="' + (index === state.thumb ? 'high' : 'auto') + '" data-catalog-image>' +
           '<span class="product-gallery__frame-no" dir="ltr">' + esc(String(index + 1).padStart(2, '0')) + '</span>' +
         '</figure>';
     }).join('');
@@ -122,7 +122,7 @@
           'data-thumb="' + index + '" aria-pressed="' + (index === state.thumb ? 'true' : 'false') + '">' +
           '<span class="sr-only">' + esc(t('product.gallery')) + ' ' + esc(R.formatNumber(index + 1)) + '</span>' +
           placeholder('ravand-placeholder--thumb') +
-          '<img src="' + esc(C.imageUrl(product, file)) + '" alt="" ' + sizeAttr + ' loading="eager" decoding="async" data-catalog-image>' +
+          '<img src="' + esc(C.imageUrl(product, file)) + '" alt="" ' + sizeAttr + ' loading="lazy" decoding="async" data-catalog-image>' +
           '<span class="product-gallery__thumb-no" dir="ltr">' + esc(String(index + 1).padStart(2, '0')) + '</span>' +
         '</button>';
     }).join('');
@@ -520,7 +520,7 @@
     }).then(function (data) {
       return Promise.all([
         data,
-        fetch(CFG.files.imagesData).then(function (response) {
+        fetch(CFG.files.imagesData + '?v=' + Date.now(), { cache: 'no-store' }).then(function (response) {
           return response.ok ? response.json() : null;
         }).catch(function () { return null; })
       ]);

@@ -8,6 +8,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 
 const ROOT = path.resolve(__dirname, '..');
 const IMAGES = path.join(ROOT, 'assets', 'images', 'products');
@@ -40,17 +41,22 @@ if (fs.existsSync(IMAGES)) {
 
       const sizes = {};
       const bytes = {};
+      const hashes = {};
       files.forEach((name) => {
-        const size = pngSize(path.join(dir, name));
+        const file = path.join(dir, name);
+        const size = pngSize(file);
         if (size) sizes[name] = size;
-        bytes[name] = fs.statSync(path.join(dir, name)).size;
+        const contents = fs.readFileSync(file);
+        bytes[name] = contents.length;
+        hashes[name] = crypto.createHash('sha256').update(contents).digest('hex').slice(0, 16);
       });
 
       products[entry.name] = {
         cover: files[0],
         files,
         sizes,
-        bytes
+        bytes,
+        hashes
       };
     });
 }
@@ -61,6 +67,10 @@ const manifest = {
   note: 'Generated from fablab/assets/images/products/. PNG only, slots 1.png–3.png. Do not edit by hand.',
   products
 };
+manifest.revision = crypto.createHash('sha256')
+  .update(JSON.stringify(products))
+  .digest('hex')
+  .slice(0, 16);
 
 fs.writeFileSync(OUT, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
 console.log('Wrote product-images.json — ' + Object.keys(products).length + ' products with images');
