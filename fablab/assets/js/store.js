@@ -269,7 +269,7 @@
         if (!r.ok) throw new Error('categories');
         return r.json();
       }),
-      fetch(CFG.files.imagesData).then(function (r) {
+      fetch(CFG.files.imagesData + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) {
         return r.ok ? r.json() : { products: {} };
       }).catch(function () { return { products: {} }; })
     ]).then(function (data) {

@@ -1,8 +1,58 @@
 {
   "schema": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "note": "Generated from fablab/assets/images/products/. PNG only, slots 1.png–3.png. Do not edit by hand.",
   "products": {
+    "alam-sculpture": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1086,
+          "height": 1448
+        }
+      },
+      "bytes": {
+        "1.png": 1336270
+      },
+      "hashes": {
+        "1.png": "ccdf2f518dfd5bd0"
+      }
+    },
+    "angel-wings-phone-holder": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        },
+        "2.png": {
+          "width": 1254,
+          "height": 1254
+        },
+        "3.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 1919129,
+        "2.png": 1752121,
+        "3.png": 1683139
+      },
+      "hashes": {
+        "1.png": "b98ff1dbea9f815f",
+        "2.png": "6bee336c3e88a4bd",
+        "3.png": "b63c9fcb2b57c2fc"
+      }
+    },
     "artificial-stone-owl-plaque": {
       "cover": "1.png",
       "files": [
@@ -22,6 +72,82 @@
       "bytes": {
         "1.png": 2025513,
         "2.png": 1985577
+      },
+      "hashes": {
+        "1.png": "f2a1d30e8450481d",
+        "2.png": "2a7932c5094ce608"
+      }
+    },
+    "butterfly-hair-clip": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        },
+        "2.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 2581356,
+        "2.png": 2633353
+      },
+      "hashes": {
+        "1.png": "683db369e96c7b30",
+        "2.png": "2ac51501f7069b65"
+      }
+    },
+    "calcifer-keychain": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 2512868
+      },
+      "hashes": {
+        "1.png": "76d9be9af79ec762"
+      }
+    },
+    "call-of-duty-wall-art": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 324704
+      },
+      "hashes": {
+        "1.png": "8bffc58a3f7ba8e6"
+      }
+    },
+    "cat-kanzashi": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 1424221,
+        "2.png": 902808
+      },
+      "hashes": {
+        "1.png": "9363e9cf68b3a9e3",
+        "2.png": "be0911faec2ecb91"
       }
     },
     "chabahar-watchtower": {
@@ -43,6 +169,163 @@
       "bytes": {
         "1.png": 1661709,
         "2.png": 1477913
+      },
+      "hashes": {
+        "1.png": "5bbbe48595811bad",
+        "2.png": "c876a98b71cbd75d"
+      }
+    },
+    "chingis-photo-duck": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1086,
+          "height": 1448
+        },
+        "2.png": {
+          "width": 1086,
+          "height": 1448
+        },
+        "3.png": {
+          "width": 1086,
+          "height": 1448
+        }
+      },
+      "bytes": {
+        "1.png": 1773359,
+        "2.png": 1302985,
+        "3.png": 1258711
+      },
+      "hashes": {
+        "1.png": "7bc2c3fd17970701",
+        "2.png": "a1d39a220e8457c8",
+        "3.png": "19df32bee1a1127e"
+      }
+    },
+    "counter-strike-wall-art": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 346227
+      },
+      "hashes": {
+        "1.png": "b3c74c18772bb748"
+      }
+    },
+    "dashboard-bunny": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 2116408
+      },
+      "hashes": {
+        "1.png": "fe8477f7d9d27785"
+      }
+    },
+    "demonic-horn-sculpture": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 942,
+          "height": 1670
+        },
+        "2.png": {
+          "width": 942,
+          "height": 1670
+        },
+        "3.png": {
+          "width": 942,
+          "height": 1670
+        }
+      },
+      "bytes": {
+        "1.png": 3418403,
+        "2.png": 2986263,
+        "3.png": 2287467
+      },
+      "hashes": {
+        "1.png": "9c5293246e7b1789",
+        "2.png": "7eeb3707f4ddec81",
+        "3.png": "57594680e7517ba9"
+      }
+    },
+    "desk-duck-collection": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 510415,
+        "2.png": 469559,
+        "3.png": 533386
+      },
+      "hashes": {
+        "1.png": "5c87a1ccac6a9b2c",
+        "2.png": "f60be0e9caab6711",
+        "3.png": "8c4c89ec5a030420"
+      }
+    },
+    "female-barista-line-art": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 194632
+      },
+      "hashes": {
+        "1.png": "d7f99c92a87964f6"
+      }
+    },
+    "female-doctor-line-art": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 2153634
+      },
+      "hashes": {
+        "1.png": "f6560ff570eb8c38"
+      }
+    },
+    "fishing-cat-figure": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 482032
+      },
+      "hashes": {
+        "1.png": "9a04bcd56b0d254b"
       }
     },
     "grace-of-my-lord": {
@@ -53,6 +336,9 @@
       "sizes": {},
       "bytes": {
         "1.png": 121494
+      },
+      "hashes": {
+        "1.png": "e47204669deac4ee"
       }
     },
     "growth-development": {
@@ -80,6 +366,24 @@
         "1.png": 1886746,
         "2.png": 1680247,
         "3.png": 1509998
+      },
+      "hashes": {
+        "1.png": "fa980e32f1dbfc32",
+        "2.png": "724c76f84db176a4",
+        "3.png": "15e0040228d33caf"
+      }
+    },
+    "gta-wall-art": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 375430
+      },
+      "hashes": {
+        "1.png": "9cd947c970c975be"
       }
     },
     "hajizadeh-figure": {
@@ -101,6 +405,94 @@
       "bytes": {
         "1.png": 1330681,
         "2.png": 1359498
+      },
+      "hashes": {
+        "1.png": "cb0a5ed0ee9351ba",
+        "2.png": "549b06ff2b1a95ef"
+      }
+    },
+    "hirono-keychain": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        },
+        "2.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 2041594,
+        "2.png": 2111395
+      },
+      "hashes": {
+        "1.png": "ce133093ba242714",
+        "2.png": "99fb39b7695afe12"
+      }
+    },
+    "hollyland-lark-m2-cover": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 3596736,
+        "2.png": 3417785
+      },
+      "hashes": {
+        "1.png": "de9a1ae9fe6fd412",
+        "2.png": "e8fe29b8070769de"
+      }
+    },
+    "howl-figure": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 2388163
+      },
+      "hashes": {
+        "1.png": "6b057b6fbc04ce2a"
+      }
+    },
+    "itachi-figure": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        },
+        "2.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 2288853,
+        "2.png": 2368327
+      },
+      "hashes": {
+        "1.png": "8e717a7027f71d4e",
+        "2.png": "0f96c7fc46d4628d"
       }
     },
     "kihan-kalhor-line-art": {
@@ -111,6 +503,40 @@
       "sizes": {},
       "bytes": {
         "1.png": 117687
+      },
+      "hashes": {
+        "1.png": "2e5266afab9e22e3"
+      }
+    },
+    "minato-kunai": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 50456
+      },
+      "hashes": {
+        "1.png": "ffb4dc45ae3b2f7a"
+      }
+    },
+    "muhammad-calligraphy-wall-art": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 3041582
+      },
+      "hashes": {
+        "1.png": "01c4b8b04d8390b8"
       }
     },
     "multifunction-clipboard": {
@@ -125,6 +551,69 @@
         "1.png": 2514548,
         "2.png": 2313473,
         "3.png": 2532973
+      },
+      "hashes": {
+        "1.png": "f5bb1d3c987c4d50",
+        "2.png": "58de83f12f5ffd05",
+        "3.png": "644d42252427e7df"
+      }
+    },
+    "mushroom-frog-dashboard": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 538542
+      },
+      "hashes": {
+        "1.png": "e574799b4c0dec6d"
+      }
+    },
+    "ninja-kunai": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 64588
+      },
+      "hashes": {
+        "1.png": "1b6319e6591d3e20"
+      }
+    },
+    "no-face-figure": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 544105,
+        "2.png": 403466
+      },
+      "hashes": {
+        "1.png": "c8d23e312b12e86c",
+        "2.png": "455552cf226b7445"
+      }
+    },
+    "panda-figure": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 586808,
+        "2.png": 425449
+      },
+      "hashes": {
+        "1.png": "3f2858c4ff0e690c",
+        "2.png": "922606402d21efe2"
       }
     },
     "peace-freedom": {
@@ -146,6 +635,10 @@
       "bytes": {
         "1.png": 1744586,
         "2.png": 1620814
+      },
+      "hashes": {
+        "1.png": "7d1e08e000c58d66",
+        "2.png": "25548ff64089919c"
       }
     },
     "persian-pomegranate-lady": {
@@ -167,6 +660,28 @@
       "bytes": {
         "1.png": 1850817,
         "2.png": 1879184
+      },
+      "hashes": {
+        "1.png": "a9f6f1c05482cb4e",
+        "2.png": "52fe51d10b0b5193"
+      }
+    },
+    "rick-figure": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 1935415
+      },
+      "hashes": {
+        "1.png": "1f03b46bae6511ca"
       }
     },
     "rise-up-unity-fist": {
@@ -194,7 +709,216 @@
         "1.png": 1469357,
         "2.png": 1548749,
         "3.png": 1600883
+      },
+      "hashes": {
+        "1.png": "0f738778715c7e59",
+        "2.png": "30fd6cc56cd5461d",
+        "3.png": "ba96550ea1c134e0"
+      }
+    },
+    "rotating-phone-stand": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 490064,
+        "2.png": 403466
+      },
+      "hashes": {
+        "1.png": "7eac2f653523bf22",
+        "2.png": "455552cf226b7445"
+      }
+    },
+    "shrimp-cat-keychain": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1198,
+          "height": 1218
+        }
+      },
+      "bytes": {
+        "1.png": 2397359
+      },
+      "hashes": {
+        "1.png": "c4a788d36bad86a9"
+      }
+    },
+    "skull-coaster": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        },
+        "2.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 1777466,
+        "2.png": 1860472
+      },
+      "hashes": {
+        "1.png": "0f4161b01b9c8b32",
+        "2.png": "44f297a2a4987d72"
+      }
+    },
+    "skull-eyeglasses-holder": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1116,
+          "height": 1164
+        },
+        "2.png": {
+          "width": 1056,
+          "height": 1101
+        },
+        "3.png": {
+          "width": 1114,
+          "height": 1126
+        }
+      },
+      "bytes": {
+        "1.png": 1309675,
+        "2.png": 1055021,
+        "3.png": 1462584
+      },
+      "hashes": {
+        "1.png": "d744d4860bd41ebb",
+        "2.png": "7fc9dd3f74a61da6",
+        "3.png": "d1e772b6db9a9a0e"
+      }
+    },
+    "sophie-figure": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        },
+        "2.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 1896460,
+        "2.png": 2007035
+      },
+      "hashes": {
+        "1.png": "86923d91ec646efb",
+        "2.png": "f95f53d9f88a2a2f"
+      }
+    },
+    "sorting-hat": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        },
+        "2.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 1992309,
+        "2.png": 2114120
+      },
+      "hashes": {
+        "1.png": "2fe126ac64c3aa51",
+        "2.png": "0bcd2e6899f53e7f"
+      }
+    },
+    "toothless-keychain": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "sizes": {},
+      "bytes": {
+        "1.png": 65999,
+        "2.png": 106967,
+        "3.png": 105113
+      },
+      "hashes": {
+        "1.png": "d8381d816a7a32a2",
+        "2.png": "8650ef8e769f04e5",
+        "3.png": "04b966ad57e27edc"
+      }
+    },
+    "touch-switch-partner": {
+      "cover": "1.png",
+      "files": [
+        "1.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "bytes": {
+        "1.png": 1791465
+      },
+      "hashes": {
+        "1.png": "1b8b648b123b0b7d"
+      }
+    },
+    "wall-coat-hook": {
+      "cover": "1.png",
+      "files": [
+        "1.png",
+        "2.png"
+      ],
+      "sizes": {
+        "1.png": {
+          "width": 1086,
+          "height": 1448
+        },
+        "2.png": {
+          "width": 1086,
+          "height": 1448
+        }
+      },
+      "bytes": {
+        "1.png": 1800506,
+        "2.png": 2020266
+      },
+      "hashes": {
+        "1.png": "6c9daf7f08d40001",
+        "2.png": "27ebe820797fd1a6"
       }
     }
-  }
+  },
+  "revision": "33efbd559b9199cd"
 }

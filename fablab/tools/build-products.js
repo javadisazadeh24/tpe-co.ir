@@ -33,6 +33,13 @@ function sizeOf(product, file) {
   return entry && entry.sizes ? entry.sizes[file] || null : null;
 }
 
+function imageSrc(product, file) {
+  const entry = imageManifest.products && imageManifest.products[product.slug];
+  const version = entry && entry.hashes ? entry.hashes[file] || '' : '';
+  return '../../../assets/images/products/' + escapeHtml(product.slug) + '/' + escapeHtml(file) +
+    (version ? '?v=' + encodeURIComponent(version) : '');
+}
+
 function faText(value) {
   if (!value) return '';
   if (typeof value === 'string') return value;
@@ -156,7 +163,7 @@ function build(product) {
         const sizeAttr = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
         return `<figure class="product-gallery__frame${index === 0 ? ' is-active' : ''}" data-frame="${index}">
                   ${staticArt(product, 'product-art--hero')}
-                  <img src="../../../assets/images/products/${escapeHtml(product.slug)}/${escapeHtml(file)}" alt="${escapeHtml(name)}، ${escapeHtml(category)}، تصویر ${index + 1}"${sizeAttr} loading="${index === 0 ? 'eager' : 'lazy'}" fetchpriority="${index === 0 ? 'high' : 'auto'}" decoding="async" data-catalog-image>
+                  <img src="${imageSrc(product, file)}" alt="${escapeHtml(name)}، ${escapeHtml(category)}، تصویر ${index + 1}"${sizeAttr} loading="${index === 0 ? 'eager' : 'lazy'}" fetchpriority="${index === 0 ? 'high' : 'auto'}" decoding="async" data-catalog-image>
                   <span class="product-gallery__frame-no" dir="ltr">${String(index + 1).padStart(2, '0')}</span>
                 </figure>`;
       }).join('')
@@ -168,7 +175,7 @@ function build(product) {
         return `<button class="product-gallery__thumb${index === 0 ? ' is-active' : ''}" type="button" data-thumb="${index}" aria-pressed="${index === 0 ? 'true' : 'false'}">
                   <span class="sr-only">تصاویر محصول </span>
                   ${staticArt(product, 'product-art--thumb')}
-                  <img src="../../../assets/images/products/${escapeHtml(product.slug)}/${escapeHtml(file)}" alt=""${sizeAttr} loading="eager" decoding="async" fetchpriority="auto" data-catalog-image>
+                  <img src="${imageSrc(product, file)}" alt=""${sizeAttr} loading="lazy" decoding="async" fetchpriority="auto" data-catalog-image>
                   <span class="product-gallery__thumb-no" dir="ltr">${String(index + 1).padStart(2, '0')}</span>
                 </button>`;
       }).join('')

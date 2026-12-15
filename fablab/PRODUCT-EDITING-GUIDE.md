@@ -122,7 +122,7 @@ node fablab/tools/build-products.js
 
 1. Create `assets/images/products/{slug}/`.
 2. Add `1.png` (required), then optionally `2.png` and `3.png`.
-3. PNG only. Do not rename, convert or add other files.
+3. PNG only. Use exactly `1.png`, `2.png` and `3.png`; other names are ignored.
 4. Run:
 
 ```bash
@@ -131,8 +131,12 @@ node fablab/tools/build-products.js
 node fablab/tools/build-image-map.js
 ```
 
-The manifest and `PRODUCT-IMAGE-MAP.md` update automatically. If no image exists,
-leave the folder absent; the page shows fallback artwork.
+The manifest stores image fingerprints so browsers/CDNs fetch replaced photos
+instead of showing a cached older copy. The manifest and
+`PRODUCT-IMAGE-MAP.md` update automatically. If no image exists, leave the
+folder absent; the page shows fallback artwork. Uploading files alone is not
+enough: regenerate the manifest and product pages, then deploy both the images
+and generated files together.
 
 ## 4. Add a new product
 
