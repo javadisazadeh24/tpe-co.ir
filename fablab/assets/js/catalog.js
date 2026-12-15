@@ -95,8 +95,7 @@
     if (product.price && (product.price.status === 'quote' || product.price.amount == null)) {
       return '<span class="badge badge--pending">' + esc(t('store.pricePending', l)) + '</span>';
     }
-    var d = discountText(product, l);
-    return d ? '<span class="badge badge--discount">' + esc(d) + '</span>' : '';
+    return '';
   }
 
   function price(product, options) {
@@ -111,11 +110,7 @@
     var compare = p.compareAt && p.compareAt > p.amount
       ? '<span class="price__compare">' + esc(R.formatPrice(p.compareAt, l)) + '</span>'
       : '';
-    var discount = o.withBadge ? discountText(product, l) : '';
-    var discountMarkup = discount
-      ? '<span class="price__discount">' + esc(discount) + '</span>'
-      : '';
-    return '<span class="price">' + esc(R.formatPrice(p.amount, l)) + '</span>' + compare + discountMarkup;
+    return '<span class="price">' + esc(R.formatPrice(p.amount, l)) + '</span>' + compare;
   }
 
   function card(product, options) {

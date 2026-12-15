@@ -116,10 +116,7 @@ function staticPrice(product) {
   const compare = p.compareAt && p.compareAt > p.amount
     ? '<span class="price__compare">' + faPrice(p.compareAt) + '</span>'
     : '';
-  const discount = p.discount
-    ? '<span class="price__discount">' + faNumber.format(p.discount) + '٪ تخفیف</span>'
-    : '';
-  return '<span class="price">' + faPrice(p.amount) + '</span>' + compare + discount;
+  return '<span class="price">' + faPrice(p.amount) + '</span>' + compare;
 }
 
 function offer(product, url) {
