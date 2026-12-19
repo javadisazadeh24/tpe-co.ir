@@ -166,7 +166,11 @@ function build(product) {
   const story = faText(product.description) || summary;
   const category = product.category.fa;
   const seo = product.seo || {};
-  const seoTitle = faText(seo.title);
+  const savedSeoTitle = faText(seo.title);
+  const seoSuffix = savedSeoTitle.includes(' | ')
+    ? savedSeoTitle.slice(savedSeoTitle.indexOf(' | '))
+    : ' | فروشگاه روند';
+  const seoTitle = name + seoSuffix;
   const seoDescription = faText(seo.description) || summary;
   const quoteText = 'سلام، دربارهٔ قیمت و موجودی «' + name + '» سؤال دارم.';
   const inquiry = 'https://wa.me/989226704205?text=' + encodeURIComponent(quoteText);
