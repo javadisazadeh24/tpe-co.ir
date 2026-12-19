@@ -76,6 +76,10 @@
   }
 
   function resolveLang() {
+    var pathname = window.location && window.location.pathname || '';
+    var storeRoute = pathname.match(/\/store\/(en|ar)(?:\/|$)/);
+    if (storeRoute) return storeRoute[1];
+    if (/\/store\//.test(pathname)) return 'fa';
     var q = urlLang();
     if (q && CFG.langs.indexOf(q) !== -1) return q;
     var s = storedLang();
@@ -139,6 +143,12 @@
     });
 
     $$('[data-lang-option]').forEach(function (btn) {
+      if (btn.tagName === 'A') {
+        var activeLink = btn.getAttribute('data-lang-option') === lang;
+        if (activeLink) btn.setAttribute('aria-current', 'page');
+        else btn.removeAttribute('aria-current');
+        return;
+      }
       var active = btn.getAttribute('data-lang-option') === lang;
       btn.classList.toggle('is-active', active);
       btn.setAttribute('aria-pressed', active ? 'true' : 'false');
@@ -684,6 +694,7 @@
     if (langTrigger) langTrigger.addEventListener('click', function (e) { e.stopPropagation(); toggleLangMenu(); });
 
     $$('[data-lang-option]').forEach(function (btn) {
+      if (btn.tagName === 'A') return;
       btn.addEventListener('click', function () {
         setLanguage(btn.getAttribute('data-lang-option'));
         closeLangMenu();

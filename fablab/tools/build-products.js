@@ -13,10 +13,12 @@ const DIMENSIONS = require('../assets/js/dimensions');
 
 const ROOT = path.resolve(__dirname, '..');
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'products.json'), 'utf8'));
+const collectionData = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'collections.json'), 'utf8'));
 const products = data.products || [];
-const page = shell({ prefix: '../../../', storeHref: '../../' });
+const locales = require('./store-locales');
 
 let imageManifest = { products: {} };
+let currentAssetPrefix = '../../../';
 try {
   imageManifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'product-images.json'), 'utf8'));
 } catch (e) {
@@ -36,7 +38,7 @@ function sizeOf(product, file) {
 function imageSrc(product, file) {
   const entry = imageManifest.products && imageManifest.products[product.slug];
   const version = entry && entry.hashes ? entry.hashes[file] || '' : '';
-  return '../../../assets/images/products/' + escapeHtml(product.slug) + '/' + escapeHtml(file) +
+  return currentAssetPrefix + 'assets/images/products/' + escapeHtml(product.slug) + '/' + escapeHtml(file) +
     (version ? '?v=' + encodeURIComponent(version) : '');
 }
 
@@ -53,7 +55,7 @@ function webpVariants(product, file) {
 function variantSrc(product, file, variant) {
   const entry = imageManifest.products && imageManifest.products[product.slug];
   const version = entry && entry.hashes ? entry.hashes[file] || '' : '';
-  return '../../../assets/images/products/' + escapeHtml(product.slug) + '/' + escapeHtml(variant.file) +
+  return currentAssetPrefix + 'assets/images/products/' + escapeHtml(product.slug) + '/' + escapeHtml(variant.file) +
     (version ? '?v=' + encodeURIComponent(version) : '');
 }
 
@@ -68,32 +70,26 @@ function picture(product, file, options) {
   return '<picture><source type="image/webp" srcset="' + srcset + '" sizes="' + escapeHtml(o.sizes || '(min-width: 1180px) 620px, (min-width: 641px) 56vw, 92vw') + '">' + img + '</picture>';
 }
 
-function faText(value) {
-  if (!value) return '';
-  if (typeof value === 'string') return value;
-  return value.fa || '';
-}
-
-function technicalRows(product) {
+function technicalRows(product, lang) {
   const tech = product.technical || {};
   const rows = [];
   function add(label, value) {
-    const text = faText(value);
-    if (text) rows.push({ label, value: text });
+    const text = locales.localized(value, lang);
+    if (text) rows.push({ label: locales.translate('product.' + label, lang), value: text });
   }
-  const rawDimensions = faText(tech.dimensions);
+  const rawDimensions = locales.localized(tech.dimensions, lang);
   if (rawDimensions) {
-    const formatted = DIMENSIONS.format(rawDimensions, 'fa');
-    rows.push({ label: 'ابعاد محصول', value: formatted || 'نیازمند تأیید' });
+    const formatted = DIMENSIONS.format(rawDimensions, lang);
+    rows.push({ label: locales.translate('product.dimensions', lang), value: formatted || locales.translate('product.dimensionsPending', lang) });
   }
-  add('وزن', tech.weight);
-  add('متریال', tech.material);
-  add('روش ساخت', tech.productionMethod);
-  add('کاربرد', tech.use);
-  add('سفارشی‌سازی', tech.customization);
+  add('weight', tech.weight);
+  add('material', tech.material);
+  add('method', tech.productionMethod);
+  add('use', tech.use);
+  add('customization', tech.customization);
   (tech.specifications || []).forEach((spec) => {
-    const label = faText(spec.label);
-    const value = faText(spec.value);
+    const label = locales.localized(spec.label, lang);
+    const value = locales.localized(spec.value, lang);
     if (label && value) rows.push({ label, value });
   });
   return rows;
@@ -138,51 +134,80 @@ function staticArt(product, className) {
     '</div>';
 }
 
-function staticPrice(product) {
+function staticPrice(product, lang) {
   const p = product.price || {};
-  if (p.status === 'quote' || p.amount == null) {
-    return '<span class="price price--pending">استعلام قیمت</span>' +
-      '<span class="price__note">برای استعلام قیمت و ثبت درخواست با روند تماس بگیرید.</span>';
+  if (product.price_status === 'inquiry' || p.status === 'quote' || p.amount == null) {
+    return '<span class="price price--pending">' + escapeHtml(locales.priceLabel(product, lang)) + '</span>' +
+      '<span class="price__note">' + escapeHtml(locales.translate('store.pricePendingNote', lang)) + '</span>';
   }
-  return '<span class="price">' + faPrice(p.amount) + '</span>';
+  return '<span class="price">' + escapeHtml(locales.priceLabel(product, lang)) + '</span>';
 }
 
 function offer(product, url) {
   const p = product.price || {};
-  if (p.status === 'quote' || p.amount == null) return null;
+  if (product.price_status === 'inquiry' || p.status === 'quote' || p.amount == null) return null;
   return {
     '@type': 'Offer',
     url,
     priceCurrency: 'IRR',
     price: p.amount * 10,
-    availability: 'https://schema.org/PreOrder'
   };
 }
 
-function build(product) {
-  const url = 'https://tpe-co.ir/fablab/store/products/' + product.slug + '/';
-  const name = product.name.fa;
-  const summary = product.summary.fa;
-  const story = faText(product.description) || summary;
-  const category = product.category.fa;
+function build(product, lang) {
+  const prefix = lang === 'fa' ? '../../../' : '../../../../';
+  currentAssetPrefix = prefix;
+  const storeHref = '../../';
+  const page = shell({ prefix, storeHref });
+  const canonicalPath = locales.productPath(product.slug, lang);
+  const routeDirectory = canonicalPath.replace(/^\/+/, '');
+  const url = 'https://tpe-co.ir' + locales.productPath(product.slug, lang);
+  const name = locales.localized(product.name, lang);
+  const summary = locales.localized(product.summary, lang);
+  const story = locales.localized(product.description, lang) || summary;
+  const category = locales.localized(product.category, lang);
   const seo = product.seo || {};
-  const savedSeoTitle = faText(seo.title);
-  const seoSuffix = savedSeoTitle.includes(' | ')
-    ? savedSeoTitle.slice(savedSeoTitle.indexOf(' | '))
-    : ' | فروشگاه روند';
-  const seoTitle = name + seoSuffix;
-  const seoDescription = faText(seo.description) || summary;
-  const quoteText = 'سلام، دربارهٔ قیمت و موجودی «' + name + '» سؤال دارم.';
+  const collection = collectionData.collections.find((item) => item.key === product.collection);
+  const collectionName = collection ? locales.localized(collection.name, lang) : locales.translate('collection.partner.name', lang);
+  const collectionTarget = collection
+    ? locales.collectionPath(collection.key, lang)
+    : locales.storePath(lang);
+  const collectionHref = locales.relativeUrl(routeDirectory, collectionTarget) + (collection ? '' : '?collection=partner');
+  const seoTitle = name + ' | ' + collectionName + ' | ' + (lang === 'fa' ? 'فروشگاه روند' : (lang === 'en' ? 'RAVAND Store' : 'متجر روند'));
+  const seoDescription = locales.localized(seo.description, lang) || summary;
+  const quoteText = lang === 'fa'
+    ? 'سلام، دربارهٔ قیمت و موجودی «' + name + '» سؤال دارم.'
+    : (lang === 'ar' ? 'مرحبًا، أود الاستفسار عن سعر وتوفر «' + name + '».' : 'Hello, I would like to ask about the price and availability of “' + name + '”.');
   const inquiry = 'https://wa.me/989226704205?text=' + encodeURIComponent(quoteText);
   const telegramInquiry = 'https://t.me/RAVAND_FabLab?text=' + encodeURIComponent(quoteText);
   const files = filesOf(product);
   const imageRel = files.length
-    ? '../../../assets/images/products/' + product.slug + '/' + files[0]
+    ? prefix + 'assets/images/products/' + product.slug + '/' + files[0]
     : '';
   const image = imageRel
     ? 'https://tpe-co.ir/fablab/assets/images/products/' + product.slug + '/' + files[0]
     : 'https://tpe-co.ir/fablab/assets/brand/ravand-logo.png';
-  const specs = technicalRows(product);
+  const socialImageAlt = files.length
+    ? (locales.localized(product.imageAlt, lang) || name)
+    : locales.translate('brand.name', lang);
+  const specs = technicalRows(product, lang);
+  const relatedProducts = products.filter((item) => {
+    if (item.id === product.id) return false;
+    const ownKeys = product.categoryKeys || [product.categoryKey];
+    return (item.categoryKeys || [item.categoryKey]).some((key) => ownKeys.includes(key));
+  });
+  if (relatedProducts.length < 4) {
+    products.forEach((item) => {
+      if (relatedProducts.length < 4 && item.id !== product.id && !relatedProducts.includes(item)) relatedProducts.push(item);
+    });
+  }
+  relatedProducts.splice(4);
+  const pagePayload = {
+    product,
+    relatedProducts,
+    images: Object.fromEntries([product, ...relatedProducts].map((item) => [item.slug, imageManifest.products && imageManifest.products[item.slug] || null]).filter(([, entry]) => entry))
+  };
+  const relatedCards = relatedProducts.map((item) => locales.productCard(item, lang, imageManifest, prefix + 'assets/', routeDirectory)).join('\n');
   const specMarkup = specs.map((row) =>
     '<div class="product-specs__row"><dt>' + escapeHtml(row.label) + '</dt><dd>' + escapeHtml(row.value) + '</dd></div>'
   ).join('');
@@ -191,14 +216,17 @@ function build(product) {
         return `<figure class="product-gallery__frame${index === 0 ? ' is-active' : ''}" data-frame="${index}">
                   ${staticArt(product, 'product-art--hero')}
                   ${picture(product, file, {
-                    alt: name + '، ' + category + '، تصویر ' + (index + 1),
+                    alt: (locales.localized(product.imageAlt, lang) || name) + (index ? ' — ' + (index + 1) : ''),
                     loading: index === 0 ? 'eager' : 'lazy',
                     fetchpriority: index === 0 ? 'high' : 'auto'
                   })}
                   <span class="product-gallery__frame-no" dir="ltr">${String(index + 1).padStart(2, '0')}</span>
                 </figure>`;
       }).join('')
-    : '';
+    : `<figure class="product-gallery__frame is-active" data-frame="0" data-empty>
+        ${staticArt(product, 'product-art--hero')}
+        <p class="product-gallery__empty-note">${escapeHtml(locales.translate('product.imagePlaceholder', lang))}</p>
+      </figure>`;
   const galleryThumbs = files.length > 1
     ? files.map((file, index) => {
         return `<button class="product-gallery__thumb${index === 0 ? ' is-active' : ''}" type="button" data-thumb="${index}" aria-pressed="${index === 0 ? 'true' : 'false'}">
@@ -211,7 +239,9 @@ function build(product) {
     : '';
   const baseOffer = offer(product, url);
   if (baseOffer && product.woodBaseOptions && product.woodBaseOptions.length) {
-    baseOffer.description = 'قیمت پایه با پایهٔ چوب روس؛ قیمت پایهٔ گردو پس از استعلام اعلام می‌شود.';
+    baseOffer.description = lang === 'fa'
+      ? 'قیمت پایه با پایهٔ چوب روس؛ قیمت پایهٔ گردو پس از استعلام اعلام می‌شود.'
+      : (lang === 'ar' ? 'السعر الأساسي مع قاعدة من خشب الصنوبر الروسي؛ ويُحدَّد سعر قاعدة الجوز بعد الاستفسار.' : 'Base price includes Russian pine; walnut base pricing is confirmed by inquiry.');
   }
   const productSchema = {
     '@type': 'Product',
@@ -224,27 +254,37 @@ function build(product) {
     brand: { '@type': 'Brand', name: 'RAVAND' },
     offers: baseOffer || undefined
   };
-  if (files.length) productSchema.image = files.map((file) => image.replace(/[^/]+$/, file));
   if (!productSchema.offers) delete productSchema.offers;
+  if (files.length) productSchema.image = files.map((file) => 'https://tpe-co.ir/fablab/assets/images/products/' + product.slug + '/' + file);
 
   const structured = {
     '@context': 'https://schema.org',
     '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': url + '#page',
+        url,
+        name: seoTitle,
+        description: seoDescription,
+        inLanguage: lang,
+        isPartOf: { '@id': 'https://tpe-co.ir/fablab/#website' },
+        mainEntity: { '@id': url + '#product' }
+      },
       productSchema,
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'روند', item: 'https://tpe-co.ir/fablab/' },
-          { '@type': 'ListItem', position: 2, name: 'فروشگاه', item: 'https://tpe-co.ir/fablab/store/' },
-          { '@type': 'ListItem', position: 3, name: category, item: 'https://tpe-co.ir/fablab/store/?cat=' + encodeURIComponent(product.categoryKey) },
+          { '@type': 'ListItem', position: 1, name: locales.translate('brand.mark', lang), item: 'https://tpe-co.ir/fablab/' },
+          { '@type': 'ListItem', position: 2, name: locales.translate('product.storeCrumb', lang), item: 'https://tpe-co.ir' + locales.storePath(lang) },
+          { '@type': 'ListItem', position: 3, name: category, item: 'https://tpe-co.ir' + locales.storePath(lang) + '?cat=' + encodeURIComponent(product.categoryKey) },
           { '@type': 'ListItem', position: 4, name, item: url }
         ]
       }
     ]
   };
 
-  return `<!DOCTYPE html>
-<html lang="fa" dir="rtl">
+  const output = `<!DOCTYPE html>
+<html lang="${lang}" dir="${locales.DIRECTION[lang]}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -257,10 +297,7 @@ function build(product) {
   <meta name="theme-color" content="#164D3B">
 
   <link rel="canonical" href="${url}">
-  <link rel="alternate" hreflang="fa" href="${url}">
-  <link rel="alternate" hreflang="en" href="${url}?lang=en">
-  <link rel="alternate" hreflang="ar" href="${url}?lang=ar">
-  <link rel="alternate" hreflang="x-default" href="${url}">
+  ${locales.addLanguageAlternates(canonicalPath)}
 
   <meta property="og:type" content="product">
   <meta property="og:site_name" content="RAVAND FabLab">
@@ -268,21 +305,20 @@ function build(product) {
   <meta property="og:description" content="${escapeHtml(seoDescription)}">
   <meta property="og:url" content="${url}">
   <meta property="og:image" content="${escapeHtml(image)}">
-  <meta property="og:image:alt" content="${escapeHtml(name)}">
-  <meta property="og:locale" content="fa_IR">
+  <meta property="og:image:alt" content="${escapeHtml(socialImageAlt)}">
+  <meta property="og:locale" content="${locales.OG_LOCALE[lang]}">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(seoTitle || name)}">
   <meta name="twitter:description" content="${escapeHtml(seoDescription)}">
   <meta name="twitter:image" content="${escapeHtml(image)}">
 
-  <link rel="icon" href="../../../assets/brand/favicon-64.png" type="image/png" sizes="64x64">
-  <link rel="apple-touch-icon" href="../../../assets/brand/apple-touch-icon.png">
-  <link rel="preload" href="../../../assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../../../assets/fonts/noto-nastaliq-urdu-arabic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../../assets/css/fonts.css">
-  <link rel="stylesheet" href="../../../assets/css/ravand.css">
-  <link rel="stylesheet" href="../../../assets/css/store.css">
+  <link rel="icon" href="${prefix}assets/brand/favicon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="${prefix}assets/brand/apple-touch-icon.png">
+  ${lang === 'fa' ? '<link rel="preload" href="' + prefix + 'assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="' + prefix + 'assets/fonts/noto-nastaliq-urdu-arabic.woff2" as="font" type="font/woff2" crossorigin>' : (lang === 'ar' ? '<link rel="preload" href="' + prefix + 'assets/fonts/noto-naskh-arabic-arabic.woff2" as="font" type="font/woff2" crossorigin>' : '')}
+  <link rel="stylesheet" href="${prefix}assets/css/fonts.css">
+  <link rel="stylesheet" href="${prefix}assets/css/ravand.css">
+  <link rel="stylesheet" href="${prefix}assets/css/store.css">
 
   <script type="application/ld+json">
 ${jsonLd(structured)}
@@ -301,11 +337,11 @@ ${jsonLd(structured)}
   <main id="main" class="product-page">
     <div class="shell">
       <nav class="breadcrumb" aria-label="مسیر صفحه">
-        <a href="../../../" data-i18n="product.home">آغاز</a>
+        <a href="${prefix}" data-i18n="product.home">آغاز</a>
         <span class="breadcrumb__sep" aria-hidden="true">/</span>
         <a href="../../" data-i18n="product.storeCrumb">فروشگاه</a>
         <span class="breadcrumb__sep" aria-hidden="true">/</span>
-        <a href="../../?cat=${encodeURIComponent(product.categoryKey)}" data-product-breadcrumb-cat>${escapeHtml(category)}</a>
+        <a href="${storeHref}?cat=${encodeURIComponent(product.categoryKey)}" data-product-breadcrumb-cat>${escapeHtml(category)}</a>
         <span class="breadcrumb__sep" aria-hidden="true">/</span>
         <span aria-current="page" data-product-breadcrumb-name>${escapeHtml(name)}</span>
       </nav>
@@ -326,6 +362,7 @@ ${jsonLd(structured)}
           <div class="product__info">
             <p class="product__cat" data-product-cat>${escapeHtml(category)}</p>
             <h1 class="product__title display" data-product-name>${escapeHtml(name)}</h1>
+            <p class="product__collection"><span data-i18n="product.collection">مجموعه</span><a data-product-collection href="${escapeHtml(collectionHref)}">${escapeHtml(collectionName)}</a></p>
             <p class="product__summary" data-product-summary>${escapeHtml(summary)}</p>
 
             <div class="product__pricebox" data-product-price>${staticPrice(product)}</div>
@@ -334,7 +371,7 @@ ${jsonLd(structured)}
             <dl class="product__meta">
               <div>
                 <dt data-i18n="product.availability">موجودی</dt>
-                <dd data-product-availability>سفارشی‌سازی و ساخت</dd>
+                <dd data-product-availability>${escapeHtml(locales.translate('store.madeToOrder', lang))}</dd>
               </div>
               <div>
                 <dt data-i18n="product.category">دسته‌بندی</dt>
@@ -397,16 +434,16 @@ ${jsonLd(structured)}
         <section class="product-related">
           <div class="product-related__head">
             <h2 data-i18n="product.related">محصولات مرتبط</h2>
-            <a href="../../" data-i18n="product.viewStore">مشاهدهٔ همهٔ محصولات</a>
+            <a href="${storeHref}" data-i18n="product.viewStore">مشاهدهٔ همهٔ محصولات</a>
           </div>
-          <div class="product-grid" data-product-related></div>
+          <div class="product-grid" data-product-related>${relatedCards}</div>
         </section>
       </div>
 
       <div class="product-missing" data-product-missing hidden>
         <h2 data-i18n="product.notFound">محصول پیدا نشد</h2>
         <p data-i18n="product.notFoundText">ممکن است این محصول جابه‌جا شده باشد. به فروشگاه بازگردید.</p>
-        <a class="btn btn--primary" href="../../" data-i18n="product.backToStore">بازگشت به فروشگاه</a>
+        <a class="btn btn--primary" href="${storeHref}" data-i18n="product.backToStore">بازگشت به فروشگاه</a>
       </div>
     </div>
   </main>
@@ -417,24 +454,27 @@ ${jsonLd(structured)}
 
   <p id="a11y-status" class="sr-only" aria-live="polite"></p>
 
-  <script src="../../../assets/js/config.js"></script>
-  <script src="../../../assets/js/i18n.js"></script>
-  <script src="../../../assets/js/app.js"></script>
-  <script src="../../../assets/js/catalog.js"></script>
-  <script src="../../../assets/js/dimensions.js"></script>
-  <script src="../../../assets/js/product.js"></script>
+  <script type="application/json" id="product-page-data">${jsonLd(pagePayload)}</script>
+  <script src="${prefix}assets/js/config.js"></script>
+  <script src="${prefix}assets/js/i18n.js"></script>
+  <script src="${prefix}assets/js/app.js"></script>
+  <script src="${prefix}assets/js/catalog.js"></script>
+  <script src="${prefix}assets/js/dimensions.js"></script>
+  <script src="${prefix}assets/js/product.js"></script>
 </body>
 </html>
 `;
+
+  return locales.pageLanguage(output, lang, canonicalPath, routeDirectory);
 }
 
-const outRoot = path.join(ROOT, 'store', 'products');
-fs.mkdirSync(outRoot, { recursive: true });
-
-products.forEach((product) => {
-  const dir = path.join(outRoot, product.slug);
-  fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, 'index.html'), build(product), 'utf8');
+['fa', 'en', 'ar'].forEach((lang) => {
+  const outRoot = lang === 'fa' ? path.join(ROOT, 'store', 'products') : path.join(ROOT, 'store', lang, 'products');
+  fs.mkdirSync(outRoot, { recursive: true });
+  products.forEach((product) => {
+    const dir = path.join(outRoot, product.slug);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'index.html'), build(product, lang), 'utf8');
+  });
+  console.log('Wrote ' + products.length + ' product pages (' + lang + ') to ' + outRoot);
 });
-
-console.log('Wrote ' + products.length + ' product pages to ' + outRoot);
