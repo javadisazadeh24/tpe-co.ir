@@ -34,6 +34,12 @@
   function lang() { return R.lang || CFG.defaultLang; }
   function esc(value) { return R.escapeHtml(value); }
 
+  function pickLocalized(value, l) {
+    if (!value) return '';
+    var language = l || lang();
+    return typeof value === 'object' ? (value[language] || value.fa || '') : String(value);
+  }
+
   function normalize(value) {
     return String(value == null ? '' : value)
       .toLowerCase()
@@ -344,12 +350,8 @@
       return;
     }
     var l = lang();
-    function pick(value) {
-      if (!value) return '';
-      return typeof value === 'object' ? (value[l] || value.fa || '') : String(value);
-    }
-    var slogan = pick(meta.slogan);
-    var intro = pick(meta.intro) || pick(meta.note);
+    var slogan = pickLocalized(meta.slogan, l);
+    var intro = pickLocalized(meta.intro, l) || pickLocalized(meta.note, l);
     el.collectionIntro.hidden = false;
     el.collectionIntro.style.setProperty('--collection-accent', meta.accent || '#164D3B');
     el.collectionIntro.innerHTML =
@@ -360,6 +362,31 @@
       '<h3 class="store-collection-intro__title">' + esc(collectionName(state.collection, l)) + '</h3>' +
       (slogan ? '<p class="store-collection-intro__slogan">' + esc(slogan) + '</p>' : '') +
       (intro ? '<p class="store-collection-intro__text">' + esc(intro) + '</p>' : '');
+  }
+
+  function renderCollectionCards() {
+    if (!el.collectionCards || !state.editorial.length) return;
+    var l = lang();
+    el.collectionCards.innerHTML = state.editorial.map(function (meta, index) {
+      var count = state.products.filter(function (p) { return p.collection === meta.key; }).length;
+      return '<article class="collection-card" role="listitem" style="--collection-accent:' + esc(meta.accent || '#164D3B') + '">' +
+        '<p class="collection-card__eyebrow">' +
+          '<span class="collection-card__dot" aria-hidden="true"></span>' +
+          '<span dir="ltr">' + esc(meta.latin || '') + '</span>' +
+          '<span class="collection-card__index" dir="ltr">' + esc(String(index + 1).padStart(2, '0')) + '</span>' +
+        '</p>' +
+        '<h3 class="collection-card__title">' + esc(collectionName(meta.key, l)) + '</h3>' +
+        '<p class="collection-card__slogan">' + esc(pickLocalized(meta.slogan, l)) + '</p>' +
+        '<p class="collection-card__text">' + esc(pickLocalized(meta.intro, l)) + '</p>' +
+        '<div class="collection-card__foot">' +
+          '<span class="collection-card__count">' + esc(R.formatNumber(count)) + ' ' + esc(t('store.statProducts')) + '</span>' +
+          '<button type="button" class="collection-card__link" data-store-collection-card="' + esc(meta.key) + '">' +
+            esc(t('store.viewCollection')) +
+            '<svg aria-hidden="true"><use href="#icon-arrow"></use></svg>' +
+          '</button>' +
+        '</div>' +
+      '</article>';
+    }).join('');
   }
 
   function render() {
@@ -404,6 +431,7 @@
 
   function renderAll() {
     renderCollections();
+    renderCollectionCards();
     renderCategories();
     renderCollectionIntro();
     render();
@@ -506,6 +534,7 @@
     el.clearSearch = $('[data-store-search-clear]');
     el.sort = $('[data-store-sort]');
     el.collections = $('[data-store-collections]');
+    el.collectionCards = $('[data-store-collection-cards]');
     el.categories = $('[data-store-categories]');
     el.collectionIntro = $('[data-store-collection-intro]');
     el.grid = $('[data-store-grid]');
@@ -551,6 +580,16 @@
       el.collections.addEventListener('click', function (e) {
         var chip = e.target.closest('[data-store-collection]');
         if (chip) setCollection(chip.getAttribute('data-store-collection'));
+      });
+    }
+
+    if (el.collectionCards) {
+      el.collectionCards.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-store-collection-card]');
+        if (!btn) return;
+        setCollection(btn.getAttribute('data-store-collection-card'));
+        var target = document.getElementById('catalogue');
+        if (target && target.scrollIntoView) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
     }
 

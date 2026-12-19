@@ -63,6 +63,7 @@
       ? (tech.dimensions.fa || tech.dimensions.en || tech.dimensions.ar || '')
       : '';
     var dimensions = DIMENSIONS ? DIMENSIONS.format(rawDimensions, lang()) : R.localizedField(tech.dimensions);
+    if (!dimensions && rawDimensions) dimensions = t('product.dimensionsPending');
     add('product.dimensions', dimensions);
     add('product.weight', tech.weight);
     add('product.material', tech.material);

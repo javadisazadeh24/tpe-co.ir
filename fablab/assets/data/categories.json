@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "categories": [
     {
       "key": "sculptures-and-trophies",
@@ -12,121 +12,22 @@
       "order": 1
     },
     {
+      "key": "religious-sculpture",
+      "name": {
+        "fa": "تندیس مذهبی",
+        "en": "Religious Sculpture",
+        "ar": "منحوتة دينية"
+      },
+      "order": 2
+    },
+    {
       "key": "line-art",
       "name": {
         "fa": "لاین‌آرت",
         "en": "Line Art",
         "ar": "فن خطي"
       },
-      "order": 2
-    },
-    {
-      "key": "accessories",
-      "name": {
-        "fa": "اکسسوری",
-        "en": "Accessories",
-        "ar": "إكسسوارات"
-      },
       "order": 3
-    },
-    {
-      "key": "figures",
-      "name": {
-        "fa": "فیگور",
-        "en": "Figures",
-        "ar": "مجسمات"
-      },
-      "order": 4
-    },
-    {
-      "key": "keychains",
-      "name": {
-        "fa": "جاکلیدی",
-        "en": "Keychains",
-        "ar": "ميداليات مفاتيح"
-      },
-      "order": 5
-    },
-    {
-      "key": "car-decor",
-      "name": {
-        "fa": "دکور خودرو",
-        "en": "Car Décor",
-        "ar": "زينة السيارات"
-      },
-      "order": 6
-    },
-    {
-      "key": "desk-decor",
-      "name": {
-        "fa": "دکور رومیزی",
-        "en": "Desk Décor",
-        "ar": "ديكور مكتبي"
-      },
-      "order": 7
-    },
-    {
-      "key": "artificial-stone-decor",
-      "name": {
-        "fa": "دکور سنگ مصنوعی",
-        "en": "Artificial-Stone Décor",
-        "ar": "ديكور من الحجر الصناعي"
-      },
-      "order": 8
-    },
-    {
-      "key": "figures-and-decor",
-      "name": {
-        "fa": "فیگور و دکور",
-        "en": "Figures & Décor",
-        "ar": "مجسمات وديكور"
-      },
-      "order": 9
-    },
-    {
-      "key": "phone-stands",
-      "name": {
-        "fa": "هولدر موبایل",
-        "en": "Phone Stands",
-        "ar": "حوامل الهواتف"
-      },
-      "order": 10
-    },
-    {
-      "key": "organizers",
-      "name": {
-        "fa": "نظم‌دهنده",
-        "en": "Organizers",
-        "ar": "منظمات"
-      },
-      "order": 11
-    },
-    {
-      "key": "desk-accessories",
-      "name": {
-        "fa": "لوازم میز",
-        "en": "Desk Accessories",
-        "ar": "مستلزمات المكتب"
-      },
-      "order": 12
-    },
-    {
-      "key": "audio-accessories",
-      "name": {
-        "fa": "اکسسوری صوتی",
-        "en": "Audio Accessories",
-        "ar": "إكسسوارات صوتية"
-      },
-      "order": 13
-    },
-    {
-      "key": "office-accessories",
-      "name": {
-        "fa": "لوازم اداری",
-        "en": "Office Accessories",
-        "ar": "مستلزمات مكتبية"
-      },
-      "order": 14
     },
     {
       "key": "wall-decor",
@@ -135,7 +36,115 @@
         "en": "Wall Décor",
         "ar": "ديكور جداري"
       },
+      "order": 4
+    },
+    {
+      "key": "line-art-and-books",
+      "name": {
+        "fa": "لاین‌آرت و کتاب",
+        "en": "Line Art & Books",
+        "ar": "فن خطي وكتب"
+      },
+      "order": 5
+    },
+    {
+      "key": "accessories",
+      "name": {
+        "fa": "اکسسوری",
+        "en": "Accessories",
+        "ar": "إكسسوارات"
+      },
+      "order": 6
+    },
+    {
+      "key": "figures",
+      "name": {
+        "fa": "فیگور",
+        "en": "Figures",
+        "ar": "مجسمات"
+      },
+      "order": 7
+    },
+    {
+      "key": "desk-decor",
+      "name": {
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
+      },
+      "order": 8
+    },
+    {
+      "key": "keychains",
+      "name": {
+        "fa": "جاکلیدی",
+        "en": "Keychains",
+        "ar": "ميداليات مفاتيح"
+      },
+      "order": 9
+    },
+    {
+      "key": "car-decor",
+      "name": {
+        "fa": "دکور خودرو",
+        "en": "Car Décor",
+        "ar": "زينة السيارات"
+      },
+      "order": 10
+    },
+    {
+      "key": "artificial-stone-decor",
+      "name": {
+        "fa": "دکور سنگ مصنوعی",
+        "en": "Artificial-Stone Décor",
+        "ar": "ديكور من الحجر الصناعي"
+      },
+      "order": 11
+    },
+    {
+      "key": "figures-and-decor",
+      "name": {
+        "fa": "فیگور و دکور",
+        "en": "Figures & Décor",
+        "ar": "مجسمات وديكور"
+      },
+      "order": 12
+    },
+    {
+      "key": "phone-stands",
+      "name": {
+        "fa": "هولدر موبایل",
+        "en": "Phone Stands",
+        "ar": "حوامل الهواتف"
+      },
+      "order": 13
+    },
+    {
+      "key": "organizers",
+      "name": {
+        "fa": "نظم‌دهنده",
+        "en": "Organizers",
+        "ar": "منظمات"
+      },
+      "order": 14
+    },
+    {
+      "key": "audio-accessories",
+      "name": {
+        "fa": "اکسسوری صوتی",
+        "en": "Audio Accessories",
+        "ar": "إكسسوارات صوتية"
+      },
       "order": 15
+    },
+    {
+      "key": "office-accessories",
+      "name": {
+        "fa": "لوازم اداری",
+        "en": "Office Accessories",
+        "ar": "مستلزمات مكتبية"
+      },
+      "order": 16
     },
     {
       "key": "anime-accessories",
@@ -144,7 +153,7 @@
         "en": "Anime Accessories",
         "ar": "إكسسوارات الأنمي"
       },
-      "order": 16
+      "order": 17
     },
     {
       "key": "gaming-wall-art",
@@ -153,7 +162,7 @@
         "en": "Gaming Wall Art",
         "ar": "لوحات الألعاب"
       },
-      "order": 17
+      "order": 18
     },
     {
       "key": "partner-products",
@@ -162,7 +171,7 @@
         "en": "Partner Products",
         "ar": "منتجات الشركاء"
       },
-      "order": 18
+      "order": 19
     }
   ]
 }

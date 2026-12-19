@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-12-19",
-  "note": "Six editorial collections curated from the supplied workbook mapping. The partner product is intentionally kept outside these collections. Titles and slogans are the approved wording.",
+  "note": "Six editorial collections. Titles, slogans and buyer-facing descriptions follow the approved RAVAND collection sheet; the partner product is intentionally kept outside these collections. English and Arabic are translations of the Persian source.",
   "collections": [
     {
       "key": "faith",
@@ -18,9 +18,9 @@
         "ar": "ما نحمله في القلب نمنحه الشكل."
       },
       "intro": {
-        "fa": "المان‌ها و آثاری که فرم را از باور و یادآوری می‌گیرند؛ از «هذا من فضل ربی» و علم و موکب تا نام حضرت محمد (ص) و لاین‌آرت پزشک. این مجموعه برای گوشه‌ای شخصی، هدیه یا یادبودی معنادار گرد آمده است.",
-        "en": "Pieces that take their form from belief and remembrance — from “This Is by the Grace of My Lord”, Alam and Mawkeb to the calligraphy of Prophet Muhammad (PBUH) and the doctor line art. A collection for personal corners, gifts and meaningful keepsakes.",
-        "ar": "أعمال تستمد شكلها من الإيمان والذكر؛ من «هذا من فضل ربي» والعَلَم والموكب إلى خط اسم النبي محمد ﷺ وفن الطبيب الخطي. مجموعة لزوايا شخصية وهدايا وتذكارات ذات معنى."
+        "fa": "گاهی فاصله میان ما و آنچه به آن باور داریم، تنها به اندازه یک نگاه، یک سلام یا یک دعای زیر لب است. مجموعه «ایمان» روایتی از پیوندهای قلبی، لحظه‌های نیایش، دلتنگی‌های زیارت و باورهایی‌ست که در عمیق‌ترین لایه‌های وجودمان ریشه دارند. هر اثر از این مجموعه، یادآور احساساتی آشناست؛ احساساتی از جنس آرامش، ارادت، امید و حضور. روایتی از آنچه در دل مانده است.",
+        "en": "Sometimes the distance between us and what we believe in is only a glance, a greeting, or a prayer whispered under the breath. The FAITH collection tells of heartfelt bonds, moments of prayer, the longing of pilgrimage, and beliefs rooted in the deepest layers of our being. Each work is a reminder of familiar feelings: serenity, devotion, hope and presence. A story of what remains in the heart.",
+        "ar": "أحيانًا لا تكون المسافة بيننا وبين ما نؤمن به إلا نظرة أو تحية أو دعاءً يُهمس. مجموعة «الإيمان» حكاية عن الروابط القلبية، ولحظات الدعاء، وشوق الزيارة، ومعتقدات متجذرة في أعمق طبقات كياننا. كل عمل فيها تذكير بمشاعر مألوفة: السكينة، والولاء، والأمل، والحضور. حكاية عمّا بقي في القلب."
       },
       "accent": "#1f4d3b",
       "motif": "arch",
@@ -28,6 +28,11 @@
         "fa": "آثار معنوی و یادبودی برای گوشه‌های شخصی، هدیه و یادآوری.",
         "en": "Devotional and commemorative pieces for personal corners, gifts and remembrance.",
         "ar": "أعمال إيمانية وتذكارية لزوايا شخصية وهدايا واستحضار الذكرى."
+      },
+      "identity": {
+        "fa": "معنویت، باور و ارادت",
+        "en": "Spirituality, belief and devotion",
+        "ar": "الروحانية والإيمان والولاء"
       }
     },
     {
@@ -45,9 +50,9 @@
         "ar": "تجسيد لما نؤمن به."
       },
       "intro": {
-        "fa": "تندیس‌ها و یادمان‌هایی برای ایستادگی، رشد و پیوند با یک سرزمین؛ از برج مراقبت دریایی چابهار و مشت «باید برخاست» تا کوه‌های مریخی و فیگور سردار حاجی‌زاده. هر اثر در این مجموعه یک روایت جمعی را در مقیاسی قابل نگهداری روی میز یا قفسه می‌آورد.",
-        "en": "Sculptures and monuments for resolve, growth and a sense of place — from the Chabahar Maritime Watchtower and the Rise Up fist to the Martian Mountains and the General Hajizadeh figure. Each work brings a collective story to a scale that can live on a desk or shelf.",
-        "ar": "منحوتات ونُصب تعبر عن الثبات والنمو والانتماء إلى المكان؛ من برج المراقبة البحرية في چابهار وقبضة «يجب النهوض» إلى الجبال المريخية ومجسم الفريق حاجي زاده. كل عمل ينقل حكاية جماعية إلى مقياس يمكن الاحتفاظ به على المكتب أو الرف."
+        "fa": "در پس هر سرزمین، داستانی از اراده، ایستادگی، تلاش و آرزوهای نسلی نهفته است که به فردایی روشن‌تر می‌اندیشد. مجموعه «اقتدار» بازتابی از هویت، صلابت، پیشرفت و آرمان‌هایی‌ست که در گذر زمان معنا یافته‌اند. هر اثر از این مجموعه، بخشی از یک روایت بزرگ‌تر را در خود جای داده است؛ روایتی از گذشته‌ای که به یاد می‌آوریم، امروزی که در آن ایستاده‌ایم و آینده‌ای که در پی ساختنش هستیم. از ریشه‌های دیروز تا افق‌های فردا.",
+        "en": "Behind every land lies a story of will, steadfastness, effort and the dreams of a generation thinking of a brighter tomorrow. The POWER collection reflects identity, dignity, progress and the aspirations that have found meaning over time. Each work carries part of a larger story: of a past we remember, a present we stand in, and a future we are building. From yesterday’s roots to tomorrow’s horizons.",
+        "ar": "خلف كل أرض حكاية عن الإرادة والثبات والسعي وأحلام جيل يفكر في غدٍ أكثر إشراقًا. مجموعة «الاقتدار» انعكاس للهوية والصلابة والتقدم والطموحات التي وجدت معناها عبر الزمن. كل عمل يحمل جزءًا من حكاية أكبر: عن ماضٍ نتذكره، وحاضرٍ نقف فيه، ومستقبلٍ نسعى لبنائه. من جذور الأمس إلى آفاق الغد."
       },
       "accent": "#5d4a2f",
       "motif": "peak",
@@ -55,6 +60,11 @@
         "fa": "تندیس‌ها و المان‌هایی دربارهٔ عزم، رشد و حس تعلق به مکان.",
         "en": "Sculptures and monuments about resolve, growth and a sense of place.",
         "ar": "منحوتات ومجسمات عن العزم والنمو والانتماء إلى المكان."
+      },
+      "identity": {
+        "fa": "هویت، صلابت و آرمان",
+        "en": "Identity, dignity and aspiration",
+        "ar": "الهوية والصلابة والطموح"
       }
     },
     {
@@ -72,9 +82,9 @@
         "ar": "حيث تأخذ الخيال حياة."
       },
       "intro": {
-        "fa": "مجموعه‌ای که با خیال آغاز می‌شود: فیگور بانوی ایرانی با انار، کنار هم نشاندن پوشش ایرانی و انار به‌عنوان دو نشانهٔ آشنا از فرهنگ و طبیعت. این مجموعه با یک اثر گشوده شده و برای روایت‌های بعدی جای رشد دارد.",
-        "en": "A collection that begins with imagination: the Persian Pomegranate Lady figure, placing an Iranian dress and a pomegranate side by side as two familiar signs of culture and nature. The collection opens with one work and has room to grow.",
-        "ar": "مجموعة تبدأ من الخيال: مجسم السيدة الإيرانية مع الرمان، حيث يجتمع الزي الإيراني والرمان كعلامتين مألوفتين من الثقافة والطبيعة. تفتتح المجموعة بعمل واحد ولها مجال للتوسع."
+        "fa": "روزی، پیش از آنکه قصه‌ها بر صفحه‌های کتاب نوشته شوند، در خیال آدم‌ها زندگی می‌کردند. از نسلی به نسل دیگر سفر می‌کردند و با هر روایت، رنگ و جانی تازه می‌گرفتند. مجموعه «افسانه» سفری‌ست به سرزمین اسطوره‌ها، روایت‌های کهن، شخصیت‌های خیال‌انگیز و نمادهایی که از دل فرهنگ و تخیل انسان برخاسته‌اند. هر اثر، دریچه‌ای‌ست به جهانی آمیخته با راز، زیبایی و شگفتی؛ جهانی که هنوز در گوشه‌ای از خیال ما زنده است. قصه‌هایی از گذشته، با جانی تازه در امروز.",
+        "en": "Once, before stories were written on the pages of books, they lived in people’s imagination. They travelled from generation to generation and took on fresh colour and life with every telling. The MYTH collection is a journey through ancient characters, legendary tales and symbols rising from human culture and imagination. Each work is a window onto a world still alive in a corner of our imagination. Tales of the past, with new life today.",
+        "ar": "يومًا، قبل أن تُكتب الحكايات على صفحات الكتب، كانت تعيش في خيال البشر. كانت تسافر من جيل إلى جيل، وتكتسب مع كل رواية لونًا وحياة جديدة. مجموعة «الأسطورة» رحلة إلى أرض الأساطير، والروايات القديمة، والشخصيات الخيالية، والرموز النابعة من الثقافة والخيال الإنساني. كل عمل نافذة على عالم ما زال حيًا في زاوية من خيالنا. حكايات من الماضي بحياة جديدة في الحاضر."
       },
       "accent": "#8a3f36",
       "motif": "seed",
@@ -82,6 +92,11 @@
         "fa": "روایتی خیال‌انگیز از پوشش ایرانی و انار؛ مجموعه‌ای که با یک اثر آغاز می‌شود.",
         "en": "An imaginative tale of Iranian dress and pomegranate; a collection that opens with one work.",
         "ar": "حكاية خيالية من الزي الإيراني والرمان؛ مجموعة تبدأ بعمل واحد."
+      },
+      "identity": {
+        "fa": "اسطوره، فرهنگ و خیال",
+        "en": "Myth, culture and imagination",
+        "ar": "الأسطورة والثقافة والخيال"
       }
     },
     {
@@ -99,9 +114,9 @@
         "ar": "من خلف الصورة إلى مكتبك."
       },
       "intro": {
-        "fa": "پل میان جهان‌های خیالی و زندگی روزمره؛ فیگورها، جاکلیدی‌ها، دکور داشبورد و تابلوهای گیمینگ. آثاری برای طرفداران انیمه، بازی و شخصیت‌های داستانی که دوست دارند بخشی از آن جهان‌ها را روی میز، قفسه یا داشبورد خود داشته باشند.",
-        "en": "A bridge between imagined worlds and everyday life: figures, keychains, dashboard décor and gaming wall art. Pieces for fans of anime, games and story characters who want a small part of those worlds on a desk, shelf or dashboard.",
-        "ar": "جسر بين العوالم المتخيلة والحياة اليومية: مجسمات وميداليات مفاتيح وزينة لوحة القيادة ولوحات الألعاب. أعمال لمحبي الأنمي والألعاب وشخصيات القصص الذين يريدون جزءًا من تلك العوالم على المكتب أو الرف أو لوحة القيادة."
+        "fa": "بعضی جهان‌ها را هرگز از نزدیک ندیده‌ایم، اما کوچه‌هایشان را به خاطر داریم. با شخصیت‌هایشان بزرگ شده‌ایم، برایشان اشک ریخته‌ایم، با پیروزی‌هایشان لبخند زده‌ایم و گاهی آرزو کرده‌ایم کاش می‌توانستیم برای لحظه‌ای وارد دنیایشان شویم. مجموعه «آن سوی» برای همین آرزو خلق شده است. تکه‌هایی از جهان‌های محبوبمان که از مرز تصویر، داستان و خیال عبور کرده‌اند و حالا جایی در دنیای واقعی ما دارند. تکه‌هایی از جهان‌هایی که دوست‌شان داریم.",
+        "en": "Some worlds we have never seen up close, yet we remember their alleys. We grew up with their characters, wept for them, smiled at their victories, and sometimes wished we could step into their world for a moment. The BEYOND collection was created for that wish. Pieces of the worlds we love that have crossed the border of image, story and imagination and now have a place in our real world. Pieces of the worlds we love.",
+        "ar": "بعض العوالم لم نرها عن قرب قط، لكننا نتذكر أزقتها. كبرنا مع شخصياتها، وبكينا لها، وابتسمنا لانتصاراتها، وتمنينا أحيانًا لو استطعنا دخول عالمها للحظة. مجموعة «ما وراء» خُلقت لهذه الأمنية. قطع من عوالمنا المحبوبة تجاوزت حدود الصورة والحكاية والخيال، ولها الآن مكان في عالمنا الواقعي. قطع من عوالم نحبها."
       },
       "accent": "#33415c",
       "motif": "orbit",
@@ -109,6 +124,11 @@
         "fa": "فیگورها، جاکلیدی‌ها و آثار دکوری از جهان‌های خیالی و بازی‌ها برای میز و دیوار.",
         "en": "Figures, keychains and décor from imagined worlds and games for desk and wall.",
         "ar": "مجسمات وميداليات وقطع ديكور من عوالم خيالية وألعاب للمكتب والجدار."
+      },
+      "identity": {
+        "fa": "سینما، انیمه، بازی و نوستالژی",
+        "en": "Cinema, anime, games and nostalgia",
+        "ar": "السينما والأنمي والألعاب والحنين"
       }
     },
     {
@@ -126,9 +146,9 @@
         "ar": "أشياء تتحدث بلا صوت."
       },
       "intro": {
-        "fa": "لاین‌آرت‌ها، هولدرها و اشیای میزی که با کمترین جزئیات حرف می‌زنند؛ از چهره‌های خطی کیهان کلهر و باریستا و پزشک تا بال‌های فرشته، جای عینک جمجمه، زیرلیوانی و جغد دیواری. مجموعه‌ای برای فضاهایی که سکوت و خلوت را دوست دارند.",
-        "en": "Line art, holders and desk objects that speak with the fewest details — from the linear portraits of Kihan Kalhor, the barista and the doctor to angel wings, a skull eyeglasses holder, a coaster and the owl wall plaque. For spaces that value quiet and restraint.",
-        "ar": "فنون خطية وحوامل وأشياء مكتبية تتحدث بأقل التفاصيل؛ من بورتريهات كيهان كلهر والباريستا والطبيب الخطية إلى أجنحة الملاك وحامل النظارات على شكل جمجمة وقاعدة الكوب ولوحة البومة الجدارية. لمساحات تحب الصمت والهدوء."
+        "fa": "در میان تمام هیاهوی جهان، اشیایی هستند که آرام در گوشه‌ای از زندگی ما می‌نشینند. روی میز، کنار کتاب‌ها، بر دیوار یا در روشنایی کمرنگ شب. مجموعه «سکوت» روایتی از حضور همین اشیاست؛ آثاری که برای دیده شدن نیازی به فریاد ندارند. هر خط، هر انحنا و هر سایه، دعوتی‌ست به مکثی کوتاه، نگاهی دوباره و کشف زیبایی در ساده‌ترین لحظه‌های زندگی. برای لحظه‌هایی که جهان کمی آرام‌تر است.",
+        "en": "Amid all the noise of the world, there are objects that sit quietly in a corner of our lives. On a desk, beside books, on a wall, or in the dim light of night. The SILENCE collection tells of the presence of these very objects: works that need no shout to be seen. Every line, every curve and every shadow is an invitation to pause, look again, and discover beauty in the simplest moments of life. For moments when the world is a little calmer.",
+        "ar": "وسط كل ضجيج العالم، توجد أشياء تجلس بهدوء في زاوية من حياتنا. على المكتب، أو قرب الكتب، أو على الجدار، أو في ضوء الليل الخافت. مجموعة «الصمت» حكاية عن حضور هذه الأشياء نفسها؛ أعمال لا تحتاج إلى صراخ لتُرى. كل خط، وكل انحناء، وكل ظل، دعوة إلى وقفة قصيرة، ونظرة ثانية، واكتشاف الجمال في أبسط لحظات الحياة. للحظات التي يكون فيها العالم أهدأ قليلًا."
       },
       "accent": "#3f4a44",
       "motif": "line",
@@ -136,6 +156,11 @@
         "fa": "لاین‌آرت‌ها و اشیای کم‌جزئیات که آرام و بی‌صدا سخن می‌گویند.",
         "en": "Line art and reduced-detail objects that speak quietly and without sound.",
         "ar": "أعمال خطية وقطع قليلة التفاصيل تتحدث بهدوء وبلا صوت."
+      },
+      "identity": {
+        "fa": "هنر، مینیمالیسم و آرامش",
+        "en": "Art, minimalism and calm",
+        "ar": "الفن والبساطة والهدوء"
       }
     },
     {
@@ -153,9 +178,9 @@
         "ar": "على امتداد الحياة اليومية."
       },
       "intro": {
-        "fa": "وسیله‌های کاربردی میز و خانه که در مسیر روزمره کار می‌کنند: استند موبایل چرخنده، آویز دیواری لباس، کاور میکروفون Hollyland Lark M2 و تخته‌شاسی چندمنظوره. طراحی این مجموعه بر کاربرد، دسترسی و نظم میز تمرکز دارد.",
-        "en": "Functional objects for desk and home that work along the everyday route: the rotating phone stand, wall-mounted coat hook, Hollyland Lark M2 microphone cover and multifunction clipboard. The design focuses on use, access and an ordered workspace.",
-        "ar": "أشياء وظيفية للمكتب والمنزل تعمل في مسار الحياة اليومية: حامل الهاتف الدوّار، وعلاقة الملابس الجدارية، وغطاء ميكروفون Hollyland Lark M2، ولوح الكتابة متعدد الوظائف. يركز التصميم على الاستخدام وسهولة الوصول وتنظيم المكتب."
+        "fa": "زندگی ما از حرکت‌های کوچکی شکل گرفته است که هر روز تکرار می‌شوند، برداشتن، گذاشتن، چرخاندن، لمس کردن و دوباره آغاز کردن. در میان این حرکت‌های آشنا، اشیایی حضور دارند که به روزهای ما نظم، زیبایی و معنا می‌بخشند. مجموعه «مدار» حاصل پیوند هندسه، خلاقیت، فناوری و کاربرد است. آثاری با الهام از نظم جهان، فرم‌های معاصر و نیازهای زندگی امروز که هرکدام جای خود را در گردش روزمره زندگی ما پیدا می‌کنند. جایی که زیبایی و کارایی به یکدیگر می‌رسند.",
+        "en": "Our lives are shaped by small movements repeated every day: picking up, putting down, turning, touching, and beginning again. Among these familiar movements are objects that bring order, beauty and meaning to our days. The ORBIT collection is the meeting of geometry, creativity, technology and function. Works inspired by the order of the universe, contemporary forms and the needs of today’s life, each finding its place in our daily orbit. Where beauty and function meet.",
+        "ar": "تتشكل حياتنا من حركات صغيرة تتكرر كل يوم: الأخذ، والوضع، والتدوير، واللمس، والبدء من جديد. بين هذه الحركات المألوفة أشياء تمنح أيامنا النظام والجمال والمعنى. مجموعة «المدار» هي لقاء الهندسة والإبداع والتقنية والوظيفة. أعمال مستوحاة من نظام الكون، والأشكال المعاصرة، واحتياجات الحياة اليومية، يجد كل منها مكانه في مدار حياتنا اليومي. حيث يلتقي الجمال والوظيفة."
       },
       "accent": "#2f5d62",
       "motif": "circuit",
@@ -163,6 +188,11 @@
         "fa": "اشیای کاربردی برای میز، دیوار و تجهیزات روزمره؛ نظم در مسیر هر روز.",
         "en": "Functional objects for desk, wall and everyday gear; order along the daily route.",
         "ar": "أغراض عملية للمكتب والجدار والمعدات اليومية؛ تنظيم في مسار كل يوم."
+      },
+      "identity": {
+        "fa": "هندسه، فناوری و کارایی",
+        "en": "Geometry, technology and function",
+        "ar": "الهندسة والتقنية والوظيفة"
       }
     }
   ],

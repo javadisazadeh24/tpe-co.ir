@@ -54,7 +54,10 @@ function technicalRows(product) {
     if (text) rows.push({ label, value: text });
   }
   const rawDimensions = faText(tech.dimensions);
-  if (rawDimensions) rows.push({ label: 'ابعاد محصول', value: DIMENSIONS.format(rawDimensions, 'fa') });
+  if (rawDimensions) {
+    const formatted = DIMENSIONS.format(rawDimensions, 'fa');
+    rows.push({ label: 'ابعاد محصول', value: formatted || 'نیازمند تأیید' });
+  }
   add('وزن', tech.weight);
   add('متریال', tech.material);
   add('روش ساخت', tech.productionMethod);
@@ -386,6 +389,7 @@ ${jsonLd(structured)}
   <script src="../../../assets/js/i18n.js"></script>
   <script src="../../../assets/js/app.js"></script>
   <script src="../../../assets/js/catalog.js"></script>
+  <script src="../../../assets/js/dimensions.js"></script>
   <script src="../../../assets/js/product.js"></script>
 </body>
 </html>
