@@ -149,28 +149,10 @@
     return filesOf(product).length > 0;
   }
 
-  function formatNumberLocale(value, l) {
-    try {
-      return new Intl.NumberFormat(CFG.locale[l || lang()] || 'en-US', { maximumFractionDigits: 1 }).format(value);
-    } catch (e) {
-      return String(value);
-    }
-  }
-
-  function discountText(product, l) {
-    var d = product.price && product.price.discount;
-    if (!d || !product.price.amount) return '';
-    return t('store.discountValue', l).replace('{n}', formatNumberLocale(d, l));
-  }
-
   function badge(product, l) {
     var p = product.price || {};
     if (product.price_status === 'inquiry' || p.status === 'quote' || p.amount == null) {
       return '<span class="badge badge--pending">' + esc(t('store.inquiry', l)) + '</span>';
-    }
-    if (p.discount) {
-      return '<span class="badge badge--discount">' +
-        esc(t('store.percentOff', l).replace('{n}', formatNumberLocale(p.discount, l))) + '</span>';
     }
     return '';
   }
@@ -184,15 +166,7 @@
         '<span class="price price--pending">' + esc(t('store.pricePending', l)) + '</span>' +
         '<span class="price__note">' + esc(t('store.pricePendingNote', l)) + '</span>';
     }
-    var compare = p.compareAt && p.compareAt > p.amount
-      ? '<span class="price__compare">' + esc(R.formatPrice(p.compareAt, l)) + '</span>'
-      : '';
-    var discount = '';
-    if (o.discount !== false && p.discount) {
-      discount = '<span class="price__discount">' +
-        esc(t('store.percentOff', l).replace('{n}', formatNumberLocale(p.discount, l))) + '</span>';
-    }
-    return '<span class="price">' + esc(R.formatPrice(p.amount, l)) + '</span>' + compare + discount;
+    return '<span class="price">' + esc(R.formatPrice(p.amount, l)) + '</span>';
   }
 
   function art(product, options) {
@@ -255,7 +229,7 @@
           '<p class="product-card__cat">' + cat + '</p>' +
           '<h3 class="product-card__title"><a href="' + esc(href) + '">' + esc(name) + '</a></h3>' +
           '<div class="product-card__foot">' +
-            '<div class="product-card__price">' + price(product, { lang: l, discount: false }) + '</div>' +
+            '<div class="product-card__price">' + price(product, { lang: l }) + '</div>' +
             add +
           '</div>' +
           '<p class="product-card__status"><span class="dot" aria-hidden="true"></span>' +
@@ -269,7 +243,6 @@
     card: card,
     price: price,
     badge: badge,
-    discountText: discountText,
     nameOf: nameOf,
     categoryOf: categoryOf,
     collectionOf: collectionOf,
