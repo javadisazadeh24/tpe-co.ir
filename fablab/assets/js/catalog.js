@@ -1,7 +1,8 @@
 /* ==========================================================================
    RAVAND FabLab — catalogue renderer
-   Shared card, price and fallback-art markup for the store and product pages.
-   Depends on config.js, i18n.js and app.js.
+   Shared card, price, responsive picture and placeholder markup for the
+   store, collection and product pages. Depends on config.js, i18n.js,
+   placeholder.js (optional but loaded by store pages) and app.js.
    ========================================================================== */
 (function () {
   'use strict';
@@ -10,9 +11,8 @@
   var R = window.RAVAND;
   var manifest = null;
 
-  function t(key, lang) { return R.t(key, lang); }
+  function t(key, l) { return R.t(key, l); }
   function esc(value) { return R.escapeHtml(value); }
-
   function lang() { return R.lang || CFG.defaultLang; }
 
   function nameOf(product, l) {
@@ -23,8 +23,35 @@
     return product.category[l || lang()] || product.category.fa || '';
   }
 
+  function collectionKey(product) {
+    return product.collection || '';
+  }
+
+  function collectionOf(product, l) {
+    var key = collectionKey(product);
+    if (!key) return '';
+    var value = t('collection.' + key + '.name', l || lang());
+    return value && value !== 'collection.' + key + '.name' ? value : key;
+  }
+
+  function altOf(product, file, l, index) {
+    var base = '';
+    if (product.imageAlt && typeof product.imageAlt === 'object') {
+      base = product.imageAlt[l || lang()] || product.imageAlt.fa || '';
+    }
+    if (!base) base = nameOf(product, l);
+    if (index && index > 0) {
+      base += ' — ' + t('product.gallery', l) + ' ' + R.formatNumber(index + 1, l);
+    }
+    return base;
+  }
+
+  function entryOf(product) {
+    return manifest ? manifest[product.slug] : null;
+  }
+
   function imageUrl(product, file) {
-    var entry = manifest && manifest[product.slug];
+    var entry = entryOf(product);
     var hash = entry && entry.hashes && entry.hashes[file];
     return CFG.productImage(product.slug, file) + (hash ? '?v=' + encodeURIComponent(hash) : '');
   }
@@ -43,8 +70,64 @@
   }
 
   function sizeOf(product, file) {
-    var entry = manifest ? manifest[product.slug] : null;
+    var entry = entryOf(product);
     return entry && entry.sizes ? entry.sizes[file] || null : null;
+  }
+
+  function webpVariants(product, file) {
+    var entry = entryOf(product);
+    var map = entry && entry.webp ? entry.webp[file] : null;
+    if (!map) return [];
+    return Object.keys(map)
+      .map(function (width) { return map[width]; })
+      .filter(function (variant) { return variant && variant.file && variant.width; })
+      .sort(function (a, b) { return a.width - b.width; });
+  }
+
+  function variantUrl(product, file, variant) {
+    var entry = entryOf(product);
+    var hash = entry && entry.hashes && entry.hashes[file];
+    return CFG.productImage(product.slug, variant.file) + (hash ? '?v=' + encodeURIComponent(hash) : '');
+  }
+
+  function srcsetOf(product, file) {
+    return webpVariants(product, file).map(function (variant) {
+      return variantUrl(product, file, variant) + ' ' + variant.width + 'w';
+    }).join(', ');
+  }
+
+  /* Responsive <picture>: WebP srcset from the generated variants, original
+     PNG/JPEG as the <img> fallback. Width/height always come from the real
+     image file, so the box keeps its ratio before load. */
+  function picture(product, file, options) {
+    var o = options || {};
+    var l = o.lang || lang();
+    var size = sizeOf(product, file);
+    var sizes = o.sizes || '(min-width: 1180px) 300px, (min-width: 641px) 45vw, 92vw';
+    var srcset = srcsetOf(product, file);
+    var dimensions = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
+    var loading = o.loading || 'lazy';
+    var priority = o.fetchpriority || (loading === 'eager' ? 'high' : 'auto');
+    var className = o.className ? ' class="' + esc(o.className) + '"' : '';
+    var alt = o.alt !== undefined ? o.alt : altOf(product, file, l, o.index);
+    var img = '<img' + className + ' src="' + esc(imageUrl(product, file)) + '" alt="' + esc(alt) + '"' +
+      dimensions + ' loading="' + loading + '" decoding="async" fetchpriority="' + priority + '" data-catalog-image>';
+    if (!srcset) return img;
+    return '<picture>' +
+      '<source type="image/webp" srcset="' + esc(srcset) + '" sizes="' + esc(sizes) + '">' +
+      img +
+      '</picture>';
+  }
+
+  function placeholder(className) {
+    var P = window.RAVAND_PLACEHOLDER;
+    if (!P) return '';
+    return P.markup({
+      logo: CFG.base + 'assets/brand/ravand-logo.png',
+      className: className || '',
+      label: t('brand.mark'),
+      labelKey: 'brand.mark'
+    });
   }
 
   function firstImage(product) {
@@ -52,20 +135,64 @@
     return files.length ? imageUrl(product, files[0]) : '';
   }
 
+  /* Small WebP rendition for the cart drawer; falls back to the source image. */
+  function thumbImage(product) {
+    var files = filesOf(product);
+    if (!files.length) return '';
+    var variants = webpVariants(product, files[0]);
+    if (!variants.length) return imageUrl(product, files[0]);
+    var pick = variants.filter(function (v) { return v.width >= 480; })[0] || variants[variants.length - 1];
+    return variantUrl(product, files[0], pick);
+  }
+
   function hasImages(product) {
     return filesOf(product).length > 0;
+  }
+
+  function formatNumberLocale(value, l) {
+    try {
+      return new Intl.NumberFormat(CFG.locale[l || lang()] || 'en-US', { maximumFractionDigits: 1 }).format(value);
+    } catch (e) {
+      return String(value);
+    }
   }
 
   function discountText(product, l) {
     var d = product.price && product.price.discount;
     if (!d || !product.price.amount) return '';
-    var number;
-    try {
-      number = new Intl.NumberFormat(CFG.locale[l || lang()] || 'en-US', { maximumFractionDigits: 1 }).format(d);
-    } catch (e) {
-      number = String(d);
+    return t('store.discountValue', l).replace('{n}', formatNumberLocale(d, l));
+  }
+
+  function badge(product, l) {
+    var p = product.price || {};
+    if (product.price_status === 'inquiry' || p.status === 'quote' || p.amount == null) {
+      return '<span class="badge badge--pending">' + esc(t('store.inquiry', l)) + '</span>';
     }
-    return t('store.discountValue', l).replace('{n}', number);
+    if (p.discount) {
+      return '<span class="badge badge--discount">' +
+        esc(t('store.percentOff', l).replace('{n}', formatNumberLocale(p.discount, l))) + '</span>';
+    }
+    return '';
+  }
+
+  function price(product, options) {
+    var o = options || {};
+    var l = o.lang || lang();
+    var p = product.price || {};
+    if (product.price_status === 'inquiry' || p.status === 'quote' || p.amount == null) {
+      return '' +
+        '<span class="price price--pending">' + esc(t('store.pricePending', l)) + '</span>' +
+        '<span class="price__note">' + esc(t('store.pricePendingNote', l)) + '</span>';
+    }
+    var compare = p.compareAt && p.compareAt > p.amount
+      ? '<span class="price__compare">' + esc(R.formatPrice(p.compareAt, l)) + '</span>'
+      : '';
+    var discount = '';
+    if (o.discount !== false && p.discount) {
+      discount = '<span class="price__discount">' +
+        esc(t('store.percentOff', l).replace('{n}', formatNumberLocale(p.discount, l))) + '</span>';
+    }
+    return '<span class="price">' + esc(R.formatPrice(p.amount, l)) + '</span>' + compare + discount;
   }
 
   function art(product, options) {
@@ -91,28 +218,6 @@
       '</div>';
   }
 
-  function badge(product, l) {
-    if (product.price && (product.price.status === 'quote' || product.price.amount == null)) {
-      return '<span class="badge badge--pending">' + esc(t('store.pricePending', l)) + '</span>';
-    }
-    return '';
-  }
-
-  function price(product, options) {
-    var o = options || {};
-    var l = o.lang || lang();
-    var p = product.price || {};
-    if (p.status === 'quote' || p.amount == null) {
-      return '' +
-        '<span class="price price--pending">' + esc(t('store.pricePending', l)) + '</span>' +
-        '<span class="price__note">' + esc(t('store.pricePendingNote', l)) + '</span>';
-    }
-    var compare = p.compareAt && p.compareAt > p.amount
-      ? '<span class="price__compare">' + esc(R.formatPrice(p.compareAt, l)) + '</span>'
-      : '';
-    return '<span class="price">' + esc(R.formatPrice(p.amount, l)) + '</span>' + compare;
-  }
-
   function card(product, options) {
     var o = options || {};
     var l = o.lang || lang();
@@ -120,31 +225,37 @@
     var href = o.href || R.productUrl(product.slug);
     var files = filesOf(product);
     var file = files.length ? files[0] : '';
-    var size = file ? sizeOf(product, file) : null;
-    var img = file
-      ? '<img src="' + esc(imageUrl(product, file)) + '" alt="' + esc(name) + '"' +
-          (size ? ' width="' + size.width + '" height="' + size.height + '"' : '') +
-          ' loading="lazy" decoding="async" data-catalog-image>'
-      : '';
+    var mediaInner = file
+      ? art(product, { className: 'product-art--card' }) +
+        picture(product, file, {
+          lang: l,
+          sizes: '(min-width: 1180px) 300px, (min-width: 641px) 45vw, 92vw'
+        })
+      : (placeholder('ravand-placeholder--card') || art(product, { className: 'product-art--card' }));
     var add = o.addButton === false ? '' :
       '<button class="product-card__add" type="button" data-catalog-add="' + esc(product.id) + '" ' +
         'aria-label="' + esc(t('store.addToRequest', l) + ' — ' + name) + '">' +
         '<svg aria-hidden="true"><use href="#icon-plus"></use></svg>' +
       '</button>';
+    var collection = collectionOf(product, l);
+    var cat = collection
+      ? '<span class="product-card__collection">' + esc(collection) + '</span>' +
+        '<span class="product-card__sep" aria-hidden="true"> · </span>' +
+        '<span>' + esc(categoryOf(product, l)) + '</span>'
+      : esc(categoryOf(product, l));
 
     return '' +
-      '<article class="product-card" data-product-id="' + esc(product.id) + '">' +
-        '<a class="product-card__media" href="' + esc(href) + '">' +
-          art(product, { className: 'product-art--card' }) +
-          img +
+      '<article class="product-card" data-product-id="' + esc(product.id) + '" data-collection="' + esc(collectionKey(product)) + '">' +
+        '<a class="product-card__media" href="' + esc(href) + '" aria-label="' + esc(t('common.viewDetails', l) + ' — ' + name) + '">' +
+          mediaInner +
           '<span class="product-card__badge">' + badge(product, l) + '</span>' +
           '<span class="product-card__arrow" aria-hidden="true"><svg><use href="#icon-arrow"></use></svg></span>' +
         '</a>' +
         '<div class="product-card__body">' +
-          '<p class="product-card__cat">' + esc(categoryOf(product, l)) + '</p>' +
+          '<p class="product-card__cat">' + cat + '</p>' +
           '<h3 class="product-card__title"><a href="' + esc(href) + '">' + esc(name) + '</a></h3>' +
           '<div class="product-card__foot">' +
-            '<div class="product-card__price">' + price(product, { lang: l }) + '</div>' +
+            '<div class="product-card__price">' + price(product, { lang: l, discount: false }) + '</div>' +
             add +
           '</div>' +
           '<p class="product-card__status"><span class="dot" aria-hidden="true"></span>' +
@@ -161,8 +272,16 @@
     discountText: discountText,
     nameOf: nameOf,
     categoryOf: categoryOf,
+    collectionOf: collectionOf,
+    collectionKey: collectionKey,
+    altOf: altOf,
+    picture: picture,
+    placeholder: placeholder,
+    srcsetOf: srcsetOf,
+    webpVariants: webpVariants,
     imageUrl: imageUrl,
     firstImage: firstImage,
+    thumbImage: thumbImage,
     filesOf: filesOf,
     sizeOf: sizeOf,
     hasImages: hasImages,

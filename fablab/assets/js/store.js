@@ -1,7 +1,8 @@
 /* ==========================================================================
    RAVAND FabLab — store page
-   Loads products.json + categories.json, then renders search, category
-   filters, sorting, request buttons and language-aware results.
+   Loads products.json, categories.json, collections.json and the image
+   manifest, then renders editorial-collection filters, technical category
+   filters, search, sorting, request buttons and language-aware results.
    ========================================================================== */
 (function () {
   'use strict';
@@ -13,8 +14,12 @@
   var state = {
     products: [],
     categories: [],
+    collections: [],
+    partner: null,
+    editorial: [],
     byId: {},
     query: '',
+    collection: 'all',
     category: 'all',
     sort: 'featured',
     ready: false,
@@ -27,6 +32,7 @@
   function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
   function t(key) { return R.t(key); }
   function lang() { return R.lang || CFG.defaultLang; }
+  function esc(value) { return R.escapeHtml(value); }
 
   function normalize(value) {
     return String(value == null ? '' : value)
@@ -39,13 +45,39 @@
       .trim();
   }
 
+  function collectionMeta(key) {
+    if (key === 'partner') return state.partner || { key: 'partner', name: { fa: 'محصول همکار', en: 'Partner product', ar: 'منتج شريك' } };
+    return state.collections.filter(function (c) { return c.key === key; })[0] || null;
+  }
+
+  function collectionName(key, l) {
+    var keyName = 'collection.' + key + '.name';
+    var label = R.t(keyName, l);
+    if (label && label !== keyName) return label;
+    var meta = collectionMeta(key);
+    if (!meta) return key;
+    return (meta.name && (meta.name[l || lang()] || meta.name.fa)) || key;
+  }
+
   function searchText(product) {
-    return normalize([
+    var parts = [
       product.name.fa, product.name.en, product.name.ar,
       product.category.fa, product.category.en, product.category.ar,
+      product.summary && product.summary.fa, product.summary && product.summary.en, product.summary && product.summary.ar,
       (product.categoryKeys || []).join(' '),
       product.slug
-    ].join(' '));
+    ];
+    if (product.collection) {
+      ['fa', 'en', 'ar'].forEach(function (l) { parts.push(collectionName(product.collection, l)); });
+    }
+    var tech = product.technical || {};
+    ['use', 'customization', 'material'].forEach(function (field) {
+      var value = tech[field];
+      if (value && typeof value === 'object') {
+        parts.push(value.fa, value.en, value.ar);
+      }
+    });
+    return normalize(parts.join(' '));
   }
 
   function productPrice(product) {
@@ -53,11 +85,26 @@
     return Number(product.price.amount);
   }
 
-  function matches(product) {
-    var categories = product.categoryKeys || [product.categoryKey];
-    if (state.category !== 'all' && categories.indexOf(state.category) === -1) return false;
+  function matchesQuery(product) {
     if (!state.query) return true;
     return searchText(product).indexOf(state.query) !== -1;
+  }
+
+  function matchesCategory(product, category) {
+    if (!category || category === 'all') return true;
+    var categories = product.categoryKeys || [product.categoryKey];
+    return categories.indexOf(category) !== -1;
+  }
+
+  function matchesCollection(product, collection) {
+    if (!collection || collection === 'all') return true;
+    return product.collection === collection;
+  }
+
+  function matches(product) {
+    if (!matchesCollection(product, state.collection)) return false;
+    if (!matchesCategory(product, state.category)) return false;
+    return matchesQuery(product);
   }
 
   function filtered() {
@@ -101,6 +148,8 @@
       else url.searchParams.delete('q');
       if (state.category !== 'all') url.searchParams.set('cat', state.category);
       else url.searchParams.delete('cat');
+      if (state.collection !== 'all') url.searchParams.set('collection', state.collection);
+      else url.searchParams.delete('collection');
       if (state.sort !== 'featured') url.searchParams.set('sort', state.sort);
       else url.searchParams.delete('sort');
       window.history.replaceState({}, '', url.pathname + url.search + url.hash);
@@ -112,9 +161,11 @@
       var params = new URLSearchParams(window.location.search);
       var q = params.get('q');
       var cat = params.get('cat');
+      var collection = params.get('collection') || params.get('col');
       var sort = params.get('sort');
       if (q) state.query = q;
       if (cat && cat !== 'all') state.category = cat;
+      if (collection && collection !== 'all') state.collection = collection;
       if (sort) state.sort = sort;
     } catch (e) { /* ignore */ }
   }
@@ -123,18 +174,31 @@
     return t('store.resultsOf').replace('{n}', R.formatNumber(count));
   }
 
+  function localizedUrl(base, l) {
+    var url = new URL(base);
+    url.searchParams.delete('lang');
+    if ((l || lang()) !== CFG.defaultLang) url.searchParams.set('lang', l || lang());
+    return url.href;
+  }
+
   function updateTitle() {
     try {
-      document.title = t('store.pageTitle') + ' — ' + t('store.title');
+      document.title = t('store.pageTitle') + ' | ' + t('store.title');
       var canonical = document.querySelector('link[rel="canonical"]');
-      if (canonical) {
-        var url = new URL(canonical.href);
-        url.searchParams.delete('lang');
-        if (lang() !== CFG.defaultLang) url.searchParams.set('lang', lang());
-        canonical.href = url.href;
-        var ogUrl = document.querySelector('meta[property="og:url"]');
-        if (ogUrl) ogUrl.setAttribute('content', url.href);
-      }
+      var href = canonical ? localizedUrl(canonical.href) : localizedUrl('https://tpe-co.ir/fablab/store/');
+      if (canonical) canonical.href = href;
+      var ogUrl = document.querySelector('meta[property="og:url"]');
+      if (ogUrl) ogUrl.setAttribute('content', href);
+      var ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute('content', t('store.pageTitle') + ' | ' + t('store.title'));
+      var ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute('content', t('store.schemaDescription'));
+      var desc = document.querySelector('meta[name="description"]');
+      if (desc) desc.setAttribute('content', t('store.schemaDescription'));
+      var twTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twTitle) twTitle.setAttribute('content', t('store.pageTitle') + ' | ' + t('store.title'));
+      var twDesc = document.querySelector('meta[name="twitter:description"]');
+      if (twDesc) twDesc.setAttribute('content', t('store.schemaDescription'));
     } catch (e) {}
   }
 
@@ -143,24 +207,43 @@
     if (!script) return;
     try {
       var structured = JSON.parse(script.textContent);
+      var pageUrl = localizedUrl('https://tpe-co.ir/fablab/store/');
       (structured['@graph'] || []).forEach(function (node) {
-        if (node['@type'] === 'CollectionPage') {
-          var canonical = new URL(node.url);
-          canonical.searchParams.delete('lang');
-          if (lang() !== CFG.defaultLang) canonical.searchParams.set('lang', lang());
-          node.url = canonical.href;
+        var types = [].concat(node['@type'] || []);
+        if (types.indexOf('CollectionPage') !== -1) {
+          node.url = pageUrl;
           node.name = t('store.pageTitle');
           node.description = t('store.schemaDescription');
-          var items = node.mainEntity && node.mainEntity.itemListElement || [];
-          items.forEach(function (item) {
-            var url = new URL(item.url);
-            var parts = url.pathname.split('/').filter(Boolean);
-            var slug = parts.pop();
-            var product = state.products.filter(function (candidate) { return candidate.slug === slug; })[0];
-            if (product) item.name = C.nameOf(product);
-            url.searchParams.delete('lang');
-            if (lang() !== CFG.defaultLang) url.searchParams.set('lang', lang());
-            item.url = url.href;
+          node.inLanguage = lang();
+          if (node.mainEntity) {
+            node.mainEntity.numberOfItems = state.products.length;
+          }
+        }
+        if (types.indexOf('WebPage') !== -1 || types.indexOf('WebSite') !== -1) {
+          if (types.indexOf('WebSite') === -1) {
+            node.url = pageUrl;
+            node.name = t('store.pageTitle');
+            node.description = t('store.schemaDescription');
+          }
+        }
+        if (types.indexOf('ItemList') !== -1) {
+          node.numberOfItems = state.products.length;
+          (node.itemListElement || []).forEach(function (item) {
+            var slug = (item.url || '').split('/').filter(Boolean).pop();
+            var product = state.byId[slug] || state.products.filter(function (p) { return p.slug === slug; })[0];
+            if (product) {
+              item.name = C.nameOf(product);
+              item.url = localizedUrl('https://tpe-co.ir/fablab/store/products/' + product.slug + '/');
+            } else if (item.url) {
+              item.url = localizedUrl(item.url);
+            }
+          });
+        }
+        if (types.indexOf('BreadcrumbList') !== -1) {
+          (node.itemListElement || []).forEach(function (item) {
+            if (item.position === 2) item.name = t('store.pageTitle');
+            else if (item.position === 1) item.name = t('brand.mark');
+            if (item.item) item.item = localizedUrl(item.item);
           });
         }
       });
@@ -168,29 +251,89 @@
     } catch (e) { /* keep static structured data if parsing fails */ }
   }
 
+  function chipMarkup(options) {
+    var active = options.active;
+    var dot = options.accent
+      ? '<span class="cat-chip__dot" aria-hidden="true" style="background:' + esc(options.accent) + '"></span>'
+      : '';
+    return '<button class="cat-chip' + (options.className ? ' ' + options.className : '') + (active ? ' is-active' : '') + '" type="button" ' +
+      'data-store-' + options.kind + '="' + esc(options.key) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
+      dot +
+      '<span>' + esc(options.name) + '</span>' +
+      '<span class="cat-chip__count">' + esc(R.formatNumber(options.count)) + '</span>' +
+    '</button>';
+  }
+
+  function renderCollections() {
+    if (!el.collections) return;
+    var items = [{
+      key: 'all',
+      name: t('store.collectionAll'),
+      accent: '',
+      count: state.products.filter(function (p) {
+        return matchesCategory(p, state.category) && matchesQuery(p);
+      }).length
+    }];
+    state.editorial.forEach(function (collection) {
+      items.push({
+        key: collection.key,
+        name: collectionName(collection.key),
+        accent: collection.accent,
+        count: state.products.filter(function (p) {
+          return p.collection === collection.key && matchesCategory(p, state.category) && matchesQuery(p);
+        }).length
+      });
+    });
+    if (state.partner) {
+      items.push({
+        key: 'partner',
+        name: collectionName('partner'),
+        accent: '#b6a06a',
+        count: state.products.filter(function (p) {
+          return p.collection === 'partner' && matchesCategory(p, state.category) && matchesQuery(p);
+        }).length
+      });
+    }
+    el.collections.innerHTML = items.map(function (item) {
+      return chipMarkup({
+        kind: 'collection',
+        key: item.key,
+        name: item.name,
+        accent: item.accent,
+        active: state.collection === item.key,
+        count: item.count,
+        className: 'cat-chip--collection'
+      });
+    }).join('');
+  }
+
   function renderCategories() {
     if (!el.categories) return;
-    var total = state.products.length;
     var items = [{
       key: 'all',
       name: t('store.categoryAll'),
-      count: total
+      count: state.products.filter(function (p) {
+        return matchesCollection(p, state.collection) && matchesQuery(p);
+      }).length
     }].concat(state.categories.map(function (cat) {
       return {
         key: cat.key,
         name: cat.name[lang()] || cat.name.fa,
-        count: state.products.filter(function (p) { return (p.categoryKeys || [p.categoryKey]).indexOf(cat.key) !== -1; }).length
+        count: state.products.filter(function (p) {
+          return matchesCollection(p, state.collection) && matchesQuery(p) &&
+            (p.categoryKeys || [p.categoryKey]).indexOf(cat.key) !== -1;
+        }).length
       };
     }));
 
     el.categories.innerHTML = items.map(function (cat) {
-      var active = state.category === cat.key;
-      return '' +
-        '<button class="cat-chip' + (active ? ' is-active' : '') + '" type="button" ' +
-          'data-store-cat="' + R.escapeHtml(cat.key) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
-          '<span>' + R.escapeHtml(cat.name) + '</span>' +
-          '<span class="cat-chip__count">' + R.escapeHtml(R.formatNumber(cat.count)) + '</span>' +
-        '</button>';
+      return chipMarkup({
+        kind: 'cat',
+        key: cat.key,
+        name: cat.name,
+        active: state.category === cat.key,
+        count: cat.count
+      });
     }).join('');
   }
 
@@ -235,18 +378,21 @@
   }
 
   function renderAll() {
+    renderCollections();
     renderCategories();
     render();
+  }
+
+  function setCollection(key) {
+    state.collection = key || 'all';
+    syncUrl();
+    renderAll();
   }
 
   function setCategory(key) {
     state.category = key || 'all';
     syncUrl();
     renderAll();
-    var active = $('[data-store-cat].is-active', el.categories);
-    if (active && active.scrollIntoView) {
-      active.scrollIntoView({ block: 'nearest', inline: 'center' });
-    }
   }
 
   function updateSearchClear() {
@@ -256,6 +402,7 @@
   function updateStats() {
     if (el.statProducts) el.statProducts.textContent = R.formatNumber(state.products.length);
     if (el.statCategories) el.statCategories.textContent = R.formatNumber(state.categories.length);
+    if (el.statCollections) el.statCollections.textContent = R.formatNumber(state.editorial.length);
   }
 
   function load() {
@@ -269,13 +416,20 @@
         if (!r.ok) throw new Error('categories');
         return r.json();
       }),
+      fetch(CFG.files.collectionsData).then(function (r) {
+        return r.ok ? r.json() : { collections: [] };
+      }).catch(function () { return { collections: [] }; }),
       fetch(CFG.files.imagesData + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) {
         return r.ok ? r.json() : { products: {} };
       }).catch(function () { return { products: {} }; })
     ]).then(function (data) {
       state.products = (data[0].products || []).slice();
       state.categories = (data[1].categories || []).slice().sort(function (a, b) { return a.order - b.order; });
-      C.setImageManifest(data[2] || { products: {} });
+      var collections = data[2] || {};
+      state.collections = (collections.collections || []).slice().sort(function (a, b) { return a.order - b.order; });
+      state.editorial = state.collections.slice();
+      state.partner = collections.partner || null;
+      C.setImageManifest(data[3] || { products: {} });
       state.byId = {};
       state.products.forEach(function (p) { state.byId[p.id] = p; });
       state.ready = true;
@@ -297,7 +451,7 @@
       window.location.href = CFG.productUrl(product.slug);
       return;
     }
-    var priced = product.price && product.price.amount != null;
+    var priced = product.price_status !== 'inquiry' && product.price && product.price.amount != null;
     R.cart.add({
       id: product.id,
       slug: product.slug,
@@ -306,14 +460,27 @@
       priceFinal: priced ? product.price.amount : null,
       pricingStatus: priced ? 'confirmed' : 'pending',
       category: product.category,
-      image: C.firstImage(product)
+      image: C.thumbImage(product)
     });
+  }
+
+  function resetFilters() {
+    state.query = '';
+    state.category = 'all';
+    state.collection = 'all';
+    state.sort = 'featured';
+    if (el.search) el.search.value = '';
+    if (el.sort) el.sort.value = 'featured';
+    updateSearchClear();
+    syncUrl();
+    renderAll();
   }
 
   function bind() {
     el.search = $('[data-store-search]');
     el.clearSearch = $('[data-store-search-clear]');
     el.sort = $('[data-store-sort]');
+    el.collections = $('[data-store-collections]');
     el.categories = $('[data-store-categories]');
     el.grid = $('[data-store-grid]');
     el.count = $('[data-store-count]');
@@ -323,6 +490,7 @@
     el.results = $('[data-store-results]');
     el.statProducts = $('[data-store-stat-products]');
     el.statCategories = $('[data-store-stat-categories]');
+    el.statCollections = $('[data-store-stat-collections]');
 
     if (el.search) {
       el.search.value = state.query;
@@ -330,7 +498,7 @@
         state.query = el.search.value.trim();
         updateSearchClear();
         syncUrl();
-        render();
+        renderAll();
       });
     }
 
@@ -340,7 +508,7 @@
         if (el.search) { el.search.value = ''; el.search.focus(); }
         updateSearchClear();
         syncUrl();
-        render();
+        renderAll();
       });
     }
 
@@ -350,6 +518,13 @@
         state.sort = el.sort.value;
         syncUrl();
         render();
+      });
+    }
+
+    if (el.collections) {
+      el.collections.addEventListener('click', function (e) {
+        var chip = e.target.closest('[data-store-collection]');
+        if (chip) setCollection(chip.getAttribute('data-store-collection'));
       });
     }
 
@@ -371,16 +546,7 @@
     }
 
     $$('[data-store-reset]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        state.query = '';
-        state.category = 'all';
-        state.sort = 'featured';
-        if (el.search) el.search.value = '';
-        if (el.sort) el.sort.value = 'featured';
-        updateSearchClear();
-        syncUrl();
-        renderAll();
-      });
+      btn.addEventListener('click', resetFilters);
     });
 
     document.addEventListener('ravand:langchange', function () {
