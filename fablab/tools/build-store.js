@@ -161,6 +161,7 @@ ${jsonLd(structured)}
         </div>
         <div class="store-editorial__grid" data-store-collection-cards role="list"
           aria-label="فهرست مجموعه‌های تحریریه" data-i18n-aria-label="store.collectionsGridLabel"></div>
+        <div class="store-editorial__marquee" data-store-collection-marquee aria-hidden="true"></div>
       </div>
     </section>
 

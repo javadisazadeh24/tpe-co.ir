@@ -255,7 +255,8 @@
     var dot = options.accent
       ? '<span class="cat-chip__dot" aria-hidden="true" style="background:' + esc(options.accent) + '"></span>'
       : '';
-    return '<button class="cat-chip' + (options.className ? ' ' + options.className : '') + (active ? ' is-active' : '') + '" type="button" ' +
+    var style = options.accent ? ' style="--collection-accent:' + esc(options.accent) + '"' : '';
+    return '<button class="cat-chip' + (options.className ? ' ' + options.className : '') + (active ? ' is-active' : '') + '" type="button"' + style + ' ' +
       'data-store-' + options.kind + '="' + esc(options.key) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
       dot +
       '<span>' + esc(options.name) + '</span>' +
@@ -364,12 +365,50 @@
       (intro ? '<p class="store-collection-intro__text">' + esc(intro) + '</p>' : '');
   }
 
+  var collectionObserver = null;
+
+  function observeCollectionCards() {
+    if (!el.collectionCards) return;
+    var cards = $$('.collection-card', el.collectionCards);
+    if (collectionObserver) {
+      collectionObserver.disconnect();
+      collectionObserver = null;
+    }
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!('IntersectionObserver' in window) || reduceMotion) {
+      cards.forEach(function (card) { card.classList.add('is-visible'); });
+      return;
+    }
+    collectionObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        collectionObserver.unobserve(entry.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    try {
+      cards.forEach(function (card) { collectionObserver.observe(card); });
+    } catch (e) {
+      cards.forEach(function (card) { card.classList.add('is-visible'); });
+    }
+  }
+
+  function renderCollectionMarquee() {
+    if (!el.collectionMarquee) return;
+    var names = state.editorial.map(function (meta) { return collectionName(meta.key, lang()); });
+    var sequence = names.concat(names);
+    el.collectionMarquee.innerHTML = '<div class="store-editorial__marquee-track">' +
+      sequence.map(function (name) { return '<span>' + esc(name) + '</span>'; }).join('') +
+      '</div>';
+  }
+
   function renderCollectionCards() {
     if (!el.collectionCards || !state.editorial.length) return;
     var l = lang();
     el.collectionCards.innerHTML = state.editorial.map(function (meta, index) {
       var count = state.products.filter(function (p) { return p.collection === meta.key; }).length;
-      return '<article class="collection-card" role="listitem" style="--collection-accent:' + esc(meta.accent || '#164D3B') + '">' +
+      return '<article class="collection-card" role="listitem" style="--collection-accent:' + esc(meta.accent || '#164D3B') + '; --i:' + index + '">' +
+        '<span class="collection-card__watermark" aria-hidden="true" dir="ltr">' + esc(meta.latin || '') + '</span>' +
         '<p class="collection-card__eyebrow">' +
           '<span class="collection-card__dot" aria-hidden="true"></span>' +
           '<span dir="ltr">' + esc(meta.latin || '') + '</span>' +
@@ -387,6 +426,8 @@
         '</div>' +
       '</article>';
     }).join('');
+    observeCollectionCards();
+    renderCollectionMarquee();
   }
 
   function render() {
@@ -462,15 +503,15 @@
   function load() {
     if (!window.fetch || !Promise.all) { state.error = true; render(); return; }
     Promise.all([
-      fetch(CFG.files.productsData).then(function (r) {
+      fetch(CFG.files.productsData, { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw new Error('products');
         return r.json();
       }),
-      fetch(CFG.files.categoriesData).then(function (r) {
+      fetch(CFG.files.categoriesData, { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw new Error('categories');
         return r.json();
       }),
-      fetch(CFG.files.collectionsData).then(function (r) {
+      fetch(CFG.files.collectionsData, { cache: 'no-cache' }).then(function (r) {
         return r.ok ? r.json() : { collections: [] };
       }).catch(function () { return { collections: [] }; }),
       fetch(CFG.files.imagesData + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) {
@@ -535,6 +576,7 @@
     el.sort = $('[data-store-sort]');
     el.collections = $('[data-store-collections]');
     el.collectionCards = $('[data-store-collection-cards]');
+    el.collectionMarquee = $('[data-store-collection-marquee]');
     el.categories = $('[data-store-categories]');
     el.collectionIntro = $('[data-store-collection-intro]');
     el.grid = $('[data-store-grid]');

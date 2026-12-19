@@ -40,6 +40,34 @@ function imageSrc(product, file) {
     (version ? '?v=' + encodeURIComponent(version) : '');
 }
 
+function webpVariants(product, file) {
+  const entry = imageManifest.products && imageManifest.products[product.slug];
+  const map = entry && entry.webp ? entry.webp[file] : null;
+  if (!map) return [];
+  return Object.keys(map)
+    .map((width) => map[width])
+    .filter((variant) => variant && variant.file && variant.width)
+    .sort((a, b) => a.width - b.width);
+}
+
+function variantSrc(product, file, variant) {
+  const entry = imageManifest.products && imageManifest.products[product.slug];
+  const version = entry && entry.hashes ? entry.hashes[file] || '' : '';
+  return '../../../assets/images/products/' + escapeHtml(product.slug) + '/' + escapeHtml(variant.file) +
+    (version ? '?v=' + encodeURIComponent(version) : '');
+}
+
+function picture(product, file, options) {
+  const o = options || {};
+  const size = sizeOf(product, file);
+  const dimensions = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
+  const img = '<img src="' + imageSrc(product, file) + '" alt="' + escapeHtml(o.alt || '') + '"' + dimensions +
+    ' loading="' + (o.loading || 'lazy') + '" fetchpriority="' + (o.fetchpriority || 'auto') + '" decoding="async" data-catalog-image>';
+  const srcset = webpVariants(product, file).map((variant) => variantSrc(product, file, variant) + ' ' + variant.width + 'w').join(', ');
+  if (!srcset) return img;
+  return '<picture><source type="image/webp" srcset="' + srcset + '" sizes="' + escapeHtml(o.sizes || '(min-width: 1180px) 620px, (min-width: 641px) 56vw, 92vw') + '">' + img + '</picture>';
+}
+
 function faText(value) {
   if (!value) return '';
   if (typeof value === 'string') return value;
@@ -156,23 +184,23 @@ function build(product) {
   ).join('');
   const galleryFrames = files.length
     ? files.map((file, index) => {
-        const size = sizeOf(product, file);
-        const sizeAttr = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
         return `<figure class="product-gallery__frame${index === 0 ? ' is-active' : ''}" data-frame="${index}">
                   ${staticArt(product, 'product-art--hero')}
-                  <img src="${imageSrc(product, file)}" alt="${escapeHtml(name)}، ${escapeHtml(category)}، تصویر ${index + 1}"${sizeAttr} loading="${index === 0 ? 'eager' : 'lazy'}" fetchpriority="${index === 0 ? 'high' : 'auto'}" decoding="async" data-catalog-image>
+                  ${picture(product, file, {
+                    alt: name + '، ' + category + '، تصویر ' + (index + 1),
+                    loading: index === 0 ? 'eager' : 'lazy',
+                    fetchpriority: index === 0 ? 'high' : 'auto'
+                  })}
                   <span class="product-gallery__frame-no" dir="ltr">${String(index + 1).padStart(2, '0')}</span>
                 </figure>`;
       }).join('')
     : '';
   const galleryThumbs = files.length > 1
     ? files.map((file, index) => {
-        const size = sizeOf(product, file);
-        const sizeAttr = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
         return `<button class="product-gallery__thumb${index === 0 ? ' is-active' : ''}" type="button" data-thumb="${index}" aria-pressed="${index === 0 ? 'true' : 'false'}">
                   <span class="sr-only">تصاویر محصول </span>
                   ${staticArt(product, 'product-art--thumb')}
-                  <img src="${imageSrc(product, file)}" alt=""${sizeAttr} loading="lazy" decoding="async" fetchpriority="auto" data-catalog-image>
+                  ${picture(product, file, { alt: '', sizes: '120px', loading: 'lazy' })}
                   <span class="product-gallery__thumb-no" dir="ltr">${String(index + 1).padStart(2, '0')}</span>
                 </button>`;
       }).join('')

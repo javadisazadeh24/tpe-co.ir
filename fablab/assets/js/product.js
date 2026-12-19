@@ -99,13 +99,16 @@
       '</figure>';
     }
     return files.map(function (file, index) {
-      var size = C.sizeOf(product, file);
-      var sizeAttr = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
       return '' +
         '<figure class="product-gallery__frame' + (index === state.thumb ? ' is-active' : '') + '" data-frame="' + index + '">' +
           placeholder('ravand-placeholder--hero') +
-          '<img class="zoom-image" src="' + esc(C.imageUrl(product, file)) + '" alt="' + esc(nameOf(product) + ' — ' + R.formatNumber(index + 1)) + '" ' + sizeAttr +
-            ' loading="' + (index === state.thumb ? 'eager' : 'lazy') + '" decoding="async" fetchpriority="' + (index === state.thumb ? 'high' : 'auto') + '" data-catalog-image>' +
+          C.picture(product, file, {
+            className: 'zoom-image',
+            alt: nameOf(product) + ' — ' + R.formatNumber(index + 1),
+            sizes: '(min-width: 1180px) 620px, (min-width: 641px) 56vw, 92vw',
+            loading: index === state.thumb ? 'eager' : 'lazy',
+            fetchpriority: index === state.thumb ? 'high' : 'auto'
+          }) +
           '<span class="product-gallery__frame-no" dir="ltr">' + esc(String(index + 1).padStart(2, '0')) + '</span>' +
         '</figure>';
     }).join('');
@@ -116,14 +119,12 @@
     var files = C.filesOf(product);
     if (files.length < 2) return '';
     return files.map(function (file, index) {
-      var size = C.sizeOf(product, file);
-      var sizeAttr = size ? ' width="' + size.width + '" height="' + size.height + '"' : '';
       return '' +
         '<button class="product-gallery__thumb' + (index === state.thumb ? ' is-active' : '') + '" type="button" ' +
           'data-thumb="' + index + '" aria-pressed="' + (index === state.thumb ? 'true' : 'false') + '">' +
           '<span class="sr-only">' + esc(t('product.gallery')) + ' ' + esc(R.formatNumber(index + 1)) + '</span>' +
           placeholder('ravand-placeholder--thumb') +
-          '<img src="' + esc(C.imageUrl(product, file)) + '" alt="" ' + sizeAttr + ' loading="lazy" decoding="async" data-catalog-image>' +
+          C.picture(product, file, { alt: '', sizes: '120px', loading: 'lazy' }) +
           '<span class="product-gallery__thumb-no" dir="ltr">' + esc(String(index + 1).padStart(2, '0')) + '</span>' +
         '</button>';
     }).join('');
@@ -514,7 +515,7 @@
     if (!slug) { showMissing(); return; }
     if (!window.fetch) { showMissing(); return; }
 
-    fetch(CFG.files.productsData).then(function (response) {
+    fetch(CFG.files.productsData, { cache: 'no-cache' }).then(function (response) {
       if (!response.ok) throw new Error('products');
       return response.json();
     }).then(function (data) {
