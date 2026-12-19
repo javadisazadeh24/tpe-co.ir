@@ -87,7 +87,7 @@
 
   function matchesQuery(product) {
     if (!state.query) return true;
-    return searchText(product).indexOf(state.query) !== -1;
+    return searchText(product).indexOf(normalize(state.query)) !== -1;
   }
 
   function matchesCategory(product, category) {
@@ -119,13 +119,6 @@
         if (pa == null) return 1;
         if (pb == null) return -1;
         return state.sort === 'price-asc' ? pa - pb : pb - pa;
-      }
-
-      if (state.sort === 'discount') {
-        var da = a.price && a.price.discount ? a.price.discount : 0;
-        var db = b.price && b.price.discount ? b.price.discount : 0;
-        if (da !== db) return db - da;
-        return a.order - b.order;
       }
 
       if (state.sort === 'name') {
@@ -337,6 +330,38 @@
     }).join('');
   }
 
+  function renderCollectionIntro() {
+    if (!el.collectionIntro) return;
+    if (!state.collection || state.collection === 'all') {
+      el.collectionIntro.hidden = true;
+      el.collectionIntro.innerHTML = '';
+      return;
+    }
+    var meta = collectionMeta(state.collection);
+    if (!meta) {
+      el.collectionIntro.hidden = true;
+      el.collectionIntro.innerHTML = '';
+      return;
+    }
+    var l = lang();
+    function pick(value) {
+      if (!value) return '';
+      return typeof value === 'object' ? (value[l] || value.fa || '') : String(value);
+    }
+    var slogan = pick(meta.slogan);
+    var intro = pick(meta.intro) || pick(meta.note);
+    el.collectionIntro.hidden = false;
+    el.collectionIntro.style.setProperty('--collection-accent', meta.accent || '#164D3B');
+    el.collectionIntro.innerHTML =
+      '<p class="store-collection-intro__eyebrow">' +
+        '<span class="store-collection-intro__dot" aria-hidden="true"></span>' +
+        '<span dir="ltr">' + esc(meta.latin || '') + '</span>' +
+      '</p>' +
+      '<h3 class="store-collection-intro__title">' + esc(collectionName(state.collection, l)) + '</h3>' +
+      (slogan ? '<p class="store-collection-intro__slogan">' + esc(slogan) + '</p>' : '') +
+      (intro ? '<p class="store-collection-intro__text">' + esc(intro) + '</p>' : '');
+  }
+
   function render() {
     if (!el.grid) return;
 
@@ -380,6 +405,7 @@
   function renderAll() {
     renderCollections();
     renderCategories();
+    renderCollectionIntro();
     render();
   }
 
@@ -456,7 +482,6 @@
       id: product.id,
       slug: product.slug,
       title: product.name,
-      priceOriginal: product.price ? product.price.compareAt : null,
       priceFinal: priced ? product.price.amount : null,
       pricingStatus: priced ? 'confirmed' : 'pending',
       category: product.category,
@@ -482,6 +507,7 @@
     el.sort = $('[data-store-sort]');
     el.collections = $('[data-store-collections]');
     el.categories = $('[data-store-categories]');
+    el.collectionIntro = $('[data-store-collection-intro]');
     el.grid = $('[data-store-grid]');
     el.count = $('[data-store-count]');
     el.empty = $('[data-store-empty]');

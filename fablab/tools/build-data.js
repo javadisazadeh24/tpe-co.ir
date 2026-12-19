@@ -53,8 +53,9 @@ const raw = readConst('PRODUCTS');
 const catEn = readConst('CAT_EN');
 const catAr = readConst('CAT_AR');
 
-/* Locally authored copy, category assignments and purchase options must
-   survive a rebuild from the external price list. We merge by slug. */
+/* Locally approved data must survive a rebuild from an external price list.
+   The repository products.json is the source of truth: everything except the
+   identity and ordering of a product is preserved by slug. */
 const dataDir = path.resolve(__dirname, '..', 'assets', 'data');
 const existingBySlug = {};
 try {
@@ -69,8 +70,10 @@ try {
 function copyLocal(previous) {
   const out = {};
   if (!previous) return out;
-  ['description', 'technical', 'seo', 'featured', 'categoryKeys', 'contentReview',
-    'woodBaseOptions', 'woodBaseReview'].forEach((key) => {
+  ['name', 'category', 'summary', 'description', 'technical', 'seo', 'price',
+    'price_status', 'collection', 'partner', 'imageAlt', 'contentFlags',
+    'contentReview', 'featured', 'categoryKeys', 'woodBaseOptions',
+    'woodBaseReview', 'images', 'availability'].forEach((key) => {
     if (previous[key] !== undefined) out[key] = previous[key];
   });
   return out;
@@ -168,10 +171,10 @@ const categories = categoryOrder.map((key, i) => ({
 }));
 
 const out = {
-  schema: 2,
-  updated: '2026-12-12',
+  schema: 3,
+  updated: '2026-12-19',
   currency: 'IRT',
-  note: 'Prices are in Toman and come from the supplied RAVAND store list. Product photographs are PNG files under assets/images/products/{slug}/ (slots 1.png–3.png); assets/data/product-images.json lists files that actually exist. Locally authored stories, technical details, SEO fields, category assignments, content review notes and wood base options are preserved by slug.',
+  note: 'Prices are in Toman. Existing entries keep their approved pricing, collection, partner, inquiry and content fields by slug; the repository products.json is the source of truth. Product photographs and WebP derivatives are listed in assets/data/product-images.json.',
   products
 };
 

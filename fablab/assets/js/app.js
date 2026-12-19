@@ -223,7 +223,6 @@
       id: item.id,
       slug: item.slug,
       title: item.title && typeof item.title === 'object' ? item.title : { fa: String(item.title || ''), en: String(item.title || ''), ar: String(item.title || '') },
-      priceOriginal: item.priceOriginal === undefined ? null : item.priceOriginal,
       priceFinal: item.priceFinal === undefined ? null : item.priceFinal,
       pricingStatus: item.pricingStatus || (item.priceFinal === null || item.priceFinal === undefined ? 'pending' : 'confirmed'),
       woodBase: item.woodBase || null,

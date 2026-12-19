@@ -110,13 +110,10 @@ function staticArt(product, className) {
 function staticPrice(product) {
   const p = product.price || {};
   if (p.status === 'quote' || p.amount == null) {
-    return '<span class="price price--pending">در حال تعیین قیمت</span>' +
-      '<span class="price__note">جهت استعلام قیمت تماس بگیرید</span>';
+    return '<span class="price price--pending">استعلام قیمت</span>' +
+      '<span class="price__note">برای استعلام قیمت و ثبت درخواست با روند تماس بگیرید.</span>';
   }
-  const compare = p.compareAt && p.compareAt > p.amount
-    ? '<span class="price__compare">' + faPrice(p.compareAt) + '</span>'
-    : '';
-  return '<span class="price">' + faPrice(p.amount) + '</span>' + compare;
+  return '<span class="price">' + faPrice(p.amount) + '</span>';
 }
 
 function offer(product, url) {
@@ -177,6 +174,10 @@ function build(product) {
                 </button>`;
       }).join('')
     : '';
+  const baseOffer = offer(product, url);
+  if (baseOffer && product.woodBaseOptions && product.woodBaseOptions.length) {
+    baseOffer.description = 'قیمت پایه با پایهٔ چوب روس؛ قیمت پایهٔ گردو پس از استعلام اعلام می‌شود.';
+  }
   const productSchema = {
     '@type': 'Product',
     '@id': url + '#product',
@@ -186,9 +187,7 @@ function build(product) {
     description: story,
     url,
     brand: { '@type': 'Brand', name: 'RAVAND' },
-    offers: product.woodBaseOptions && product.woodBaseOptions.length
-      ? undefined
-      : (offer(product, url) || undefined)
+    offers: baseOffer || undefined
   };
   if (files.length) productSchema.image = files.map((file) => image.replace(/[^/]+$/, file));
   if (!productSchema.offers) delete productSchema.offers;
@@ -370,7 +369,7 @@ ${jsonLd(structured)}
       </div>
 
       <div class="product-missing" data-product-missing hidden>
-        <h1 data-i18n="product.notFound">محصول پیدا نشد</h1>
+        <h2 data-i18n="product.notFound">محصول پیدا نشد</h2>
         <p data-i18n="product.notFoundText">ممکن است این محصول جابه‌جا شده باشد. به فروشگاه بازگردید.</p>
         <a class="btn btn--primary" href="../../" data-i18n="product.backToStore">بازگشت به فروشگاه</a>
       </div>
