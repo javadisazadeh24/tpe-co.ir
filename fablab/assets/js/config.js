@@ -19,6 +19,16 @@
     return url.replace(/([^:]\/)\/+/g, '$1');
   }
 
+  function currentLang() {
+    var lang = document.documentElement && document.documentElement.getAttribute('lang');
+    return ['fa', 'en', 'ar'].indexOf(lang) !== -1 ? lang : 'fa';
+  }
+
+  function localizedStore(lang) {
+    var language = lang || currentLang();
+    return clean(base + 'store/' + (language === 'fa' ? '' : language + '/'));
+  }
+
   var config = {
     version: '1.1.0',
     base: clean(base),
@@ -162,12 +172,24 @@
       return clean(base + 'assets/images/products/' + slug + '/' + file);
     },
 
+    storeUrl: localizedStore,
+
     productUrl: function (slug) {
       return clean(base + 'store/products/' + slug + '/');
     },
 
+    localizedProductUrl: function (slug, lang) {
+      var language = lang || currentLang();
+      return clean(localizedStore(language) + 'products/' + slug + '/');
+    },
+
     collectionUrl: function (key) {
       return key === 'partner' ? clean(base + 'store/?collection=partner') : clean(base + 'store/collections/' + key + '/');
+    },
+
+    localizedCollectionUrl: function (key, lang) {
+      var store = localizedStore(lang);
+      return key === 'partner' ? clean(store + '?collection=partner') : clean(store + 'collections/' + key + '/');
     }
   };
 

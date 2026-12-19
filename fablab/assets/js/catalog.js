@@ -196,7 +196,11 @@
     var o = options || {};
     var l = o.lang || lang();
     var name = nameOf(product, l);
-    var href = o.href || R.productUrl(product.slug);
+    var summary = product.summary && (product.summary[l] || product.summary.fa) || '';
+    var localizedStorePage = /\/store\//.test(window.location.pathname);
+    var href = o.href || (localizedStorePage && CFG.localizedProductUrl
+      ? CFG.localizedProductUrl(product.slug, l)
+      : R.productUrl(product.slug));
     var files = filesOf(product);
     var file = files.length ? files[0] : '';
     var mediaInner = file
@@ -212,8 +216,11 @@
         '<svg aria-hidden="true"><use href="#icon-plus"></use></svg>' +
       '</button>';
     var collection = collectionOf(product, l);
+    var collectionHref = localizedStorePage && CFG.localizedCollectionUrl
+      ? CFG.localizedCollectionUrl(collectionKey(product), l)
+      : CFG.collectionUrl(collectionKey(product));
     var cat = collection
-      ? '<span class="product-card__collection">' + esc(collection) + '</span>' +
+      ? '<a class="product-card__collection" href="' + esc(collectionHref) + '">' + esc(collection) + '</a>' +
         '<span class="product-card__sep" aria-hidden="true"> · </span>' +
         '<span>' + esc(categoryOf(product, l)) + '</span>'
       : esc(categoryOf(product, l));
@@ -228,6 +235,7 @@
         '<div class="product-card__body">' +
           '<p class="product-card__cat">' + cat + '</p>' +
           '<h3 class="product-card__title"><a href="' + esc(href) + '">' + esc(name) + '</a></h3>' +
+          '<p class="product-card__summary">' + esc(summary) + '</p>' +
           '<div class="product-card__foot">' +
             '<div class="product-card__price">' + price(product, { lang: l }) + '</div>' +
             add +

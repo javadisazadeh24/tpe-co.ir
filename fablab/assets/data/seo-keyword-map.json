@@ -1,0 +1,3278 @@
+{
+  "schema": 1,
+  "generatedFrom": [
+    "assets/data/products.json",
+    "assets/data/categories.json",
+    "assets/data/collections.json"
+  ],
+  "evidenceNote": "Keyword opportunities are inferred separately per language from approved catalog language and page intent. No Search Console export, search volume, difficulty, or ranking positions are included.",
+  "entries": [
+    {
+      "type": "product",
+      "id": "chabahar-watchtower",
+      "url": {
+        "fa": "/fablab/store/products/chabahar-watchtower/",
+        "en": "/fablab/store/en/products/chabahar-watchtower/",
+        "ar": "/fablab/store/ar/products/chabahar-watchtower/"
+      },
+      "primaryKeyword": {
+        "fa": "چشم مکران | تندیس برج مراقبت دریایی چابهار",
+        "en": "The Eye of Makran — Chabahar Maritime Watchtower",
+        "ar": "تمثال برج المراقبة البحرية في تشابهار"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "تندیس و المان",
+          "بازآفرینی برج مراقبت دریایی چابهار، در نقطه‌ای که سرزمین ایران به آب‌های آزاد پیوند می‌خورد."
+        ],
+        "en": [
+          "Sculptures & Trophies",
+          "A re-creation of the Chabahar maritime watchtower, where Iranian land meets the open waters."
+        ],
+        "ar": [
+          "منحوتات وتذكارات",
+          "إعادة تصوّر لبرج المراقبة البحرية في تشابهار، عند النقطة التي تتصل فيها أرض إيران بالمياه المفتوحة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "تندیس برج مراقبت دریایی چابهار | اقتدار | فروشگاه روند",
+        "en": "Chabahar Maritime Watchtower | Power Collection | RAVAND Store",
+        "ar": "تمثال برج المراقبة البحرية في تشابهار | الاقتدار | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "چشم مکران | تندیس برج مراقبت دریایی چابهار | اقتدار | فروشگاه روند",
+        "en": "The Eye of Makran — Chabahar Maritime Watchtower | Power | RAVAND Store",
+        "ar": "تمثال برج المراقبة البحرية في تشابهار | الاقتدار | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "بازآفرینی برج مراقبت دریایی چابهار، در نقطه‌ای که سرزمین ایران به آب‌های آزاد پیوند می‌خورد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A re-creation of the Chabahar maritime watchtower, where Iranian land meets the open waters. Price, details and request options at the RAVAND store.",
+        "ar": "إعادة تصوّر لبرج المراقبة البحرية في تشابهار، عند النقطة التي تتصل فيها أرض إيران بالمياه المفتوحة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "بازآفرینی برج مراقبت دریایی چابهار، در نقطه‌ای که سرزمین ایران به آب‌های آزاد پیوند می‌خورد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A re-creation of the Chabahar maritime watchtower, where Iranian land meets the open waters. Price, details and request options at the RAVAND store.",
+        "ar": "إعادة تصوّر لبرج المراقبة البحرية في تشابهار، عند النقطة التي تتصل فيها أرض إيران بالمياه المفتوحة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "rise-up-unity-fist",
+      "url": {
+        "fa": "/fablab/store/products/rise-up-unity-fist/",
+        "en": "/fablab/store/en/products/rise-up-unity-fist/",
+        "ar": "/fablab/store/ar/products/rise-up-unity-fist/"
+      },
+      "primaryKeyword": {
+        "fa": "میثاق | تندیس باید برخاست؛ مشت قاعد شهید",
+        "en": "Mithaq — Rise Up – Unity Fist",
+        "ar": "منحوتة «يجب النهوض» – قبضة الوحدة"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "تندیس و المان",
+          "ترکیب مشت گره‌کرده، انگشتر و پرچم سه‌رنگ ایران، ساختار بصری تندیس «میثاق» را شکل می‌دهد."
+        ],
+        "en": [
+          "Sculptures & Trophies",
+          "A clenched fist, a ring and the three-coloured flag of Iran shape the visual structure of the “Mithaq” sculpture."
+        ],
+        "ar": [
+          "منحوتات وتذكارات",
+          "تشكّل قبضة مضمومة وخاتم وعلم إيران ثلاثي الألوان البنية البصرية لمنحوتة «ميثاق»."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "تندیس باید برخاست؛ مشت قاعد شهید | اقتدار | فروشگاه روند",
+        "en": "Rise Up – Unity Fist | Power Collection | RAVAND Store",
+        "ar": "منحوتة «يجب النهوض» – قبضة الوحدة | الاقتدار | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "میثاق | تندیس باید برخاست؛ مشت قاعد شهید | اقتدار | فروشگاه روند",
+        "en": "Mithaq — Rise Up – Unity Fist | Power | RAVAND Store",
+        "ar": "منحوتة «يجب النهوض» – قبضة الوحدة | الاقتدار | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "ترکیب مشت گره‌کرده، انگشتر و پرچم سه‌رنگ ایران، ساختار بصری تندیس «میثاق» را شکل می‌دهد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A clenched fist, a ring and the three-coloured flag of Iran shape the visual structure of the “Mithaq”… Price, details and request options at the RAVAND store.",
+        "ar": "تشكّل قبضة مضمومة وخاتم وعلم إيران ثلاثي الألوان البنية البصرية لمنحوتة «ميثاق». السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "ترکیب مشت گره‌کرده، انگشتر و پرچم سه‌رنگ ایران، ساختار بصری تندیس «میثاق» را شکل می‌دهد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A clenched fist, a ring and the three-coloured flag of Iran shape the visual structure of the “Mithaq”… Price, details and request options at the RAVAND store.",
+        "ar": "تشكّل قبضة مضمومة وخاتم وعلم إيران ثلاثي الألوان البنية البصرية لمنحوتة «ميثاق». السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "grace-of-my-lord",
+      "url": {
+        "fa": "/fablab/store/products/grace-of-my-lord/",
+        "en": "/fablab/store/en/products/grace-of-my-lord/",
+        "ar": "/fablab/store/ar/products/grace-of-my-lord/"
+      },
+      "primaryKeyword": {
+        "fa": "فضل | المان «هذا من فضل ربی»",
+        "en": "Fazl — This Is by the Grace of My Lord",
+        "ar": "مجسم «هذا من فضل ربي»"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "تندیس مذهبی",
+          "تندیس «فضل» با عبارت «هٰذَا مِنْ فَضْلِ رَبِّی»، یادآور لحظه‌ای‌ست که در میان تمام دستاوردهایمان مکث می‌کنیم و به یاد می‌آوریم که هرچه داریم، از لطف اوست."
+        ],
+        "en": [
+          "Religious Sculpture",
+          "The “Fadl” sculpture, bearing the words “This is by the grace of my Lord”, recalls the moment when, amid all our achievements, we pause and remember that everything we have is His…"
+        ],
+        "ar": [
+          "منحوتة دينية",
+          "منحوتة «فضل» بعبارة «هٰذَا مِنْ فَضْلِ رَبِّي»، تذكّرنا باللحظة التي نتوقف فيها وسط كل إنجازاتنا، ونتذكر أن كل ما لدينا من فضله."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "المان «هذا من فضل ربی» | ایمان | فروشگاه روند",
+        "en": "This Is by the Grace of My Lord | Faith Collection | RAVAND Store",
+        "ar": "مجسم «هذا من فضل ربي» | الإيمان | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "فضل | المان «هذا من فضل ربی» | ایمان | فروشگاه روند",
+        "en": "Fazl — This Is by the Grace of My Lord | Faith | RAVAND Store",
+        "ar": "مجسم «هذا من فضل ربي» | الإيمان | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "تندیس «فضل» با عبارت «هٰذَا مِنْ فَضْلِ رَبِّی»، یادآور لحظه‌ای‌ست که در میان تمام دستاوردهایمان مکث می‌کنیم و به ی… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The “Fadl” sculpture, bearing the words “This is by the grace of my Lord”, recalls the moment when, ami… Price, details and request options at the RAVAND store.",
+        "ar": "منحوتة «فضل» بعبارة «هٰذَا مِنْ فَضْلِ رَبِّي»، تذكّرنا باللحظة التي نتوقف فيها وسط كل إنجازاتنا، ونتذكر أن كل ما لدي… السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "تندیس «فضل» با عبارت «هٰذَا مِنْ فَضْلِ رَبِّی»، یادآور لحظه‌ای‌ست که در میان تمام دستاوردهایمان مکث می‌کنیم و به ی… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The “Fadl” sculpture, bearing the words “This is by the grace of my Lord”, recalls the moment when, ami… Price, details and request options at the RAVAND store.",
+        "ar": "منحوتة «فضل» بعبارة «هٰذَا مِنْ فَضْلِ رَبِّي»، تذكّرنا باللحظة التي نتوقف فيها وسط كل إنجازاتنا، ونتذكر أن كل ما لدي… السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "growth-development",
+      "url": {
+        "fa": "/fablab/store/products/growth-development/",
+        "en": "/fablab/store/en/products/growth-development/",
+        "ar": "/fablab/store/ar/products/growth-development/"
+      },
+      "primaryKeyword": {
+        "fa": "بالندگی | المان رشد و توسعه",
+        "en": "Balandeghi — Growth & Development",
+        "ar": "مجسم النمو والتطوير"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "تندیس و المان",
+          "در تندیس «بالندگی»، خطی طلایی از میان ساختارهای پیچیده می‌گذرد و در بالاترین نقطه به بال‌هایی گشوده می‌رسد."
+        ],
+        "en": [
+          "Sculptures & Trophies",
+          "In the “Growth” sculpture, a golden line passes through intricate structures and reaches open wings at its highest point."
+        ],
+        "ar": [
+          "منحوتات وتذكارات",
+          "في منحوتة «النماء»، يمر خط ذهبي بين بُنى معقّدة ويصل عند أعلى نقطة إلى أجنحة مفتوحة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "المان رشد و توسعه | اقتدار | فروشگاه روند",
+        "en": "Growth & Development | Power Collection | RAVAND Store",
+        "ar": "مجسم النمو والتطوير | الاقتدار | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "بالندگی | المان رشد و توسعه | اقتدار | فروشگاه روند",
+        "en": "Balandeghi — Growth & Development | Power | RAVAND Store",
+        "ar": "مجسم النمو والتطوير | الاقتدار | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "در تندیس «بالندگی»، خطی طلایی از میان ساختارهای پیچیده می‌گذرد و در بالاترین نقطه به بال‌هایی گشوده می‌رسد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "In the “Growth” sculpture, a golden line passes through intricate structures and reaches open wings at… Price, details and request options at the RAVAND store.",
+        "ar": "في منحوتة «النماء»، يمر خط ذهبي بين بُنى معقّدة ويصل عند أعلى نقطة إلى أجنحة مفتوحة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "در تندیس «بالندگی»، خطی طلایی از میان ساختارهای پیچیده می‌گذرد و در بالاترین نقطه به بال‌هایی گشوده می‌رسد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "In the “Growth” sculpture, a golden line passes through intricate structures and reaches open wings at… Price, details and request options at the RAVAND store.",
+        "ar": "في منحوتة «النماء»، يمر خط ذهبي بين بُنى معقّدة ويصل عند أعلى نقطة إلى أجنحة مفتوحة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "peace-freedom",
+      "url": {
+        "fa": "/fablab/store/products/peace-freedom/",
+        "en": "/fablab/store/en/products/peace-freedom/",
+        "ar": "/fablab/store/ar/products/peace-freedom/"
+      },
+      "primaryKeyword": {
+        "fa": "آواز رهایی | المان صلح و آزادی",
+        "en": "Avaz-e Rahayi — Peace & Freedom",
+        "ar": "مجسم السلام والحرية"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "تندیس و المان",
+          "تجسم آرزویی مشترک میان انسان‌ها برای زندگی در جهانی آرام و آزاد."
+        ],
+        "en": [
+          "Sculptures & Trophies",
+          "An embodiment of a shared human longing to live in a peaceful, free world."
+        ],
+        "ar": [
+          "منحوتات وتذكارات",
+          "تجسيد لرغبة مشتركة بين البشر في العيش في عالم هادئ وحر."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "المان صلح و آزادی | اقتدار | فروشگاه روند",
+        "en": "Peace & Freedom | Power Collection | RAVAND Store",
+        "ar": "مجسم السلام والحرية | الاقتدار | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "آواز رهایی | المان صلح و آزادی | اقتدار | فروشگاه روند",
+        "en": "Avaz-e Rahayi — Peace & Freedom | Power | RAVAND Store",
+        "ar": "مجسم السلام والحرية | الاقتدار | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "تجسم آرزویی مشترک میان انسان‌ها برای زندگی در جهانی آرام و آزاد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "An embodiment of a shared human longing to live in a peaceful, free world. Price, details and request options at the RAVAND store.",
+        "ar": "تجسيد لرغبة مشتركة بين البشر في العيش في عالم هادئ وحر. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "تجسم آرزویی مشترک میان انسان‌ها برای زندگی در جهانی آرام و آزاد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "An embodiment of a shared human longing to live in a peaceful, free world. Price, details and request options at the RAVAND store.",
+        "ar": "تجسيد لرغبة مشتركة بين البشر في العيش في عالم هادئ وحر. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "chabahar-martian-mountains",
+      "url": {
+        "fa": "/fablab/store/products/chabahar-martian-mountains/",
+        "en": "/fablab/store/en/products/chabahar-martian-mountains/",
+        "ar": "/fablab/store/ar/products/chabahar-martian-mountains/"
+      },
+      "primaryKeyword": {
+        "fa": "سرزمین مریخی | تندیس کوه‌های مریخی چابهار",
+        "en": "Sarzamin-e Marykhi — Chabahar Martian Mountains",
+        "ar": "مجسم جبال تشابهار المريخية"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "تندیس و المان",
+          "بازآفرینی یکی از چشم‌اندازهای شگفت‌انگیز ایران."
+        ],
+        "en": [
+          "Sculptures & Trophies",
+          "A re-creation of one of Iran’s remarkable landscapes."
+        ],
+        "ar": [
+          "منحوتات وتذكارات",
+          "إعادة تصوّر لأحد المشاهد الطبيعية المذهلة في إيران."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "تندیس کوه‌های مریخی چابهار | اقتدار | فروشگاه روند",
+        "en": "Chabahar Martian Mountains | Power Collection | RAVAND Store",
+        "ar": "مجسم جبال تشابهار المريخية | الاقتدار | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "سرزمین مریخی | تندیس کوه‌های مریخی چابهار | اقتدار | فروشگاه روند",
+        "en": "Sarzamin-e Marykhi — Chabahar Martian Mountains | Power | RAVAND Store",
+        "ar": "مجسم جبال تشابهار المريخية | الاقتدار | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "بازآفرینی یکی از چشم‌اندازهای شگفت‌انگیز ایران. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A re-creation of one of Iran’s remarkable landscapes. Price, details and request options at the RAVAND store.",
+        "ar": "إعادة تصوّر لأحد المشاهد الطبيعية المذهلة في إيران. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "بازآفرینی یکی از چشم‌اندازهای شگفت‌انگیز ایران. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A re-creation of one of Iran’s remarkable landscapes. Price, details and request options at the RAVAND store.",
+        "ar": "إعادة تصوّر لأحد المشاهد الطبيعية المذهلة في إيران. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "mawkeb-sculpture",
+      "url": {
+        "fa": "/fablab/store/products/mawkeb-sculpture/",
+        "en": "/fablab/store/en/products/mawkeb-sculpture/",
+        "ar": "/fablab/store/ar/products/mawkeb-sculpture/"
+      },
+      "primaryKeyword": {
+        "fa": "قرار | المان موکب",
+        "en": "Gharar — Mawkeb Sculpture",
+        "ar": "مجسم الموكب"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "تندیس مذهبی",
+          "یادگاری از مسیر دلدادگی و مهمان‌نوازی بی‌چشمداشت."
+        ],
+        "en": [
+          "Religious Sculpture",
+          "A keepsake from a path of devotion and selfless hospitality."
+        ],
+        "ar": [
+          "منحوتة دينية",
+          "تذكار من طريق التعلق والضيافة بلا مقابل."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "المان موکب | ایمان | فروشگاه روند",
+        "en": "Mawkeb Sculpture | Faith Collection | RAVAND Store",
+        "ar": "مجسم الموكب | الإيمان | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "قرار | المان موکب | ایمان | فروشگاه روند",
+        "en": "Gharar — Mawkeb Sculpture | Faith | RAVAND Store",
+        "ar": "مجسم الموكب | الإيمان | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "یادگاری از مسیر دلدادگی و مهمان‌نوازی بی‌چشمداشت. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A keepsake from a path of devotion and selfless hospitality. Price, details and request options at the RAVAND store.",
+        "ar": "تذكار من طريق التعلق والضيافة بلا مقابل. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "یادگاری از مسیر دلدادگی و مهمان‌نوازی بی‌چشمداشت. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A keepsake from a path of devotion and selfless hospitality. Price, details and request options at the RAVAND store.",
+        "ar": "تذكار من طريق التعلق والضيافة بلا مقابل. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "alam-sculpture",
+      "url": {
+        "fa": "/fablab/store/products/alam-sculpture/",
+        "en": "/fablab/store/en/products/alam-sculpture/",
+        "ar": "/fablab/store/ar/products/alam-sculpture/"
+      },
+      "primaryKeyword": {
+        "fa": "بیرق | المان علم",
+        "en": "Beyraq — Alam Sculpture",
+        "ar": "مجسم العَلَم"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "تندیس مذهبی",
+          "«بیرق» با الهام از علم عزاداری، نشانی از ارادت به سیدالشهدا و یادآور قامت استوار علمدار کربلاست."
+        ],
+        "en": [
+          "Religious Sculpture",
+          "“The Banner”, inspired by the mourning alam, is a sign of devotion to Imam Hussein and recalls the steadfast stature of the standard-bearer of Karbala."
+        ],
+        "ar": [
+          "منحوتة دينية",
+          "«البيرق»، مستوحى من العَلَم الحسيني، علامة على الولاء للإمام الحسين ويستحضر قامة حامل لواء كربلاء الثابتة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "المان علم | ایمان | فروشگاه روند",
+        "en": "Alam Sculpture | Faith Collection | RAVAND Store",
+        "ar": "مجسم العَلَم | الإيمان | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "بیرق | المان علم | ایمان | فروشگاه روند",
+        "en": "Beyraq — Alam Sculpture | Faith | RAVAND Store",
+        "ar": "مجسم العَلَم | الإيمان | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "«بیرق» با الهام از علم عزاداری، نشانی از ارادت به سیدالشهدا و یادآور قامت استوار علمدار کربلاست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "“The Banner”, inspired by the mourning alam, is a sign of devotion to Imam Hussein and recalls the stea… Price, details and request options at the RAVAND store.",
+        "ar": "«البيرق»، مستوحى من العَلَم الحسيني، علامة على الولاء للإمام الحسين ويستحضر قامة حامل لواء كربلاء الثابتة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "«بیرق» با الهام از علم عزاداری، نشانی از ارادت به سیدالشهدا و یادآور قامت استوار علمدار کربلاست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "“The Banner”, inspired by the mourning alam, is a sign of devotion to Imam Hussein and recalls the stea… Price, details and request options at the RAVAND store.",
+        "ar": "«البيرق»، مستوحى من العَلَم الحسيني، علامة على الولاء للإمام الحسين ويستحضر قامة حامل لواء كربلاء الثابتة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "decorative-persian-sword",
+      "url": {
+        "fa": "/fablab/store/products/decorative-persian-sword/",
+        "en": "/fablab/store/en/products/decorative-persian-sword/",
+        "ar": "/fablab/store/ar/products/decorative-persian-sword/"
+      },
+      "primaryKeyword": {
+        "fa": "عدل | المان شمشیر",
+        "en": "Adl — Decorative Persian Sword",
+        "ar": "مجسم السيف الفارسي الزخرفي"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "تندیس مذهبی",
+          "اثری نمادین با الهام از مفاهیم عدالت، جوانمردی و حق‌طلبی."
+        ],
+        "en": [
+          "Religious Sculpture",
+          "A symbolic work inspired by justice, chivalry and the pursuit of truth."
+        ],
+        "ar": [
+          "منحوتة دينية",
+          "عمل رمزي مستوحى من مفاهيم العدل والفتوة وطلب الحق."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "المان شمشیر | ایمان | فروشگاه روند",
+        "en": "Decorative Persian Sword | Faith Collection | RAVAND Store",
+        "ar": "مجسم السيف الفارسي الزخرفي | الإيمان | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "عدل | المان شمشیر | ایمان | فروشگاه روند",
+        "en": "Adl — Decorative Persian Sword | Faith | RAVAND Store",
+        "ar": "مجسم السيف الفارسي الزخرفي | الإيمان | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "اثری نمادین با الهام از مفاهیم عدالت، جوانمردی و حق‌طلبی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A symbolic work inspired by justice, chivalry and the pursuit of truth. Price, details and request options at the RAVAND store.",
+        "ar": "عمل رمزي مستوحى من مفاهيم العدل والفتوة وطلب الحق. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "اثری نمادین با الهام از مفاهیم عدالت، جوانمردی و حق‌طلبی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A symbolic work inspired by justice, chivalry and the pursuit of truth. Price, details and request options at the RAVAND store.",
+        "ar": "عمل رمزي مستوحى من مفاهيم العدل والفتوة وطلب الحق. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "kihan-kalhor-line-art",
+      "url": {
+        "fa": "/fablab/store/products/kihan-kalhor-line-art/",
+        "en": "/fablab/store/en/products/kihan-kalhor-line-art/",
+        "ar": "/fablab/store/ar/products/kihan-kalhor-line-art/"
+      },
+      "primaryKeyword": {
+        "fa": "ساز خاموش | لاین‌آرت کیهان کلهر",
+        "en": "Saz-e Khamoosh — Kihan Kalhor Line Art",
+        "ar": "فن خطي لكيهان كلهر"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "لاین‌آرت",
+          "روایتی خطی از کیهان کلهر و پیوند او با کمانچه."
+        ],
+        "en": [
+          "Line Art",
+          "A linear portrait of Kihan Kalhor and his bond with the kamancheh."
+        ],
+        "ar": [
+          "فن خطي",
+          "بورتريه خطي لكيهان كلهر وارتباطه بالكمانجة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "لاین‌آرت کیهان کلهر | سکوت | فروشگاه روند",
+        "en": "Kihan Kalhor Line Art | Silence Collection | RAVAND Store",
+        "ar": "فن خطي لكيهان كلهر | الصمت | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "ساز خاموش | لاین‌آرت کیهان کلهر | سکوت | فروشگاه روند",
+        "en": "Saz-e Khamoosh — Kihan Kalhor Line Art | Silence | RAVAND Store",
+        "ar": "فن خطي لكيهان كلهر | الصمت | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "روایتی خطی از کیهان کلهر و پیوند او با کمانچه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A linear portrait of Kihan Kalhor and his bond with the kamancheh. Price, details and request options at the RAVAND store.",
+        "ar": "بورتريه خطي لكيهان كلهر وارتباطه بالكمانجة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "روایتی خطی از کیهان کلهر و پیوند او با کمانچه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A linear portrait of Kihan Kalhor and his bond with the kamancheh. Price, details and request options at the RAVAND store.",
+        "ar": "بورتريه خطي لكيهان كلهر وارتباطه بالكمانجة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "female-barista-line-art",
+      "url": {
+        "fa": "/fablab/store/products/female-barista-line-art/",
+        "en": "/fablab/store/en/products/female-barista-line-art/",
+        "ar": "/fablab/store/ar/products/female-barista-line-art/"
+      },
+      "primaryKeyword": {
+        "fa": "جرعه | لاین‌آرت باریستای خانم",
+        "en": "Jor'e — Female Barista Line Art",
+        "ar": "فن خطي لباريستا"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "لاین‌آرت",
+          "تصویری از ظرافت دست‌هایی که روز بسیاری از آدم‌ها را با عطر قهوه آغاز می‌کنند."
+        ],
+        "en": [
+          "Line Art",
+          "A portrait of the delicacy of hands that begin many people’s day with the aroma of coffee."
+        ],
+        "ar": [
+          "فن خطي",
+          "صورة لرهافة أيدٍ تبدأ يوم كثيرين بعطر القهوة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "لاین‌آرت باریستای خانم | سکوت | فروشگاه روند",
+        "en": "Female Barista Line Art | Silence Collection | RAVAND Store",
+        "ar": "فن خطي لباريستا | الصمت | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "جرعه | لاین‌آرت باریستای خانم | سکوت | فروشگاه روند",
+        "en": "Jor'e — Female Barista Line Art | Silence | RAVAND Store",
+        "ar": "فن خطي لباريستا | الصمت | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "تصویری از ظرافت دست‌هایی که روز بسیاری از آدم‌ها را با عطر قهوه آغاز می‌کنند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A portrait of the delicacy of hands that begin many people’s day with the aroma of coffee. Price, details and request options at the RAVAND store.",
+        "ar": "صورة لرهافة أيدٍ تبدأ يوم كثيرين بعطر القهوة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "تصویری از ظرافت دست‌هایی که روز بسیاری از آدم‌ها را با عطر قهوه آغاز می‌کنند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A portrait of the delicacy of hands that begin many people’s day with the aroma of coffee. Price, details and request options at the RAVAND store.",
+        "ar": "صورة لرهافة أيدٍ تبدأ يوم كثيرين بعطر القهوة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "female-doctor-line-art",
+      "url": {
+        "fa": "/fablab/store/products/female-doctor-line-art/",
+        "en": "/fablab/store/en/products/female-doctor-line-art/",
+        "ar": "/fablab/store/ar/products/female-doctor-line-art/"
+      },
+      "primaryKeyword": {
+        "fa": "التیام | لاین‌آرت پزشک خانم",
+        "en": "Eltiyam — Female Doctor Line Art",
+        "ar": "فن خطي لطبيبة"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "لاین‌آرت",
+          "ادای احترامی به کسانی که بخش مهمی از زندگی خود را صرف آرام کردن درد دیگران می‌کنند."
+        ],
+        "en": [
+          "Line Art",
+          "A tribute to those who devote a major part of their lives to easing others’ pain."
+        ],
+        "ar": [
+          "فن خطي",
+          "تحية لمن يكرّسون جزءًا مهمًا من حياتهم لتخفيف آلام الآخرين."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "لاین‌آرت پزشک خانم | سکوت | فروشگاه روند",
+        "en": "Female Doctor Line Art | Silence Collection | RAVAND Store",
+        "ar": "فن خطي لطبيبة | الصمت | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "التیام | لاین‌آرت پزشک خانم | سکوت | فروشگاه روند",
+        "en": "Eltiyam — Female Doctor Line Art | Silence | RAVAND Store",
+        "ar": "فن خطي لطبيبة | الصمت | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "ادای احترامی به کسانی که بخش مهمی از زندگی خود را صرف آرام کردن درد دیگران می‌کنند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A tribute to those who devote a major part of their lives to easing others’ pain. Price, details and request options at the RAVAND store.",
+        "ar": "تحية لمن يكرّسون جزءًا مهمًا من حياتهم لتخفيف آلام الآخرين. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "ادای احترامی به کسانی که بخش مهمی از زندگی خود را صرف آرام کردن درد دیگران می‌کنند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A tribute to those who devote a major part of their lives to easing others’ pain. Price, details and request options at the RAVAND store.",
+        "ar": "تحية لمن يكرّسون جزءًا مهمًا من حياتهم لتخفيف آلام الآخرين. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "male-doctor-line-art",
+      "url": {
+        "fa": "/fablab/store/products/male-doctor-line-art/",
+        "en": "/fablab/store/en/products/male-doctor-line-art/",
+        "ar": "/fablab/store/ar/products/male-doctor-line-art/"
+      },
+      "primaryKeyword": {
+        "fa": "نبض | لاین‌آرت پزشک آقا",
+        "en": "Nabz — Male Doctor Line Art",
+        "ar": "فن خطي لطبيب"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "لاین‌آرت",
+          "در سکوت اتاق معاینه، پزشک لحظه‌ای مکث می‌کند تا صدای قلبی را بشنود."
+        ],
+        "en": [
+          "Line Art",
+          "In the quiet of the examination room, the doctor pauses for a moment to listen to a heartbeat."
+        ],
+        "ar": [
+          "فن خطي",
+          "في صمت غرفة الفحص، يتوقف الطبيب لحظة لينصت إلى نبض قلب."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "لاین‌آرت پزشک آقا | ایمان | فروشگاه روند",
+        "en": "Male Doctor Line Art | Faith Collection | RAVAND Store",
+        "ar": "فن خطي لطبيب | الإيمان | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "نبض | لاین‌آرت پزشک آقا | ایمان | فروشگاه روند",
+        "en": "Nabz — Male Doctor Line Art | Faith | RAVAND Store",
+        "ar": "فن خطي لطبيب | الإيمان | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "در سکوت اتاق معاینه، پزشک لحظه‌ای مکث می‌کند تا صدای قلبی را بشنود. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "In the quiet of the examination room, the doctor pauses for a moment to listen to a heartbeat. Price, details and request options at the RAVAND store.",
+        "ar": "في صمت غرفة الفحص، يتوقف الطبيب لحظة لينصت إلى نبض قلب. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "در سکوت اتاق معاینه، پزشک لحظه‌ای مکث می‌کند تا صدای قلبی را بشنود. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "In the quiet of the examination room, the doctor pauses for a moment to listen to a heartbeat. Price, details and request options at the RAVAND store.",
+        "ar": "في صمت غرفة الفحص، يتوقف الطبيب لحظة لينصت إلى نبض قلب. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "muhammad-calligraphy-wall-art",
+      "url": {
+        "fa": "/fablab/store/products/muhammad-calligraphy-wall-art/",
+        "en": "/fablab/store/en/products/muhammad-calligraphy-wall-art/",
+        "ar": "/fablab/store/ar/products/muhammad-calligraphy-wall-art/"
+      },
+      "primaryKeyword": {
+        "fa": "خاتم | تابلوی نام حضرت محمد (ص)",
+        "en": "Khatam — Muhammad Calligraphy Wall Art",
+        "ar": "لوحة خط اسم النبي محمد ﷺ"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور دیواری",
+          "تابلوی «خاتم» با جلوه‌ای هنری از نام پیامبر اکرم (ص)، یادآور مهربانی، رحمت و زیبایی اخلاق اوست."
+        ],
+        "en": [
+          "Wall Décor",
+          "The “Khatam” panel offers an artistic rendering of the name of Prophet Muhammad (PBUH), recalling his kindness, mercy and beautiful character."
+        ],
+        "ar": [
+          "ديكور جداري",
+          "لوحة «الخاتم» بعرض فني لاسم النبي محمد ﷺ، تستحضر لطفه ورحمته وجمال أخلاقه."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "تابلوی نام حضرت محمد (ص) | ایمان | فروشگاه روند",
+        "en": "Muhammad Calligraphy Wall Art | Faith Collection | RAVAND Store",
+        "ar": "لوحة خط اسم النبي محمد ﷺ | الإيمان | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "خاتم | تابلوی نام حضرت محمد (ص) | ایمان | فروشگاه روند",
+        "en": "Khatam — Muhammad Calligraphy Wall Art | Faith | RAVAND Store",
+        "ar": "لوحة خط اسم النبي محمد ﷺ | الإيمان | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "تابلوی «خاتم» با جلوه‌ای هنری از نام پیامبر اکرم (ص)، یادآور مهربانی، رحمت و زیبایی اخلاق اوست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The “Khatam” panel offers an artistic rendering of the name of Prophet Muhammad (PBUH), recalling his k… Price, details and request options at the RAVAND store.",
+        "ar": "لوحة «الخاتم» بعرض فني لاسم النبي محمد ﷺ، تستحضر لطفه ورحمته وجمال أخلاقه. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "تابلوی «خاتم» با جلوه‌ای هنری از نام پیامبر اکرم (ص)، یادآور مهربانی، رحمت و زیبایی اخلاق اوست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The “Khatam” panel offers an artistic rendering of the name of Prophet Muhammad (PBUH), recalling his k… Price, details and request options at the RAVAND store.",
+        "ar": "لوحة «الخاتم» بعرض فني لاسم النبي محمد ﷺ، تستحضر لطفه ورحمته وجمال أخلاقه. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "butterfly-hair-clip",
+      "url": {
+        "fa": "/fablab/store/products/butterfly-hair-clip/",
+        "en": "/fablab/store/en/products/butterfly-hair-clip/",
+        "ar": "/fablab/store/ar/products/butterfly-hair-clip/"
+      },
+      "primaryKeyword": {
+        "fa": "پرنیان | کلیپس موی پروانه‌ای",
+        "en": "Parnian — Butterfly Hair Clip",
+        "ar": "مشبك شعر على شكل فراشة"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری",
+          "کلیپس «پرنیان» با الهام از ظرافت بال‌های پروانه، جلوه‌ای خیال‌انگیز به موهایت می‌دهد."
+        ],
+        "en": [
+          "Accessories",
+          "Inspired by the delicacy of butterfly wings, the “Parnian” clip lends a dreamlike touch to your hair."
+        ],
+        "ar": [
+          "إكسسوارات",
+          "مستوحى من رقة أجنحة الفراشة، يمنح مشبك «برنيان» لمسة حالمة لشعرك."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "کلیپس موی پروانه‌ای | آن‌سو | فروشگاه روند",
+        "en": "Butterfly Hair Clip | Beyond Collection | RAVAND Store",
+        "ar": "مشبك شعر على شكل فراشة | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "پرنیان | کلیپس موی پروانه‌ای | آن‌سو | فروشگاه روند",
+        "en": "Parnian — Butterfly Hair Clip | Beyond | RAVAND Store",
+        "ar": "مشبك شعر على شكل فراشة | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "کلیپس «پرنیان» با الهام از ظرافت بال‌های پروانه، جلوه‌ای خیال‌انگیز به موهایت می‌دهد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "Inspired by the delicacy of butterfly wings, the “Parnian” clip lends a dreamlike touch to your hair. Price, details and request options at the RAVAND store.",
+        "ar": "مستوحى من رقة أجنحة الفراشة، يمنح مشبك «برنيان» لمسة حالمة لشعرك. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "کلیپس «پرنیان» با الهام از ظرافت بال‌های پروانه، جلوه‌ای خیال‌انگیز به موهایت می‌دهد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "Inspired by the delicacy of butterfly wings, the “Parnian” clip lends a dreamlike touch to your hair. Price, details and request options at the RAVAND store.",
+        "ar": "مستوحى من رقة أجنحة الفراشة، يمنح مشبك «برنيان» لمسة حالمة لشعرك. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "cat-kanzashi",
+      "url": {
+        "fa": "/fablab/store/products/cat-kanzashi/",
+        "en": "/fablab/store/en/products/cat-kanzashi/",
+        "ar": "/fablab/store/ar/products/cat-kanzashi/"
+      },
+      "primaryKeyword": {
+        "fa": "میو | کانزاشی گربه",
+        "en": "Mio — Cat Kanzashi",
+        "ar": "زينة شعر كانزاشي بشكل قطة"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری",
+          "ترکیبی از ظرافت اکسسوری‌های سنتی ژاپنی و بازیگوشی دنیای گربه‌ها."
+        ],
+        "en": [
+          "Accessories",
+          "A blend of the elegance of traditional Japanese accessories and the playfulness of the cat world."
+        ],
+        "ar": [
+          "إكسسوارات",
+          "مزيج من أناقة الإكسسوارات اليابانية التقليدية ومرح عالم القطط."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "کانزاشی گربه | آن‌سو | فروشگاه روند",
+        "en": "Cat Kanzashi | Beyond Collection | RAVAND Store",
+        "ar": "زينة شعر كانزاشي بشكل قطة | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "میو | کانزاشی گربه | آن‌سو | فروشگاه روند",
+        "en": "Mio — Cat Kanzashi | Beyond | RAVAND Store",
+        "ar": "زينة شعر كانزاشي بشكل قطة | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "ترکیبی از ظرافت اکسسوری‌های سنتی ژاپنی و بازیگوشی دنیای گربه‌ها. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A blend of the elegance of traditional Japanese accessories and the playfulness of the cat world. Price, details and request options at the RAVAND store.",
+        "ar": "مزيج من أناقة الإكسسوارات اليابانية التقليدية ومرح عالم القطط. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "ترکیبی از ظرافت اکسسوری‌های سنتی ژاپنی و بازیگوشی دنیای گربه‌ها. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A blend of the elegance of traditional Japanese accessories and the playfulness of the cat world. Price, details and request options at the RAVAND store.",
+        "ar": "مزيج من أناقة الإكسسوارات اليابانية التقليدية ومرح عالم القطط. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "hajizadeh-figure",
+      "url": {
+        "fa": "/fablab/store/products/hajizadeh-figure/",
+        "en": "/fablab/store/en/products/hajizadeh-figure/",
+        "ar": "/fablab/store/ar/products/hajizadeh-figure/"
+      },
+      "primaryKeyword": {
+        "fa": "ماندگار | اکشن فیگور سردار حاجی‌زاده",
+        "en": "Mandegar — General Hajizadeh Figure",
+        "ar": "مجسم شخصية الفريق حاجي‌زاده"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "تندیس و المان",
+          "فیگوری یادبود از امیرعلی حاجی‌زاده، یکی از چهره‌های نظامی تاریخ معاصر ایران."
+        ],
+        "en": [
+          "Sculptures & Trophies",
+          "A commemorative figure of Amir Ali Hajizadeh, one of the military figures of Iran’s contemporary history."
+        ],
+        "ar": [
+          "منحوتات وتذكارات",
+          "مجسم تذكاري لأمير علي حاجي زاده، أحد الوجوه العسكرية في تاريخ إيران المعاصر."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "اکشن فیگور سردار حاجی‌زاده | اقتدار | فروشگاه روند",
+        "en": "General Hajizadeh Figure | Power Collection | RAVAND Store",
+        "ar": "مجسم شخصية الفريق حاجي‌زاده | الاقتدار | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "ماندگار | اکشن فیگور سردار حاجی‌زاده | اقتدار | فروشگاه روند",
+        "en": "Mandegar — General Hajizadeh Figure | Power | RAVAND Store",
+        "ar": "مجسم شخصية الفريق حاجي‌زاده | الاقتدار | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "فیگوری یادبود از امیرعلی حاجی‌زاده، یکی از چهره‌های نظامی تاریخ معاصر ایران. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A commemorative figure of Amir Ali Hajizadeh, one of the military figures of Iran’s contemporary histor… Price, details and request options at the RAVAND store.",
+        "ar": "مجسم تذكاري لأمير علي حاجي زاده، أحد الوجوه العسكرية في تاريخ إيران المعاصر. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "فیگوری یادبود از امیرعلی حاجی‌زاده، یکی از چهره‌های نظامی تاریخ معاصر ایران. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A commemorative figure of Amir Ali Hajizadeh, one of the military figures of Iran’s contemporary histor… Price, details and request options at the RAVAND store.",
+        "ar": "مجسم تذكاري لأمير علي حاجي زاده، أحد الوجوه العسكرية في تاريخ إيران المعاصر. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "persian-pomegranate-lady",
+      "url": {
+        "fa": "/fablab/store/products/persian-pomegranate-lady/",
+        "en": "/fablab/store/en/products/persian-pomegranate-lady/",
+        "ar": "/fablab/store/ar/products/persian-pomegranate-lady/"
+      },
+      "primaryKeyword": {
+        "fa": "ناردخت | اکشن فیگور بانوی ایرانی با انار",
+        "en": "Nardokht — Persian Pomegranate Lady Figure",
+        "ar": "مجسم سيدة إيرانية مع رمانة"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "در باغی میان خیال و خاطره، ناردخت نگهبان آرزوهایی‌ست که در دل دانه‌های انار پنهان شده‌اند."
+        ],
+        "en": [
+          "Desk Décor",
+          "In a garden between imagination and memory, Nardokht guards the wishes hidden in pomegranate seeds."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "في حديقة بين الخيال والذكرى، تحرس ناردخت أمنيات مخبأة في بذور الرمان."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "اکشن فیگور بانوی ایرانی با انار | افسانه | فروشگاه روند",
+        "en": "Persian Pomegranate Lady Figure | Myth Collection | RAVAND Store",
+        "ar": "مجسم سيدة إيرانية مع رمانة | الأسطورة | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "ناردخت | اکشن فیگور بانوی ایرانی با انار | افسانه | فروشگاه روند",
+        "en": "Nardokht — Persian Pomegranate Lady Figure | Myth | RAVAND Store",
+        "ar": "مجسم سيدة إيرانية مع رمانة | الأسطورة | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "در باغی میان خیال و خاطره، ناردخت نگهبان آرزوهایی‌ست که در دل دانه‌های انار پنهان شده‌اند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "In a garden between imagination and memory, Nardokht guards the wishes hidden in pomegranate seeds. Price, details and request options at the RAVAND store.",
+        "ar": "في حديقة بين الخيال والذكرى، تحرس ناردخت أمنيات مخبأة في بذور الرمان. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "در باغی میان خیال و خاطره، ناردخت نگهبان آرزوهایی‌ست که در دل دانه‌های انار پنهان شده‌اند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "In a garden between imagination and memory, Nardokht guards the wishes hidden in pomegranate seeds. Price, details and request options at the RAVAND store.",
+        "ar": "في حديقة بين الخيال والذكرى، تحرس ناردخت أمنيات مخبأة في بذور الرمان. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "no-face-figure",
+      "url": {
+        "fa": "/fablab/store/products/no-face-figure/",
+        "en": "/fablab/store/en/products/no-face-figure/",
+        "ar": "/fablab/store/ar/products/no-face-figure/"
+      },
+      "primaryKeyword": {
+        "fa": "نوفیس | اکشن فیگور نو‌فیس؛ شهر اشباح",
+        "en": "No-Face — No-Face / Spirited Away Figure",
+        "ar": "مجسم نو-فيس من فيلم المخطوفة"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "مهمان خاموش دنیای شهر اشباح، با نقابی سفید و حضوری مرموز."
+        ],
+        "en": [
+          "Desk Décor",
+          "The silent guest of the Spirit World, with a white mask and a mysterious presence."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "الضيف الصامت لعالم الأرواح، بقناع أبيض وحضور غامض."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "اکشن فیگور نو‌فیس؛ شهر اشباح | آن‌سو | فروشگاه روند",
+        "en": "No-Face / Spirited Away Figure | Beyond Collection | RAVAND Store",
+        "ar": "مجسم نو-فيس من فيلم المخطوفة | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "نوفیس | اکشن فیگور نو‌فیس؛ شهر اشباح | آن‌سو | فروشگاه روند",
+        "en": "No-Face — No-Face / Spirited Away Figure | Beyond | RAVAND Store",
+        "ar": "مجسم نو-فيس من فيلم المخطوفة | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "مهمان خاموش دنیای شهر اشباح، با نقابی سفید و حضوری مرموز. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The silent guest of the Spirit World, with a white mask and a mysterious presence. Price, details and request options at the RAVAND store.",
+        "ar": "الضيف الصامت لعالم الأرواح، بقناع أبيض وحضور غامض. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "مهمان خاموش دنیای شهر اشباح، با نقابی سفید و حضوری مرموز. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The silent guest of the Spirit World, with a white mask and a mysterious presence. Price, details and request options at the RAVAND store.",
+        "ar": "الضيف الصامت لعالم الأرواح، بقناع أبيض وحضور غامض. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "sophie-figure",
+      "url": {
+        "fa": "/fablab/store/products/sophie-figure/",
+        "en": "/fablab/store/en/products/sophie-figure/",
+        "ar": "/fablab/store/ar/products/sophie-figure/"
+      },
+      "primaryKeyword": {
+        "fa": "سوفی | اکشن فیگور سوفی",
+        "en": "Sophie — Sophie Figure",
+        "ar": "مجسم صوفي"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "دختر کلاه‌دوزی که با ورود به قلعه‌ای متحرک، شجاعت پنهان در وجودش را کشف کرد."
+        ],
+        "en": [
+          "Desk Décor",
+          "The hat-maker girl who, on entering a moving castle, discovered the courage hidden within her."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "فتاة صانعة القبعات التي اكتشفت، بدخولها قلعة متحركة، الشجاعة المخبأة داخلها."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "اکشن فیگور سوفی | آن‌سو | فروشگاه روند",
+        "en": "Sophie Figure | Beyond Collection | RAVAND Store",
+        "ar": "مجسم صوفي | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "سوفی | اکشن فیگور سوفی | آن‌سو | فروشگاه روند",
+        "en": "Sophie — Sophie Figure | Beyond | RAVAND Store",
+        "ar": "مجسم صوفي | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "دختر کلاه‌دوزی که با ورود به قلعه‌ای متحرک، شجاعت پنهان در وجودش را کشف کرد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The hat-maker girl who, on entering a moving castle, discovered the courage hidden within her. Price, details and request options at the RAVAND store.",
+        "ar": "فتاة صانعة القبعات التي اكتشفت، بدخولها قلعة متحركة، الشجاعة المخبأة داخلها. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "دختر کلاه‌دوزی که با ورود به قلعه‌ای متحرک، شجاعت پنهان در وجودش را کشف کرد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The hat-maker girl who, on entering a moving castle, discovered the courage hidden within her. Price, details and request options at the RAVAND store.",
+        "ar": "فتاة صانعة القبعات التي اكتشفت، بدخولها قلعة متحركة، الشجاعة المخبأة داخلها. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "howl-figure",
+      "url": {
+        "fa": "/fablab/store/products/howl-figure/",
+        "en": "/fablab/store/en/products/howl-figure/",
+        "ar": "/fablab/store/ar/products/howl-figure/"
+      },
+      "primaryKeyword": {
+        "fa": "طلامو | اکشن فیگور هاول",
+        "en": "Talamoo — Howl Figure",
+        "ar": "مجسم هاول"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "بازآفرینی جادوگر اسرارآمیز قلعه متحرک، همان جوانی که روزی قلبش را به ستاره‌ای سپرد."
+        ],
+        "en": [
+          "Desk Décor",
+          "A re-creation of the mysterious wizard of the moving castle, the young man who once entrusted his heart to a star."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "إعادة تصوّر لساحر القلعة المتحركة الغامض، الشاب الذي سلّم قلبه يومًا لنجمة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "اکشن فیگور هاول | آن‌سو | فروشگاه روند",
+        "en": "Howl Figure | Beyond Collection | RAVAND Store",
+        "ar": "مجسم هاول | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "طلامو | اکشن فیگور هاول | آن‌سو | فروشگاه روند",
+        "en": "Talamoo — Howl Figure | Beyond | RAVAND Store",
+        "ar": "مجسم هاول | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "بازآفرینی جادوگر اسرارآمیز قلعه متحرک، همان جوانی که روزی قلبش را به ستاره‌ای سپرد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A re-creation of the mysterious wizard of the moving castle, the young man who once entrusted his heart… Price, details and request options at the RAVAND store.",
+        "ar": "إعادة تصوّر لساحر القلعة المتحركة الغامض، الشاب الذي سلّم قلبه يومًا لنجمة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "بازآفرینی جادوگر اسرارآمیز قلعه متحرک، همان جوانی که روزی قلبش را به ستاره‌ای سپرد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A re-creation of the mysterious wizard of the moving castle, the young man who once entrusted his heart… Price, details and request options at the RAVAND store.",
+        "ar": "إعادة تصوّر لساحر القلعة المتحركة الغامض، الشاب الذي سلّم قلبه يومًا لنجمة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "calcifer-keychain",
+      "url": {
+        "fa": "/fablab/store/products/calcifer-keychain/",
+        "en": "/fablab/store/en/products/calcifer-keychain/",
+        "ar": "/fablab/store/ar/products/calcifer-keychain/"
+      },
+      "primaryKeyword": {
+        "fa": "کالسیفر | جاکلیدی کالسیفر",
+        "en": "Calcifer — Calcifer Keychain",
+        "ar": "ميدالية مفاتيح كالسيفر"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری",
+          "شعله کوچک، بداخلاق و دوست‌داشتنی قلعه متحرک هاول که تمام قلعه به نیروی او وابسته بود."
+        ],
+        "en": [
+          "Accessories",
+          "The small, grumpy and lovable flame of Howl’s moving castle, on whose power the whole castle depended."
+        ],
+        "ar": [
+          "إكسسوارات",
+          "الشعلة الصغيرة الغاضبة والمحبوبة في قلعة هاول المتحركة، التي كانت القلعة كلها تعتمد على قوتها."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "جاکلیدی کالسیفر | آن‌سو | فروشگاه روند",
+        "en": "Calcifer Keychain | Beyond Collection | RAVAND Store",
+        "ar": "ميدالية مفاتيح كالسيفر | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "کالسیفر | جاکلیدی کالسیفر | آن‌سو | فروشگاه روند",
+        "en": "Calcifer — Calcifer Keychain | Beyond | RAVAND Store",
+        "ar": "ميدالية مفاتيح كالسيفر | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "شعله کوچک، بداخلاق و دوست‌داشتنی قلعه متحرک هاول که تمام قلعه به نیروی او وابسته بود. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The small, grumpy and lovable flame of Howl’s moving castle, on whose power the whole castle depended. Price, details and request options at the RAVAND store.",
+        "ar": "الشعلة الصغيرة الغاضبة والمحبوبة في قلعة هاول المتحركة، التي كانت القلعة كلها تعتمد على قوتها. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "شعله کوچک، بداخلاق و دوست‌داشتنی قلعه متحرک هاول که تمام قلعه به نیروی او وابسته بود. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The small, grumpy and lovable flame of Howl’s moving castle, on whose power the whole castle depended. Price, details and request options at the RAVAND store.",
+        "ar": "الشعلة الصغيرة الغاضبة والمحبوبة في قلعة هاول المتحركة، التي كانت القلعة كلها تعتمد على قوتها. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "itachi-figure",
+      "url": {
+        "fa": "/fablab/store/products/itachi-figure/",
+        "en": "/fablab/store/en/products/itachi-figure/",
+        "ar": "/fablab/store/ar/products/itachi-figure/"
+      },
+      "primaryKeyword": {
+        "fa": "ایتاچی | اکشن فیگور ایتاچی",
+        "en": "Itachi — Itachi Figure",
+        "ar": "مجسم إيتاتشي"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "پشت نگاه آرام و چشمان سرخ ایتاچی، داستانی از انتخاب‌های دشوار، تنهایی و عشق برادرانه پنهان شده است."
+        ],
+        "en": [
+          "Desk Décor",
+          "Behind Itachi’s calm gaze and red eyes lies a story of difficult choices, loneliness and brotherly love."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "خلف نظرة إيتاتشي الهادئة وعينيه الحمراوين حكاية عن خيارات صعبة ووحدة وحب أخوي."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "اکشن فیگور ایتاچی | آن‌سو | فروشگاه روند",
+        "en": "Itachi Figure | Beyond Collection | RAVAND Store",
+        "ar": "مجسم إيتاتشي | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "ایتاچی | اکشن فیگور ایتاچی | آن‌سو | فروشگاه روند",
+        "en": "Itachi — Itachi Figure | Beyond | RAVAND Store",
+        "ar": "مجسم إيتاتشي | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "پشت نگاه آرام و چشمان سرخ ایتاچی، داستانی از انتخاب‌های دشوار، تنهایی و عشق برادرانه پنهان شده است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "Behind Itachi’s calm gaze and red eyes lies a story of difficult choices, loneliness and brotherly love. Price, details and request options at the RAVAND store.",
+        "ar": "خلف نظرة إيتاتشي الهادئة وعينيه الحمراوين حكاية عن خيارات صعبة ووحدة وحب أخوي. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "پشت نگاه آرام و چشمان سرخ ایتاچی، داستانی از انتخاب‌های دشوار، تنهایی و عشق برادرانه پنهان شده است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "Behind Itachi’s calm gaze and red eyes lies a story of difficult choices, loneliness and brotherly love. Price, details and request options at the RAVAND store.",
+        "ar": "خلف نظرة إيتاتشي الهادئة وعينيه الحمراوين حكاية عن خيارات صعبة ووحدة وحب أخوي. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "rick-figure",
+      "url": {
+        "fa": "/fablab/store/products/rick-figure/",
+        "en": "/fablab/store/en/products/rick-figure/",
+        "ar": "/fablab/store/ar/products/rick-figure/"
+      },
+      "primaryKeyword": {
+        "fa": "نابغه سرگردان | اکشن فیگور ریک؛ Rick and Morty",
+        "en": "The Wandering Genius — Rick Figure",
+        "ar": "مجسم ريك"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "دانشمندی که برایش عبور از جهان‌های موازی به سادگی باز کردن یک در است."
+        ],
+        "en": [
+          "Desk Décor",
+          "A scientist for whom crossing parallel worlds is as simple as opening a door."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "عالم يعدّ عبور العوالم الموازية عنده بسيطًا كفتح باب."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "اکشن فیگور ریک؛ Rick and Morty | آن‌سو | فروشگاه روند",
+        "en": "Rick Figure | Beyond Collection | RAVAND Store",
+        "ar": "مجسم ريك | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "نابغه سرگردان | اکشن فیگور ریک؛ Rick and Morty | آن‌سو | فروشگاه روند",
+        "en": "The Wandering Genius — Rick Figure | Beyond | RAVAND Store",
+        "ar": "مجسم ريك | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "دانشمندی که برایش عبور از جهان‌های موازی به سادگی باز کردن یک در است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A scientist for whom crossing parallel worlds is as simple as opening a door. Price, details and request options at the RAVAND store.",
+        "ar": "عالم يعدّ عبور العوالم الموازية عنده بسيطًا كفتح باب. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "دانشمندی که برایش عبور از جهان‌های موازی به سادگی باز کردن یک در است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A scientist for whom crossing parallel worlds is as simple as opening a door. Price, details and request options at the RAVAND store.",
+        "ar": "عالم يعدّ عبور العوالم الموازية عنده بسيطًا كفتح باب. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "fishing-cat-figure",
+      "url": {
+        "fa": "/fablab/store/products/fishing-cat-figure/",
+        "en": "/fablab/store/en/products/fishing-cat-figure/",
+        "ar": "/fablab/store/ar/products/fishing-cat-figure/"
+      },
+      "primaryKeyword": {
+        "fa": "پیشی صبور | اکشن فیگور گربه ماهیگیر",
+        "en": "Patient Kitty — Fishing Cat Figure",
+        "ar": "مجسم القط الصياد"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "ساعت‌هاست با قلاب کوچکش نشسته و منتظر یک صید تازه است."
+        ],
+        "en": [
+          "Desk Décor",
+          "For hours it has sat with its little hook, waiting for a fresh catch."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "منذ ساعات يجلس بخطّافه الصغير منتظرًا صيدًا جديدًا."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "اکشن فیگور گربه ماهیگیر | آن‌سو | فروشگاه روند",
+        "en": "Fishing Cat Figure | Beyond Collection | RAVAND Store",
+        "ar": "مجسم القط الصياد | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "پیشی صبور | اکشن فیگور گربه ماهیگیر | آن‌سو | فروشگاه روند",
+        "en": "Patient Kitty — Fishing Cat Figure | Beyond | RAVAND Store",
+        "ar": "مجسم القط الصياد | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "ساعت‌هاست با قلاب کوچکش نشسته و منتظر یک صید تازه است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "For hours it has sat with its little hook, waiting for a fresh catch. Price, details and request options at the RAVAND store.",
+        "ar": "منذ ساعات يجلس بخطّافه الصغير منتظرًا صيدًا جديدًا. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "ساعت‌هاست با قلاب کوچکش نشسته و منتظر یک صید تازه است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "For hours it has sat with its little hook, waiting for a fresh catch. Price, details and request options at the RAVAND store.",
+        "ar": "منذ ساعات يجلس بخطّافه الصغير منتظرًا صيدًا جديدًا. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "panda-figure",
+      "url": {
+        "fa": "/fablab/store/products/panda-figure/",
+        "en": "/fablab/store/en/products/panda-figure/",
+        "ar": "/fablab/store/ar/products/panda-figure/"
+      },
+      "primaryKeyword": {
+        "fa": "پاندو | اکشن فیگور پاندا",
+        "en": "Pando — Panda Figure",
+        "ar": "مجسم باندا"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "پاندویی کوچک از دنیایی که در آن، عجله کردن هیچ معنایی ندارد."
+        ],
+        "en": [
+          "Desk Décor",
+          "A little panda from a world where hurrying means nothing."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "باندا صغير من عالم لا معنى فيه للعجلة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "اکشن فیگور پاندا | آن‌سو | فروشگاه روند",
+        "en": "Panda Figure | Beyond Collection | RAVAND Store",
+        "ar": "مجسم باندا | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "پاندو | اکشن فیگور پاندا | آن‌سو | فروشگاه روند",
+        "en": "Pando — Panda Figure | Beyond | RAVAND Store",
+        "ar": "مجسم باندا | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "پاندویی کوچک از دنیایی که در آن، عجله کردن هیچ معنایی ندارد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A little panda from a world where hurrying means nothing. Price, details and request options at the RAVAND store.",
+        "ar": "باندا صغير من عالم لا معنى فيه للعجلة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "پاندویی کوچک از دنیایی که در آن، عجله کردن هیچ معنایی ندارد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A little panda from a world where hurrying means nothing. Price, details and request options at the RAVAND store.",
+        "ar": "باندا صغير من عالم لا معنى فيه للعجلة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "mushroom-frog-dashboard",
+      "url": {
+        "fa": "/fablab/store/products/mushroom-frog-dashboard/",
+        "en": "/fablab/store/en/products/mushroom-frog-dashboard/",
+        "ar": "/fablab/store/ar/products/mushroom-frog-dashboard/"
+      },
+      "primaryKeyword": {
+        "fa": "قارغور | قورباغه قارچی داشبوردی",
+        "en": "Gharghoor — Mushroom Frog Dashboard Decor",
+        "ar": "زينة لوحة القيادة – ضفدع الفطر"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "ساکن کوچکی از جنگل‌های خیال که با کلاه قارچی‌اش آماده کشف دنیاست."
+        ],
+        "en": [
+          "Desk Décor",
+          "A little dweller from imagined forests who, with his mushroom cap, is ready to explore the world."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "ساكن صغير من غابات الخيال، بقبعته الفطرية مستعد لاستكشاف العالم."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "قورباغه قارچی داشبوردی | آن‌سو | فروشگاه روند",
+        "en": "Mushroom Frog Dashboard Decor | Beyond Collection | RAVAND Store",
+        "ar": "زينة لوحة القيادة – ضفدع الفطر | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "قارغور | قورباغه قارچی داشبوردی | آن‌سو | فروشگاه روند",
+        "en": "Gharghoor — Mushroom Frog Dashboard Decor | Beyond | RAVAND Store",
+        "ar": "زينة لوحة القيادة – ضفدع الفطر | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "ساکن کوچکی از جنگل‌های خیال که با کلاه قارچی‌اش آماده کشف دنیاست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A little dweller from imagined forests who, with his mushroom cap, is ready to explore the world. Price, details and request options at the RAVAND store.",
+        "ar": "ساكن صغير من غابات الخيال، بقبعته الفطرية مستعد لاستكشاف العالم. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "ساکن کوچکی از جنگل‌های خیال که با کلاه قارچی‌اش آماده کشف دنیاست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A little dweller from imagined forests who, with his mushroom cap, is ready to explore the world. Price, details and request options at the RAVAND store.",
+        "ar": "ساكن صغير من غابات الخيال، بقبعته الفطرية مستعد لاستكشاف العالم. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "lazy-dog-dashboard",
+      "url": {
+        "fa": "/fablab/store/products/lazy-dog-dashboard/",
+        "en": "/fablab/store/en/products/lazy-dog-dashboard/",
+        "ar": "/fablab/store/ar/products/lazy-dog-dashboard/"
+      },
+      "primaryKeyword": {
+        "fa": "لمبو | سگ لمیده / ولو داشبوردی",
+        "en": "Lembo — Lazy / Lying Dog Dashboard Decor",
+        "ar": "زينة لوحة القيادة – كلب مستلقٍ"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "لمبو برای امروز برنامه‌های زیادی داشت، اما ترجیح داد اول کمی استراحت کند!"
+        ],
+        "en": [
+          "Desk Décor",
+          "Lambo had many plans for today, but preferred to rest a little first!"
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "كان لدى لمبو خطط كثيرة اليوم، لكنه فضّل أن يستريح قليلًا أولًا!"
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "سگ لمیده / ولو داشبوردی | آن‌سو | فروشگاه روند",
+        "en": "Lazy / Lying Dog Dashboard Decor | Beyond Collection | RAVAND Store",
+        "ar": "زينة لوحة القيادة – كلب مستلقٍ | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "لمبو | سگ لمیده / ولو داشبوردی | آن‌سو | فروشگاه روند",
+        "en": "Lembo — Lazy / Lying Dog Dashboard Decor | Beyond | RAVAND Store",
+        "ar": "زينة لوحة القيادة – كلب مستلقٍ | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "لمبو برای امروز برنامه‌های زیادی داشت، اما ترجیح داد اول کمی استراحت کند! قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "Lambo had many plans for today, but preferred to rest a little first! Price, details and request options at the RAVAND store.",
+        "ar": "كان لدى لمبو خطط كثيرة اليوم، لكنه فضّل أن يستريح قليلًا أولًا! السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "لمبو برای امروز برنامه‌های زیادی داشت، اما ترجیح داد اول کمی استراحت کند! قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "Lambo had many plans for today, but preferred to rest a little first! Price, details and request options at the RAVAND store.",
+        "ar": "كان لدى لمبو خطط كثيرة اليوم، لكنه فضّل أن يستريح قليلًا أولًا! السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "chingis-photo-duck",
+      "url": {
+        "fa": "/fablab/store/products/chingis-photo-duck/",
+        "en": "/fablab/store/en/products/chingis-photo-duck/",
+        "ar": "/fablab/store/ar/products/chingis-photo-duck/"
+      },
+      "primaryKeyword": {
+        "fa": "دالی | اردک قاب‌عکس نگهدار؛ چنگیز",
+        "en": "Dali — Chingis Photo-Frame Duck",
+        "ar": "بطة تشينغيز الحاملة لإطار الصور"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "اردکی کنجکاو که از گوشه قاب سرک می‌کشد تا ببیند چه خاطره‌ای را برای نگهداری انتخاب کرده‌ای."
+        ],
+        "en": [
+          "Desk Décor",
+          "A curious duck peeking from the corner of the frame to see which memory you have chosen to keep."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "بطة فضولية تطل من زاوية الإطار لترى أي ذكرى اخترت أن تحتفظ بها."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "اردک قاب‌عکس نگهدار؛ چنگیز | آن‌سو | فروشگاه روند",
+        "en": "Chingis Photo-Frame Duck | Beyond Collection | RAVAND Store",
+        "ar": "بطة تشينغيز الحاملة لإطار الصور | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "دالی | اردک قاب‌عکس نگهدار؛ چنگیز | آن‌سو | فروشگاه روند",
+        "en": "Dali — Chingis Photo-Frame Duck | Beyond | RAVAND Store",
+        "ar": "بطة تشينغيز الحاملة لإطار الصور | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "اردکی کنجکاو که از گوشه قاب سرک می‌کشد تا ببیند چه خاطره‌ای را برای نگهداری انتخاب کرده‌ای. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A curious duck peeking from the corner of the frame to see which memory you have chosen to keep. Price, details and request options at the RAVAND store.",
+        "ar": "بطة فضولية تطل من زاوية الإطار لترى أي ذكرى اخترت أن تحتفظ بها. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "اردکی کنجکاو که از گوشه قاب سرک می‌کشد تا ببیند چه خاطره‌ای را برای نگهداری انتخاب کرده‌ای. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A curious duck peeking from the corner of the frame to see which memory you have chosen to keep. Price, details and request options at the RAVAND store.",
+        "ar": "بطة فضولية تطل من زاوية الإطار لترى أي ذكرى اخترت أن تحتفظ بها. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "desk-duck-collection",
+      "url": {
+        "fa": "/fablab/store/products/desk-duck-collection/",
+        "en": "/fablab/store/en/products/desk-duck-collection/",
+        "ar": "/fablab/store/ar/products/desk-duck-collection/"
+      },
+      "primaryKeyword": {
+        "fa": "رفقای برکه | اردک‌های دکوراتیو رومیزی و خانگی",
+        "en": "Pond Pals — Desk Duck Decor Collection",
+        "ar": "مجموعة بطات للزينة المنزلية والمكتبية"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "فیگور",
+          "گروهی از اردک‌های کوچک و بازیگوش که از برکه راه افتاده‌اند و حالا به خانه تو رسیده‌اند."
+        ],
+        "en": [
+          "Figures",
+          "A group of small, playful ducks that have left the pond and arrived at your home."
+        ],
+        "ar": [
+          "مجسمات",
+          "مجموعة من البط الصغير المرح الذي غادر البركة ووصل إلى بيتك."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "اردک‌های دکوراتیو رومیزی و خانگی | آن‌سو | فروشگاه روند",
+        "en": "Desk Duck Decor Collection | Beyond Collection | RAVAND Store",
+        "ar": "مجموعة بطات للزينة المنزلية والمكتبية | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "رفقای برکه | اردک‌های دکوراتیو رومیزی و خانگی | آن‌سو | فروشگاه روند",
+        "en": "Pond Pals — Desk Duck Decor Collection | Beyond | RAVAND Store",
+        "ar": "مجموعة بطات للزينة المنزلية والمكتبية | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "گروهی از اردک‌های کوچک و بازیگوش که از برکه راه افتاده‌اند و حالا به خانه تو رسیده‌اند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A group of small, playful ducks that have left the pond and arrived at your home. Price, details and request options at the RAVAND store.",
+        "ar": "مجموعة من البط الصغير المرح الذي غادر البركة ووصل إلى بيتك. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "گروهی از اردک‌های کوچک و بازیگوش که از برکه راه افتاده‌اند و حالا به خانه تو رسیده‌اند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A group of small, playful ducks that have left the pond and arrived at your home. Price, details and request options at the RAVAND store.",
+        "ar": "مجموعة من البط الصغير المرح الذي غادر البركة ووصل إلى بيتك. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "dashboard-bunny",
+      "url": {
+        "fa": "/fablab/store/products/dashboard-bunny/",
+        "en": "/fablab/store/en/products/dashboard-bunny/",
+        "ar": "/fablab/store/ar/products/dashboard-bunny/"
+      },
+      "primaryKeyword": {
+        "fa": "بانی‌رو | خرگوش داشبوردی",
+        "en": "Bunny Ro — Dashboard Bunny",
+        "ar": "أرنب للوحة القيادة"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور خودرو",
+          "خرگوش کوچکی که عاشق جاده‌ها و کشف مسیرهای تازه است."
+        ],
+        "en": [
+          "Car Décor",
+          "A little rabbit in love with roads and new routes."
+        ],
+        "ar": [
+          "زينة السيارات",
+          "أرنب صغير مغرم بالطرق واكتشاف مسارات جديدة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "خرگوش داشبوردی | آن‌سو | فروشگاه روند",
+        "en": "Dashboard Bunny | Beyond Collection | RAVAND Store",
+        "ar": "أرنب للوحة القيادة | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "بانی‌رو | خرگوش داشبوردی | آن‌سو | فروشگاه روند",
+        "en": "Bunny Ro — Dashboard Bunny | Beyond | RAVAND Store",
+        "ar": "أرنب للوحة القيادة | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "خرگوش کوچکی که عاشق جاده‌ها و کشف مسیرهای تازه است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A little rabbit in love with roads and new routes. Price, details and request options at the RAVAND store.",
+        "ar": "أرنب صغير مغرم بالطرق واكتشاف مسارات جديدة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "خرگوش کوچکی که عاشق جاده‌ها و کشف مسیرهای تازه است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A little rabbit in love with roads and new routes. Price, details and request options at the RAVAND store.",
+        "ar": "أرنب صغير مغرم بالطرق واكتشاف مسارات جديدة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "demonic-horn-sculpture",
+      "url": {
+        "fa": "/fablab/store/products/demonic-horn-sculpture/",
+        "en": "/fablab/store/en/products/demonic-horn-sculpture/",
+        "ar": "/fablab/store/ar/products/demonic-horn-sculpture/"
+      },
+      "primaryKeyword": {
+        "fa": "ابلیس | شاخ شیطانی سنگ مصنوعی",
+        "en": "Eblis — Demonic Horn Sculpture",
+        "ar": "قرن شيطاني من الحجر الصناعي"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "اثری کوچک با الهام از فانتزی تاریک و شخصیت‌های سرکش جهان‌های خیالی."
+        ],
+        "en": [
+          "Desk Décor",
+          "A small piece inspired by dark fantasy and the rebellious characters of imagined worlds."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "عمل صغير مستوحى من الفانتازيا المظلمة وشخصيات العوالم الخيالية المتمردة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "شاخ شیطانی سنگ مصنوعی | آن‌سو | فروشگاه روند",
+        "en": "Demonic Horn Sculpture | Beyond Collection | RAVAND Store",
+        "ar": "قرن شيطاني من الحجر الصناعي | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "ابلیس | شاخ شیطانی سنگ مصنوعی | آن‌سو | فروشگاه روند",
+        "en": "Eblis — Demonic Horn Sculpture | Beyond | RAVAND Store",
+        "ar": "قرن شيطاني من الحجر الصناعي | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "اثری کوچک با الهام از فانتزی تاریک و شخصیت‌های سرکش جهان‌های خیالی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A small piece inspired by dark fantasy and the rebellious characters of imagined worlds. Price, details and request options at the RAVAND store.",
+        "ar": "عمل صغير مستوحى من الفانتازيا المظلمة وشخصيات العوالم الخيالية المتمردة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "اثری کوچک با الهام از فانتزی تاریک و شخصیت‌های سرکش جهان‌های خیالی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A small piece inspired by dark fantasy and the rebellious characters of imagined worlds. Price, details and request options at the RAVAND store.",
+        "ar": "عمل صغير مستوحى من الفانتازيا المظلمة وشخصيات العوالم الخيالية المتمردة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "sorting-hat",
+      "url": {
+        "fa": "/fablab/store/products/sorting-hat/",
+        "en": "/fablab/store/en/products/sorting-hat/",
+        "ar": "/fablab/store/ar/products/sorting-hat/"
+      },
+      "primaryKeyword": {
+        "fa": "کلاه هری | کلاه گروه‌بندی هری پاتر",
+        "en": "Harry’s Hat — Harry Potter Sorting Hat",
+        "ar": "قبعة التصنيف من هاري بوتر"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "فیگور و دکور",
+          "کلاهی که انتخابش می‌توانست مسیر زندگی هر جادوگر جوانی را تغییر دهد."
+        ],
+        "en": [
+          "Figures & Décor",
+          "The hat whose choice could change the course of every young wizard’s life."
+        ],
+        "ar": [
+          "مجسمات وديكور",
+          "القبعة التي كان اختيارها قادرًا على تغيير مسار حياة كل ساحر شاب."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "کلاه گروه‌بندی هری پاتر | آن‌سو | فروشگاه روند",
+        "en": "Harry Potter Sorting Hat | Beyond Collection | RAVAND Store",
+        "ar": "قبعة التصنيف من هاري بوتر | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "کلاه هری | کلاه گروه‌بندی هری پاتر | آن‌سو | فروشگاه روند",
+        "en": "Harry’s Hat — Harry Potter Sorting Hat | Beyond | RAVAND Store",
+        "ar": "قبعة التصنيف من هاري بوتر | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "کلاهی که انتخابش می‌توانست مسیر زندگی هر جادوگر جوانی را تغییر دهد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The hat whose choice could change the course of every young wizard’s life. Price, details and request options at the RAVAND store.",
+        "ar": "القبعة التي كان اختيارها قادرًا على تغيير مسار حياة كل ساحر شاب. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "کلاهی که انتخابش می‌توانست مسیر زندگی هر جادوگر جوانی را تغییر دهد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The hat whose choice could change the course of every young wizard’s life. Price, details and request options at the RAVAND store.",
+        "ar": "القبعة التي كان اختيارها قادرًا على تغيير مسار حياة كل ساحر شاب. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "angel-wings-phone-holder",
+      "url": {
+        "fa": "/fablab/store/products/angel-wings-phone-holder/",
+        "en": "/fablab/store/en/products/angel-wings-phone-holder/",
+        "ar": "/fablab/store/ar/products/angel-wings-phone-holder/"
+      },
+      "primaryKeyword": {
+        "fa": "سپیدبال | هولدر موبایل بال فرشته",
+        "en": "Sepidbal — Angel Wings Phone Holder",
+        "ar": "حامل هاتف بأجنحة ملائكية"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری",
+          "یک جفت بال ظریف که پشت تلفن همراهت جای می‌گیرند."
+        ],
+        "en": [
+          "Accessories",
+          "A pair of delicate wings that rest behind your phone."
+        ],
+        "ar": [
+          "إكسسوارات",
+          "زوج من الأجنحة الرقيقة يقف خلف هاتفك."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "هولدر موبایل بال فرشته | سکوت | فروشگاه روند",
+        "en": "Angel Wings Phone Holder | Silence Collection | RAVAND Store",
+        "ar": "حامل هاتف بأجنحة ملائكية | الصمت | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "سپیدبال | هولدر موبایل بال فرشته | سکوت | فروشگاه روند",
+        "en": "Sepidbal — Angel Wings Phone Holder | Silence | RAVAND Store",
+        "ar": "حامل هاتف بأجنحة ملائكية | الصمت | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "یک جفت بال ظریف که پشت تلفن همراهت جای می‌گیرند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A pair of delicate wings that rest behind your phone. Price, details and request options at the RAVAND store.",
+        "ar": "زوج من الأجنحة الرقيقة يقف خلف هاتفك. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "یک جفت بال ظریف که پشت تلفن همراهت جای می‌گیرند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A pair of delicate wings that rest behind your phone. Price, details and request options at the RAVAND store.",
+        "ar": "زوج من الأجنحة الرقيقة يقف خلف هاتفك. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "rotating-phone-stand",
+      "url": {
+        "fa": "/fablab/store/products/rotating-phone-stand/",
+        "en": "/fablab/store/en/products/rotating-phone-stand/",
+        "ar": "/fablab/store/ar/products/rotating-phone-stand/"
+      },
+      "primaryKeyword": {
+        "fa": "دوران | استند موبایل چرخنده",
+        "en": "Doran — Rotating Phone Stand",
+        "ar": "حامل هاتف دوّار"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "هولدر موبایل",
+          "برای لحظه‌هایی که به زاویه دید متفاوتی نیاز داری."
+        ],
+        "en": [
+          "Phone Stands",
+          "For moments when you need a different viewing angle."
+        ],
+        "ar": [
+          "حوامل الهواتف",
+          "للحظات التي تحتاج فيها إلى زاوية رؤية مختلفة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "استند موبایل چرخنده | مدار | فروشگاه روند",
+        "en": "Rotating Phone Stand | Orbit Collection | RAVAND Store",
+        "ar": "حامل هاتف دوّار | المدار | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "دوران | استند موبایل چرخنده | مدار | فروشگاه روند",
+        "en": "Doran — Rotating Phone Stand | Orbit | RAVAND Store",
+        "ar": "حامل هاتف دوّار | المدار | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "برای لحظه‌هایی که به زاویه دید متفاوتی نیاز داری. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "For moments when you need a different viewing angle. Price, details and request options at the RAVAND store.",
+        "ar": "للحظات التي تحتاج فيها إلى زاوية رؤية مختلفة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "برای لحظه‌هایی که به زاویه دید متفاوتی نیاز داری. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "For moments when you need a different viewing angle. Price, details and request options at the RAVAND store.",
+        "ar": "للحظات التي تحتاج فيها إلى زاوية رؤية مختلفة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "skull-eyeglasses-holder",
+      "url": {
+        "fa": "/fablab/store/products/skull-eyeglasses-holder/",
+        "en": "/fablab/store/en/products/skull-eyeglasses-holder/",
+        "ar": "/fablab/store/ar/products/skull-eyeglasses-holder/"
+      },
+      "primaryKeyword": {
+        "fa": "فراسو | جای عینکی طرح جمجمه",
+        "en": "Faraso — Skull Eyeglasses Holder",
+        "ar": "حامل نظارات بتصميم جمجمة"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری",
+          "«فراسو» با فرم متفاوت جمجمه، جایی برای قرار گرفتن عینک فراهم می‌کند و با هر بار گذاشتن یک عینک تازه، شخصیت متفاوتی به خود می‌گیرد."
+        ],
+        "en": [
+          "Accessories",
+          "With its distinctive skull form, “Beyond” provides a place for your glasses and takes on a different character each time a new pair is set down."
+        ],
+        "ar": [
+          "إكسسوارات",
+          "«فراسو» بتصميم الجمجمة المميز يوفر مكانًا للنظارات، ويكتسب شخصية مختلفة كلما وضعت نظارة جديدة عليه."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "جای عینکی طرح جمجمه | سکوت | فروشگاه روند",
+        "en": "Skull Eyeglasses Holder | Silence Collection | RAVAND Store",
+        "ar": "حامل نظارات بتصميم جمجمة | الصمت | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "فراسو | جای عینکی طرح جمجمه | سکوت | فروشگاه روند",
+        "en": "Faraso — Skull Eyeglasses Holder | Silence | RAVAND Store",
+        "ar": "حامل نظارات بتصميم جمجمة | الصمت | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "«فراسو» با فرم متفاوت جمجمه، جایی برای قرار گرفتن عینک فراهم می‌کند و با هر بار گذاشتن یک عینک تازه، شخصیت متفاوتی… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "With its distinctive skull form, “Beyond” provides a place for your glasses and takes on a different ch… Price, details and request options at the RAVAND store.",
+        "ar": "«فراسو» بتصميم الجمجمة المميز يوفر مكانًا للنظارات، ويكتسب شخصية مختلفة كلما وضعت نظارة جديدة عليه. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "«فراسو» با فرم متفاوت جمجمه، جایی برای قرار گرفتن عینک فراهم می‌کند و با هر بار گذاشتن یک عینک تازه، شخصیت متفاوتی… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "With its distinctive skull form, “Beyond” provides a place for your glasses and takes on a different ch… Price, details and request options at the RAVAND store.",
+        "ar": "«فراسو» بتصميم الجمجمة المميز يوفر مكانًا للنظارات، ويكتسب شخصية مختلفة كلما وضعت نظارة جديدة عليه. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "skull-coaster",
+      "url": {
+        "fa": "/fablab/store/products/skull-coaster/",
+        "en": "/fablab/store/en/products/skull-coaster/",
+        "ar": "/fablab/store/ar/products/skull-coaster/"
+      },
+      "primaryKeyword": {
+        "fa": "آخرین جرعه | زیرلیوانی طرح جمجمه",
+        "en": "The Last Sip — Skull Coaster",
+        "ar": "قاعدة أكواب بتصميم جمجمة"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور رومیزی",
+          "زیرلیوانی‌ای با الهام از گذر زمان و ارزش لحظات زندگی."
+        ],
+        "en": [
+          "Desk Décor",
+          "A coaster inspired by the passage of time and the value of life’s moments."
+        ],
+        "ar": [
+          "ديكور مكتبي",
+          "قاعدة أكواب مستوحاة من مرور الزمن وقيمة لحظات الحياة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "زیرلیوانی طرح جمجمه | سکوت | فروشگاه روند",
+        "en": "Skull Coaster | Silence Collection | RAVAND Store",
+        "ar": "قاعدة أكواب بتصميم جمجمة | الصمت | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "آخرین جرعه | زیرلیوانی طرح جمجمه | سکوت | فروشگاه روند",
+        "en": "The Last Sip — Skull Coaster | Silence | RAVAND Store",
+        "ar": "قاعدة أكواب بتصميم جمجمة | الصمت | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "زیرلیوانی‌ای با الهام از گذر زمان و ارزش لحظات زندگی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A coaster inspired by the passage of time and the value of life’s moments. Price, details and request options at the RAVAND store.",
+        "ar": "قاعدة أكواب مستوحاة من مرور الزمن وقيمة لحظات الحياة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "زیرلیوانی‌ای با الهام از گذر زمان و ارزش لحظات زندگی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A coaster inspired by the passage of time and the value of life’s moments. Price, details and request options at the RAVAND store.",
+        "ar": "قاعدة أكواب مستوحاة من مرور الزمن وقيمة لحظات الحياة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "wall-coat-hook",
+      "url": {
+        "fa": "/fablab/store/products/wall-coat-hook/",
+        "en": "/fablab/store/en/products/wall-coat-hook/",
+        "ar": "/fablab/store/ar/products/wall-coat-hook/"
+      },
+      "primaryKeyword": {
+        "fa": "آویز | آویز دیواری لباس؛ چسبی و پیچی",
+        "en": "Aviz — Wall-Mounted Coat Hook",
+        "ar": "علاقة ملابس جدارية لاصقة أو بمسامير"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "نظم‌دهنده",
+          "راهکاری جمع‌وجور برای نظم بخشیدن به فضای خانه یا محل کار."
+        ],
+        "en": [
+          "Organizers",
+          "A compact solution for organizing your home or workplace."
+        ],
+        "ar": [
+          "منظمات",
+          "حلّ مدمج لتنظيم مساحة المنزل أو مكان العمل."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "آویز دیواری لباس؛ چسبی و پیچی | مدار | فروشگاه روند",
+        "en": "Wall-Mounted Coat Hook | Orbit Collection | RAVAND Store",
+        "ar": "علاقة ملابس جدارية لاصقة أو بمسامير | المدار | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "آویز | آویز دیواری لباس؛ چسبی و پیچی | مدار | فروشگاه روند",
+        "en": "Aviz — Wall-Mounted Coat Hook | Orbit | RAVAND Store",
+        "ar": "علاقة ملابس جدارية لاصقة أو بمسامير | المدار | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "راهکاری جمع‌وجور برای نظم بخشیدن به فضای خانه یا محل کار. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A compact solution for organizing your home or workplace. Price, details and request options at the RAVAND store.",
+        "ar": "حلّ مدمج لتنظيم مساحة المنزل أو مكان العمل. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "راهکاری جمع‌وجور برای نظم بخشیدن به فضای خانه یا محل کار. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A compact solution for organizing your home or workplace. Price, details and request options at the RAVAND store.",
+        "ar": "حلّ مدمج لتنظيم مساحة المنزل أو مكان العمل. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "hollyland-lark-m2-cover",
+      "url": {
+        "fa": "/fablab/store/products/hollyland-lark-m2-cover/",
+        "en": "/fablab/store/en/products/hollyland-lark-m2-cover/",
+        "ar": "/fablab/store/ar/products/hollyland-lark-m2-cover/"
+      },
+      "primaryKeyword": {
+        "fa": "کاور | کاور میکروفون Hollyland Lark M2",
+        "en": "Cover — Hollyland Lark M2 Microphone Cover",
+        "ar": "غطاء ميكروفون Hollyland Lark M2"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری صوتی",
+          "پوششی اختصاصی برای میکروفون Hollyland Lark M2 که امکان تغییر ظاهر تجهیزات ضبط صدا را فراهم می‌کند."
+        ],
+        "en": [
+          "Audio Accessories",
+          "A dedicated cover for the Hollyland Lark M2 microphone that lets you change the look of your recording gear."
+        ],
+        "ar": [
+          "إكسسوارات صوتية",
+          "غطاء مخصص لميكروفون Hollyland Lark M2 يتيح تغيير مظهر تجهيزات التسجيل الصوتي."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "کاور میکروفون Hollyland Lark M2 | مدار | فروشگاه روند",
+        "en": "Hollyland Lark M2 Microphone Cover | Orbit Collection | RAVAND Store",
+        "ar": "غطاء ميكروفون Hollyland Lark M2 | المدار | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "کاور | کاور میکروفون Hollyland Lark M2 | مدار | فروشگاه روند",
+        "en": "Cover — Hollyland Lark M2 Microphone Cover | Orbit | RAVAND Store",
+        "ar": "غطاء ميكروفون Hollyland Lark M2 | المدار | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "پوششی اختصاصی برای میکروفون Hollyland Lark M2 که امکان تغییر ظاهر تجهیزات ضبط صدا را فراهم می‌کند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A dedicated cover for the Hollyland Lark M2 microphone that lets you change the look of your recording… Price, details and request options at the RAVAND store.",
+        "ar": "غطاء مخصص لميكروفون Hollyland Lark M2 يتيح تغيير مظهر تجهيزات التسجيل الصوتي. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "پوششی اختصاصی برای میکروفون Hollyland Lark M2 که امکان تغییر ظاهر تجهیزات ضبط صدا را فراهم می‌کند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A dedicated cover for the Hollyland Lark M2 microphone that lets you change the look of your recording… Price, details and request options at the RAVAND store.",
+        "ar": "غطاء مخصص لميكروفون Hollyland Lark M2 يتيح تغيير مظهر تجهيزات التسجيل الصوتي. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "multifunction-clipboard",
+      "url": {
+        "fa": "/fablab/store/products/multifunction-clipboard/",
+        "en": "/fablab/store/en/products/multifunction-clipboard/",
+        "ar": "/fablab/store/ar/products/multifunction-clipboard/"
+      },
+      "primaryKeyword": {
+        "fa": "تخته شاسی | تخته‌شاسی چندمنظوره سفارشی با هولدر موبایل و خودکار",
+        "en": "Clipboard — Custom Multifunction Clipboard",
+        "ar": "لوح كتابة متعدد الوظائف حسب الطلب"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "لوازم اداری",
+          "ترکیب تخته‌شاسی، نگهدارنده موبایل و جای خودکار در یک طراحی یکپارچه."
+        ],
+        "en": [
+          "Office Accessories",
+          "A clipboard, phone holder and pen slot combined in one integrated design."
+        ],
+        "ar": [
+          "مستلزمات مكتبية",
+          "تجميع لوح الكتابة وحامل الهاتف ومكان القلم في تصميم واحد مدمج."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "تخته‌شاسی چندمنظوره سفارشی با هولدر موبایل و خودکار | مدار | فروشگاه روند",
+        "en": "Custom Multifunction Clipboard | Orbit Collection | RAVAND Store",
+        "ar": "لوح كتابة متعدد الوظائف حسب الطلب | المدار | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "تخته شاسی | تخته‌شاسی چندمنظوره سفارشی با هولدر موبایل و خودکار | مدار | فروشگاه روند",
+        "en": "Clipboard — Custom Multifunction Clipboard | Orbit | RAVAND Store",
+        "ar": "لوح كتابة متعدد الوظائف حسب الطلب | المدار | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "ترکیب تخته‌شاسی، نگهدارنده موبایل و جای خودکار در یک طراحی یکپارچه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A clipboard, phone holder and pen slot combined in one integrated design. Price, details and request options at the RAVAND store.",
+        "ar": "تجميع لوح الكتابة وحامل الهاتف ومكان القلم في تصميم واحد مدمج. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "ترکیب تخته‌شاسی، نگهدارنده موبایل و جای خودکار در یک طراحی یکپارچه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A clipboard, phone holder and pen slot combined in one integrated design. Price, details and request options at the RAVAND store.",
+        "ar": "تجميع لوح الكتابة وحامل الهاتف ومكان القلم في تصميم واحد مدمج. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "artificial-stone-owl-plaque",
+      "url": {
+        "fa": "/fablab/store/products/artificial-stone-owl-plaque/",
+        "en": "/fablab/store/en/products/artificial-stone-owl-plaque/",
+        "ar": "/fablab/store/ar/products/artificial-stone-owl-plaque/"
+      },
+      "primaryKeyword": {
+        "fa": "شب‌بان | جغد دیواری سنگ مصنوعی بدون لامپ",
+        "en": "Shab Ban — Artificial-Stone Wall Plaque",
+        "ar": "لوحة بومة جدارية من الحجر الصناعي دون إضاءة"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور دیواری",
+          "جغدی با فرم هندسی و بدنه‌ای از سنگ مصنوعی که در روشنایی روز، همچون مجسمه‌ای آرام بر دیوار می‌نشیند و با افزودن نور مناسب، بال‌هایش را از جنس روشنایی بر دیوار می‌گشاید."
+        ],
+        "en": [
+          "Wall Décor",
+          "An owl in a geometric form, with an artificial-stone body that sits calmly on the wall in daylight and, under suitable lighting, spreads wings of light across it."
+        ],
+        "ar": [
+          "ديكور جداري",
+          "بومة بشكل هندسي وجسم من الحجر الصناعي، تجلس بهدوء على الجدار في ضوء النهار، وتفتح أجنحتها من نور على الجدار عند إضافة إضاءة مناسبة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "جغد دیواری سنگ مصنوعی بدون لامپ | سکوت | فروشگاه روند",
+        "en": "Artificial-Stone Wall Plaque | Silence Collection | RAVAND Store",
+        "ar": "لوحة بومة جدارية من الحجر الصناعي دون إضاءة | الصمت | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "شب‌بان | جغد دیواری سنگ مصنوعی بدون لامپ | سکوت | فروشگاه روند",
+        "en": "Shab Ban — Artificial-Stone Wall Plaque | Silence | RAVAND Store",
+        "ar": "لوحة بومة جدارية من الحجر الصناعي دون إضاءة | الصمت | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "جغدی با فرم هندسی و بدنه‌ای از سنگ مصنوعی که در روشنایی روز، همچون مجسمه‌ای آرام بر دیوار می‌نشیند و با افزودن نور… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "An owl in a geometric form, with an artificial-stone body that sits calmly on the wall in daylight and,… Price, details and request options at the RAVAND store.",
+        "ar": "بومة بشكل هندسي وجسم من الحجر الصناعي، تجلس بهدوء على الجدار في ضوء النهار، وتفتح أجنحتها من نور على الجدار عند إضافة… السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "جغدی با فرم هندسی و بدنه‌ای از سنگ مصنوعی که در روشنایی روز، همچون مجسمه‌ای آرام بر دیوار می‌نشیند و با افزودن نور… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "An owl in a geometric form, with an artificial-stone body that sits calmly on the wall in daylight and,… Price, details and request options at the RAVAND store.",
+        "ar": "بومة بشكل هندسي وجسم من الحجر الصناعي، تجلس بهدوء على الجدار في ضوء النهار، وتفتح أجنحتها من نور على الجدار عند إضافة… السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "g-class-keychain",
+      "url": {
+        "fa": "/fablab/store/products/g-class-keychain/",
+        "en": "/fablab/store/en/products/g-class-keychain/",
+        "ar": "/fablab/store/ar/products/g-class-keychain/"
+      },
+      "primaryKeyword": {
+        "fa": "ستاره جاده | جاکلیدی مرسدس بنز G-Class",
+        "en": "Road Star — Mercedes-Benz G-Class Keychain",
+        "ar": "ميدالية مفاتيح مرسيدس G-Class"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری",
+          "با الهام از فرم شاخص و شخصیت ماجراجویانه مرسدس بنز جی‌کلاس، جاکلیدی «ستاره جاده» نسخه‌ای کوچک از خودرویی‌ست که برای بسیاری از علاقه‌مندان به خودرو، بخشی از یک رؤیاست."
+        ],
+        "en": [
+          "Accessories",
+          "Inspired by the distinctive form and adventurous character of the Mercedes-Benz G-Class, the “Star of the Road” keychain is a small version of a car that is part of a dream for ma…"
+        ],
+        "ar": [
+          "إكسسوارات",
+          "مستوحى من الشكل المميز والشخصية المغامرة لمرسيدس بنز G-Class، ميدالية «نجمة الطريق» نسخة صغيرة من سيارة تشكّل جزءًا من حلم كثير من محبي السيارات."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "جاکلیدی مرسدس بنز G-Class | آن‌سو | فروشگاه روند",
+        "en": "Mercedes-Benz G-Class Keychain | Beyond Collection | RAVAND Store",
+        "ar": "ميدالية مفاتيح مرسيدس G-Class | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "ستاره جاده | جاکلیدی مرسدس بنز G-Class | آن‌سو | فروشگاه روند",
+        "en": "Road Star — Mercedes-Benz G-Class Keychain | Beyond | RAVAND Store",
+        "ar": "ميدالية مفاتيح مرسيدس G-Class | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "با الهام از فرم شاخص و شخصیت ماجراجویانه مرسدس بنز جی‌کلاس، جاکلیدی «ستاره جاده» نسخه‌ای کوچک از خودرویی‌ست که برای… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "Inspired by the distinctive form and adventurous character of the Mercedes-Benz G-Class, the “Star of t… Price, details and request options at the RAVAND store.",
+        "ar": "مستوحى من الشكل المميز والشخصية المغامرة لمرسيدس بنز G-Class، ميدالية «نجمة الطريق» نسخة صغيرة من سيارة تشكّل جزءًا م… السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "با الهام از فرم شاخص و شخصیت ماجراجویانه مرسدس بنز جی‌کلاس، جاکلیدی «ستاره جاده» نسخه‌ای کوچک از خودرویی‌ست که برای… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "Inspired by the distinctive form and adventurous character of the Mercedes-Benz G-Class, the “Star of t… Price, details and request options at the RAVAND store.",
+        "ar": "مستوحى من الشكل المميز والشخصية المغامرة لمرسيدس بنز G-Class، ميدالية «نجمة الطريق» نسخة صغيرة من سيارة تشكّل جزءًا م… السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "toothless-keychain",
+      "url": {
+        "fa": "/fablab/store/products/toothless-keychain/",
+        "en": "/fablab/store/en/products/toothless-keychain/",
+        "ar": "/fablab/store/ar/products/toothless-keychain/"
+      },
+      "primaryKeyword": {
+        "fa": "خشم شب | جاکلیدی بی‌دندون؛ سفید و مشکی",
+        "en": "Night Fury — Toothless Keychain",
+        "ar": "ميدالية مفاتيح توثلس – أبيض وأسود"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری",
+          "اژدهای دوست‌داشتنی دنیای «چگونه اژدهای خود را تربیت کنیم»، این بار در قامت همراهی کوچک برای کلیدها و کیف تو."
+        ],
+        "en": [
+          "Accessories",
+          "The beloved dragon of How to Train Your Dragon, this time as a small companion for your keys and bag."
+        ],
+        "ar": [
+          "إكسسوارات",
+          "تنين عالم «كيف تدرّب تنينك» المحبوب، هذه المرة رفيق صغير لمفاتيحك وحقيبتك."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "جاکلیدی بی‌دندون؛ سفید و مشکی | آن‌سو | فروشگاه روند",
+        "en": "Toothless Keychain | Beyond Collection | RAVAND Store",
+        "ar": "ميدالية مفاتيح توثلس – أبيض وأسود | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "خشم شب | جاکلیدی بی‌دندون؛ سفید و مشکی | آن‌سو | فروشگاه روند",
+        "en": "Night Fury — Toothless Keychain | Beyond | RAVAND Store",
+        "ar": "ميدالية مفاتيح توثلس – أبيض وأسود | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "اژدهای دوست‌داشتنی دنیای «چگونه اژدهای خود را تربیت کنیم»، این بار در قامت همراهی کوچک برای کلیدها و کیف تو. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The beloved dragon of How to Train Your Dragon, this time as a small companion for your keys and bag. Price, details and request options at the RAVAND store.",
+        "ar": "تنين عالم «كيف تدرّب تنينك» المحبوب، هذه المرة رفيق صغير لمفاتيحك وحقيبتك. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "اژدهای دوست‌داشتنی دنیای «چگونه اژدهای خود را تربیت کنیم»، این بار در قامت همراهی کوچک برای کلیدها و کیف تو. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "The beloved dragon of How to Train Your Dragon, this time as a small companion for your keys and bag. Price, details and request options at the RAVAND store.",
+        "ar": "تنين عالم «كيف تدرّب تنينك» المحبوب، هذه المرة رفيق صغير لمفاتيحك وحقيبتك. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "shrimp-cat-keychain",
+      "url": {
+        "fa": "/fablab/store/products/shrimp-cat-keychain/",
+        "en": "/fablab/store/en/products/shrimp-cat-keychain/",
+        "ar": "/fablab/store/ar/products/shrimp-cat-keychain/"
+      },
+      "primaryKeyword": {
+        "fa": "میوگو | جاکلیدی گربه میگویی",
+        "en": "Miyogo — Shrimp Cat Keychain",
+        "ar": "ميدالية مفاتيح قط الروبيان"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری",
+          "وقتی بازیگوشی یک گربه با ظاهر بامزه یک میگو ترکیب می‌شود، «میوگو» به دنیا می‌آید!"
+        ],
+        "en": [
+          "Accessories",
+          "When a cat’s playfulness meets the cute look of a shrimp, “Mewgo” is born!"
+        ],
+        "ar": [
+          "إكسسوارات",
+          "عندما يمتزج مرح القطة بمظهر الروبيان اللطيف، تُولد «ميوجو»!"
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "جاکلیدی گربه میگویی | آن‌سو | فروشگاه روند",
+        "en": "Shrimp Cat Keychain | Beyond Collection | RAVAND Store",
+        "ar": "ميدالية مفاتيح قط الروبيان | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "میوگو | جاکلیدی گربه میگویی | آن‌سو | فروشگاه روند",
+        "en": "Miyogo — Shrimp Cat Keychain | Beyond | RAVAND Store",
+        "ar": "ميدالية مفاتيح قط الروبيان | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "وقتی بازیگوشی یک گربه با ظاهر بامزه یک میگو ترکیب می‌شود، «میوگو» به دنیا می‌آید! قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "When a cat’s playfulness meets the cute look of a shrimp, “Mewgo” is born! Price, details and request options at the RAVAND store.",
+        "ar": "عندما يمتزج مرح القطة بمظهر الروبيان اللطيف، تُولد «ميوجو»! السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "وقتی بازیگوشی یک گربه با ظاهر بامزه یک میگو ترکیب می‌شود، «میوگو» به دنیا می‌آید! قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "When a cat’s playfulness meets the cute look of a shrimp, “Mewgo” is born! Price, details and request options at the RAVAND store.",
+        "ar": "عندما يمتزج مرح القطة بمظهر الروبيان اللطيف، تُولد «ميوجو»! السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "hirono-keychain",
+      "url": {
+        "fa": "/fablab/store/products/hirono-keychain/",
+        "en": "/fablab/store/en/products/hirono-keychain/",
+        "ar": "/fablab/store/ar/products/hirono-keychain/"
+      },
+      "primaryKeyword": {
+        "fa": "هیرونو | جاکلیدی هیرونو",
+        "en": "Hirono — Hirono Keychain",
+        "ar": "ميدالية مفاتيح هيرونو"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری",
+          "شخصیتی کوچک با دنیایی بزرگ در درونش."
+        ],
+        "en": [
+          "Accessories",
+          "A small character with a great world inside."
+        ],
+        "ar": [
+          "إكسسوارات",
+          "شخصية صغيرة تحمل عالمًا كبيرًا في داخلها."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "جاکلیدی هیرونو | آن‌سو | فروشگاه روند",
+        "en": "Hirono Keychain | Beyond Collection | RAVAND Store",
+        "ar": "ميدالية مفاتيح هيرونو | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "هیرونو | جاکلیدی هیرونو | آن‌سو | فروشگاه روند",
+        "en": "Hirono — Hirono Keychain | Beyond | RAVAND Store",
+        "ar": "ميدالية مفاتيح هيرونو | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "شخصیتی کوچک با دنیایی بزرگ در درونش. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A small character with a great world inside. Price, details and request options at the RAVAND store.",
+        "ar": "شخصية صغيرة تحمل عالمًا كبيرًا في داخلها. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "شخصیتی کوچک با دنیایی بزرگ در درونش. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A small character with a great world inside. Price, details and request options at the RAVAND store.",
+        "ar": "شخصية صغيرة تحمل عالمًا كبيرًا في داخلها. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "minato-kunai",
+      "url": {
+        "fa": "/fablab/store/products/minato-kunai/",
+        "en": "/fablab/store/en/products/minato-kunai/",
+        "ar": "/fablab/store/ar/products/minato-kunai/"
+      },
+      "primaryKeyword": {
+        "fa": "نشان چهارم | کونای میناتو",
+        "en": "The Fourth Insignia — Minato Kunai",
+        "ar": "كوناي ميناتو"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری انیمه",
+          "«نشان چهارم» بازآفرینی دکوراتیو کونای مخصوص میناتو، هوکاگه چهارم دهکده کونوهاست."
+        ],
+        "en": [
+          "Anime Accessories",
+          "“The Fourth Sign” is a decorative re-creation of the kunai of Minato, the Fourth Hokage of Konoha."
+        ],
+        "ar": [
+          "إكسسوارات الأنمي",
+          "«الشارة الرابعة» إعادة تصوّر زخرفية لكوناي ميناتو، الهوكاغي الرابع لقرية كونوها."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "کونای میناتو | آن‌سو | فروشگاه روند",
+        "en": "Minato Kunai | Beyond Collection | RAVAND Store",
+        "ar": "كوناي ميناتو | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "نشان چهارم | کونای میناتو | آن‌سو | فروشگاه روند",
+        "en": "The Fourth Insignia — Minato Kunai | Beyond | RAVAND Store",
+        "ar": "كوناي ميناتو | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "«نشان چهارم» بازآفرینی دکوراتیو کونای مخصوص میناتو، هوکاگه چهارم دهکده کونوهاست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "“The Fourth Sign” is a decorative re-creation of the kunai of Minato, the Fourth Hokage of Konoha. Price, details and request options at the RAVAND store.",
+        "ar": "«الشارة الرابعة» إعادة تصوّر زخرفية لكوناي ميناتو، الهوكاغي الرابع لقرية كونوها. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "«نشان چهارم» بازآفرینی دکوراتیو کونای مخصوص میناتو، هوکاگه چهارم دهکده کونوهاست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "“The Fourth Sign” is a decorative re-creation of the kunai of Minato, the Fourth Hokage of Konoha. Price, details and request options at the RAVAND store.",
+        "ar": "«الشارة الرابعة» إعادة تصوّر زخرفية لكوناي ميناتو، الهوكاغي الرابع لقرية كونوها. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "ninja-kunai",
+      "url": {
+        "fa": "/fablab/store/products/ninja-kunai/",
+        "en": "/fablab/store/en/products/ninja-kunai/",
+        "ar": "/fablab/store/ar/products/ninja-kunai/"
+      },
+      "primaryKeyword": {
+        "fa": "نشان نینجا | کونای ساده",
+        "en": "Ninja Insignia — Ninja Kunai",
+        "ar": "كوناي نينجا"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اکسسوری انیمه",
+          "بازآفرینی یکی از نمادهای آشنای جهان نینجاها در قالب یک اثر تزئینی."
+        ],
+        "en": [
+          "Anime Accessories",
+          "A re-creation of one of the familiar symbols of the ninja world as a decorative piece."
+        ],
+        "ar": [
+          "إكسسوارات الأنمي",
+          "إعادة تصوّر لأحد رموز عالم النينجا المألوفة في قالب عمل زخرفي."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "کونای ساده | آن‌سو | فروشگاه روند",
+        "en": "Ninja Kunai | Beyond Collection | RAVAND Store",
+        "ar": "كوناي نينجا | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "نشان نینجا | کونای ساده | آن‌سو | فروشگاه روند",
+        "en": "Ninja Insignia — Ninja Kunai | Beyond | RAVAND Store",
+        "ar": "كوناي نينجا | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "بازآفرینی یکی از نمادهای آشنای جهان نینجاها در قالب یک اثر تزئینی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A re-creation of one of the familiar symbols of the ninja world as a decorative piece. Price, details and request options at the RAVAND store.",
+        "ar": "إعادة تصوّر لأحد رموز عالم النينجا المألوفة في قالب عمل زخرفي. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "بازآفرینی یکی از نمادهای آشنای جهان نینجاها در قالب یک اثر تزئینی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A re-creation of one of the familiar symbols of the ninja world as a decorative piece. Price, details and request options at the RAVAND store.",
+        "ar": "إعادة تصوّر لأحد رموز عالم النينجا المألوفة في قالب عمل زخرفي. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "call-of-duty-wall-art",
+      "url": {
+        "fa": "/fablab/store/products/call-of-duty-wall-art/",
+        "en": "/fablab/store/en/products/call-of-duty-wall-art/",
+        "ar": "/fablab/store/ar/products/call-of-duty-wall-art/"
+      },
+      "primaryKeyword": {
+        "fa": "Call of Duty | تابلوی Call of Duty",
+        "en": "Call of Duty — Call of Duty Wall Art",
+        "ar": "لوحة Call of Duty"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور دیواری",
+          "یادگاری از مأموریت‌های نفس‌گیر، شخصیت‌های خاطره‌انگیز و ساعت‌هایی که در دنیای Call of Duty سپری شده‌اند."
+        ],
+        "en": [
+          "Wall Décor",
+          "A keepsake of gripping missions, memorable characters and the hours spent in the world of Call of Duty."
+        ],
+        "ar": [
+          "ديكور جداري",
+          "تذكار من المهام المشوّقة والشخصيات التي لا تُنسى والساعات التي قضيتها في عالم Call of Duty."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "تابلوی Call of Duty | آن‌سو | فروشگاه روند",
+        "en": "Call of Duty Wall Art | Beyond Collection | RAVAND Store",
+        "ar": "لوحة Call of Duty | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "Call of Duty | تابلوی Call of Duty | آن‌سو | فروشگاه روند",
+        "en": "Call of Duty — Call of Duty Wall Art | Beyond | RAVAND Store",
+        "ar": "لوحة Call of Duty | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "یادگاری از مأموریت‌های نفس‌گیر، شخصیت‌های خاطره‌انگیز و ساعت‌هایی که در دنیای Call of Duty سپری شده‌اند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A keepsake of gripping missions, memorable characters and the hours spent in the world of Call of Duty. Price, details and request options at the RAVAND store.",
+        "ar": "تذكار من المهام المشوّقة والشخصيات التي لا تُنسى والساعات التي قضيتها في عالم Call of Duty. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "یادگاری از مأموریت‌های نفس‌گیر، شخصیت‌های خاطره‌انگیز و ساعت‌هایی که در دنیای Call of Duty سپری شده‌اند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A keepsake of gripping missions, memorable characters and the hours spent in the world of Call of Duty. Price, details and request options at the RAVAND store.",
+        "ar": "تذكار من المهام المشوّقة والشخصيات التي لا تُنسى والساعات التي قضيتها في عالم Call of Duty. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "counter-strike-wall-art",
+      "url": {
+        "fa": "/fablab/store/products/counter-strike-wall-art/",
+        "en": "/fablab/store/en/products/counter-strike-wall-art/",
+        "ar": "/fablab/store/ar/products/counter-strike-wall-art/"
+      },
+      "primaryKeyword": {
+        "fa": "Counter-Strike | تابلوی Counter-Strike",
+        "en": "Counter-Strike — Counter-Strike Wall Art",
+        "ar": "لوحة Counter-Strike"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور دیواری",
+          "برای تمام لحظه‌هایی که نتیجه یک راند به آخرین ثانیه گره خورده بود."
+        ],
+        "en": [
+          "Wall Décor",
+          "For all the moments when a round’s outcome hung on the final second."
+        ],
+        "ar": [
+          "ديكور جداري",
+          "لكل اللحظات التي كانت فيها نتيجة جولة معلّقة على الثانية الأخيرة."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "تابلوی Counter-Strike | آن‌سو | فروشگاه روند",
+        "en": "Counter-Strike Wall Art | Beyond Collection | RAVAND Store",
+        "ar": "لوحة Counter-Strike | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "Counter-Strike | تابلوی Counter-Strike | آن‌سو | فروشگاه روند",
+        "en": "Counter-Strike — Counter-Strike Wall Art | Beyond | RAVAND Store",
+        "ar": "لوحة Counter-Strike | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "برای تمام لحظه‌هایی که نتیجه یک راند به آخرین ثانیه گره خورده بود. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "For all the moments when a round’s outcome hung on the final second. Price, details and request options at the RAVAND store.",
+        "ar": "لكل اللحظات التي كانت فيها نتيجة جولة معلّقة على الثانية الأخيرة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "برای تمام لحظه‌هایی که نتیجه یک راند به آخرین ثانیه گره خورده بود. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "For all the moments when a round’s outcome hung on the final second. Price, details and request options at the RAVAND store.",
+        "ar": "لكل اللحظات التي كانت فيها نتيجة جولة معلّقة على الثانية الأخيرة. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "gta-wall-art",
+      "url": {
+        "fa": "/fablab/store/products/gta-wall-art/",
+        "en": "/fablab/store/en/products/gta-wall-art/",
+        "ar": "/fablab/store/ar/products/gta-wall-art/"
+      },
+      "primaryKeyword": {
+        "fa": "GTA | تابلوی GTA",
+        "en": "GTA — GTA Wall Art",
+        "ar": "لوحة GTA"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "دکور دیواری",
+          "خیابان‌های شلوغ، رانندگی‌های بی‌مقصد و شهری که همیشه چیزی برای کشف کردن داشت."
+        ],
+        "en": [
+          "Wall Décor",
+          "Crowded streets, aimless drives and a city that always had something to discover."
+        ],
+        "ar": [
+          "ديكور جداري",
+          "شوارع مزدحمة، وقيادة بلا وجهة، ومدينة كان فيها دائمًا شيء للاكتشاف."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "تابلوی GTA | آن‌سو | فروشگاه روند",
+        "en": "GTA Wall Art | Beyond Collection | RAVAND Store",
+        "ar": "لوحة GTA | ما وراء | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "GTA | تابلوی GTA | آن‌سو | فروشگاه روند",
+        "en": "GTA — GTA Wall Art | Beyond | RAVAND Store",
+        "ar": "لوحة GTA | ما وراء | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "خیابان‌های شلوغ، رانندگی‌های بی‌مقصد و شهری که همیشه چیزی برای کشف کردن داشت. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "Crowded streets, aimless drives and a city that always had something to discover. Price, details and request options at the RAVAND store.",
+        "ar": "شوارع مزدحمة، وقيادة بلا وجهة، ومدينة كان فيها دائمًا شيء للاكتشاف. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "خیابان‌های شلوغ، رانندگی‌های بی‌مقصد و شهری که همیشه چیزی برای کشف کردن داشت. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "Crowded streets, aimless drives and a city that always had something to discover. Price, details and request options at the RAVAND store.",
+        "ar": "شوارع مزدحمة، وقيادة بلا وجهة، ومدينة كان فيها دائمًا شيء للاكتشاف. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "product",
+      "id": "touch-switch-partner",
+      "url": {
+        "fa": "/fablab/store/products/touch-switch-partner/",
+        "en": "/fablab/store/en/products/touch-switch-partner/",
+        "ar": "/fablab/store/ar/products/touch-switch-partner/"
+      },
+      "primaryKeyword": {
+        "fa": "کلید لمسی؛ محصول همکار روند",
+        "en": "Touch Switch — RAVAND Partner Product",
+        "ar": "مفتاح لمس – منتج شريك"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "محصول همکار",
+          "کلیدی با عملکرد لمسی برای کنترل روشنایی و ایجاد ظاهری مدرن در فضای داخلی."
+        ],
+        "en": [
+          "Partner Products",
+          "A touch switch for lighting control that brings a modern look to interior spaces."
+        ],
+        "ar": [
+          "منتجات الشركاء",
+          "مفتاح بلمس للتحكم في الإضاءة وإضفاء مظهر عصري على المساحات الداخلية."
+        ]
+      },
+      "searchIntent": {
+        "fa": "یافتن محصول و بررسی قیمت یا ثبت درخواست",
+        "en": "Find the product and review price or submit an inquiry",
+        "ar": "العثور على المنتج ومراجعة السعر أو إرسال استفسار"
+      },
+      "existingTitle": {
+        "fa": "کلید لمسی؛ محصول همکار روند | فروشگاه روند",
+        "en": "Touch Switch — RAVAND Partner Product | RAVAND Store",
+        "ar": "مفتاح لمس – منتج شريك | متجر روند"
+      },
+      "recommendedTitle": {
+        "fa": "کلید لمسی؛ محصول همکار روند | محصول همکار | فروشگاه روند",
+        "en": "Touch Switch — RAVAND Partner Product | Partner Product | RAVAND Store",
+        "ar": "مفتاح لمس – منتج شريك | منتج شريك | متجر روند"
+      },
+      "existingDescription": {
+        "fa": "کلیدی با عملکرد لمسی برای کنترل روشنایی و ایجاد ظاهری مدرن در فضای داخلی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A touch switch for lighting control that brings a modern look to interior spaces. Price, details and request options at the RAVAND store.",
+        "ar": "مفتاح بلمس للتحكم في الإضاءة وإضفاء مظهر عصري على المساحات الداخلية. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "recommendedDescription": {
+        "fa": "کلیدی با عملکرد لمسی برای کنترل روشنایی و ایجاد ظاهری مدرن در فضای داخلی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+        "en": "A touch switch for lighting control that brings a modern look to interior spaces. Price, details and request options at the RAVAND store.",
+        "ar": "مفتاح بلمس للتحكم في الإضاءة وإضفاء مظهر عصري على المساحات الداخلية. السعر والتفاصيل وطلب المنتج في متجر روند."
+      },
+      "changeReason": "Retain approved localized product copy; use the branded display identity with its collection and store in the generated page title.",
+      "evidence": "Inferred from approved catalog names, category, collection, and descriptions; no search volume or ranking data asserted."
+    },
+    {
+      "type": "collection",
+      "id": "faith",
+      "url": {
+        "fa": "/fablab/store/collections/faith/",
+        "en": "/fablab/store/en/collections/faith/",
+        "ar": "/fablab/store/ar/collections/faith/"
+      },
+      "primaryKeyword": {
+        "fa": "ایمان",
+        "en": "Faith",
+        "ar": "الإيمان"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "معنویت، باور و ارادت",
+          "آثار معنوی و یادبودی برای گوشه‌های شخصی، هدیه و یادآوری."
+        ],
+        "en": [
+          "Spirituality, belief and devotion",
+          "Devotional and commemorative pieces for personal corners, gifts and remembrance."
+        ],
+        "ar": [
+          "الروحانية والإيمان والولاء",
+          "أعمال إيمانية وتذكارية لزوايا شخصية وهدايا واستحضار الذكرى."
+        ]
+      },
+      "searchIntent": {
+        "fa": "مرور داستان مجموعه و محصولات مرتبط",
+        "en": "Explore the collection story and its products",
+        "ar": "استكشاف قصة المجموعة ومنتجاتها"
+      },
+      "existingTitle": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedTitle": {
+        "fa": "ایمان | مجموعهٔ روند",
+        "en": "Faith | RAVAND Collection",
+        "ar": "الإيمان | مجموعة روند"
+      },
+      "existingDescription": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedDescription": {
+        "fa": "آثار معنوی و یادبودی برای گوشه‌های شخصی، هدیه و یادآوری.",
+        "en": "Devotional and commemorative pieces for personal corners, gifts and remembrance.",
+        "ar": "أعمال إيمانية وتذكارية لزوايا شخصية وهدايا واستحضار الذكرى."
+      },
+      "approvedIntro": {
+        "fa": "گاهی فاصله میان ما و آنچه به آن باور داریم، تنها به اندازه یک نگاه، یک سلام یا یک دعای زیر لب است. مجموعه «ایمان» روایتی از پیوندهای قلبی، لحظه‌های نیایش، دلتنگی‌های زیارت و باورهایی‌ست که در عمیق‌ترین لایه‌های وجودمان ریشه دارند. هر اثر از این مجموعه، یادآور احساساتی آشناست؛ احساساتی از جنس آرامش، ارادت، امید و حضور. روایتی از آنچه در دل مانده است.",
+        "en": "Sometimes the distance between us and what we believe in is only a glance, a greeting, or a prayer whispered under the breath. The FAITH collection tells of heartfelt bonds, moments of prayer, the longing of pilgrimage, and beliefs rooted in the deepest layers of our being. Each work is a reminder of familiar feelings: serenity, devotion, hope and presence. A story of what remains in the heart.",
+        "ar": "أحيانًا لا تكون المسافة بيننا وبين ما نؤمن به إلا نظرة أو تحية أو دعاءً يُهمس. مجموعة «الإيمان» حكاية عن الروابط القلبية، ولحظات الدعاء، وشوق الزيارة، ومعتقدات متجذرة في أعمق طبقات كياننا. كل عمل فيها تذكير بمشاعر مألوفة: السكينة، والولاء، والأمل، والحضور. حكاية عمّا بقي في القلب."
+      },
+      "changeReason": "New editorial route; metadata uses the approved short collection description and links to the real members only.",
+      "evidence": "Inferred from approved collection names, identity, short description, and introduction; no search volume or ranking data asserted."
+    },
+    {
+      "type": "collection",
+      "id": "power",
+      "url": {
+        "fa": "/fablab/store/collections/power/",
+        "en": "/fablab/store/en/collections/power/",
+        "ar": "/fablab/store/ar/collections/power/"
+      },
+      "primaryKeyword": {
+        "fa": "اقتدار",
+        "en": "Power",
+        "ar": "الاقتدار"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "هویت، صلابت و آرمان",
+          "تندیس‌ها و المان‌هایی دربارهٔ عزم، رشد و حس تعلق به مکان."
+        ],
+        "en": [
+          "Identity, dignity and aspiration",
+          "Sculptures and monuments about resolve, growth and a sense of place."
+        ],
+        "ar": [
+          "الهوية والصلابة والطموح",
+          "منحوتات ومجسمات عن العزم والنمو والانتماء إلى المكان."
+        ]
+      },
+      "searchIntent": {
+        "fa": "مرور داستان مجموعه و محصولات مرتبط",
+        "en": "Explore the collection story and its products",
+        "ar": "استكشاف قصة المجموعة ومنتجاتها"
+      },
+      "existingTitle": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedTitle": {
+        "fa": "اقتدار | مجموعهٔ روند",
+        "en": "Power | RAVAND Collection",
+        "ar": "الاقتدار | مجموعة روند"
+      },
+      "existingDescription": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedDescription": {
+        "fa": "تندیس‌ها و المان‌هایی دربارهٔ عزم، رشد و حس تعلق به مکان.",
+        "en": "Sculptures and monuments about resolve, growth and a sense of place.",
+        "ar": "منحوتات ومجسمات عن العزم والنمو والانتماء إلى المكان."
+      },
+      "approvedIntro": {
+        "fa": "در پس هر سرزمین، داستانی از اراده، ایستادگی، تلاش و آرزوهای نسلی نهفته است که به فردایی روشن‌تر می‌اندیشد. مجموعه «اقتدار» بازتابی از هویت، صلابت، پیشرفت و آرمان‌هایی‌ست که در گذر زمان معنا یافته‌اند. هر اثر از این مجموعه، بخشی از یک روایت بزرگ‌تر را در خود جای داده است؛ روایتی از گذشته‌ای که به یاد می‌آوریم، امروزی که در آن ایستاده‌ایم و آینده‌ای که در پی ساختنش هستیم. از ریشه‌های دیروز تا افق‌های فردا.",
+        "en": "Behind every land lies a story of will, steadfastness, effort and the dreams of a generation thinking of a brighter tomorrow. The POWER collection reflects identity, dignity, progress and the aspirations that have found meaning over time. Each work carries part of a larger story: of a past we remember, a present we stand in, and a future we are building. From yesterday’s roots to tomorrow’s horizons.",
+        "ar": "خلف كل أرض حكاية عن الإرادة والثبات والسعي وأحلام جيل يفكر في غدٍ أكثر إشراقًا. مجموعة «الاقتدار» انعكاس للهوية والصلابة والتقدم والطموحات التي وجدت معناها عبر الزمن. كل عمل يحمل جزءًا من حكاية أكبر: عن ماضٍ نتذكره، وحاضرٍ نقف فيه، ومستقبلٍ نسعى لبنائه. من جذور الأمس إلى آفاق الغد."
+      },
+      "changeReason": "New editorial route; metadata uses the approved short collection description and links to the real members only.",
+      "evidence": "Inferred from approved collection names, identity, short description, and introduction; no search volume or ranking data asserted."
+    },
+    {
+      "type": "collection",
+      "id": "myth",
+      "url": {
+        "fa": "/fablab/store/collections/myth/",
+        "en": "/fablab/store/en/collections/myth/",
+        "ar": "/fablab/store/ar/collections/myth/"
+      },
+      "primaryKeyword": {
+        "fa": "افسانه",
+        "en": "Myth",
+        "ar": "الأسطورة"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اسطوره، فرهنگ و خیال",
+          "روایتی خیال‌انگیز از پوشش ایرانی و انار؛ مجموعه‌ای که با یک اثر آغاز می‌شود."
+        ],
+        "en": [
+          "Myth, culture and imagination",
+          "An imaginative tale of Iranian dress and pomegranate; a collection that opens with one work."
+        ],
+        "ar": [
+          "الأسطورة والثقافة والخيال",
+          "حكاية خيالية من الزي الإيراني والرمان؛ مجموعة تبدأ بعمل واحد."
+        ]
+      },
+      "searchIntent": {
+        "fa": "مرور داستان مجموعه و محصولات مرتبط",
+        "en": "Explore the collection story and its products",
+        "ar": "استكشاف قصة المجموعة ومنتجاتها"
+      },
+      "existingTitle": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedTitle": {
+        "fa": "افسانه | مجموعهٔ روند",
+        "en": "Myth | RAVAND Collection",
+        "ar": "الأسطورة | مجموعة روند"
+      },
+      "existingDescription": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedDescription": {
+        "fa": "روایتی خیال‌انگیز از پوشش ایرانی و انار؛ مجموعه‌ای که با یک اثر آغاز می‌شود.",
+        "en": "An imaginative tale of Iranian dress and pomegranate; a collection that opens with one work.",
+        "ar": "حكاية خيالية من الزي الإيراني والرمان؛ مجموعة تبدأ بعمل واحد."
+      },
+      "approvedIntro": {
+        "fa": "روزی، پیش از آنکه قصه‌ها بر صفحه‌های کتاب نوشته شوند، در خیال آدم‌ها زندگی می‌کردند. از نسلی به نسل دیگر سفر می‌کردند و با هر روایت، رنگ و جانی تازه می‌گرفتند. مجموعه «افسانه» سفری‌ست به سرزمین اسطوره‌ها، روایت‌های کهن، شخصیت‌های خیال‌انگیز و نمادهایی که از دل فرهنگ و تخیل انسان برخاسته‌اند. هر اثر، دریچه‌ای‌ست به جهانی آمیخته با راز، زیبایی و شگفتی؛ جهانی که هنوز در گوشه‌ای از خیال ما زنده است. قصه‌هایی از گذشته، با جانی تازه در امروز.",
+        "en": "Once, before stories were written on the pages of books, they lived in people’s imagination. They travelled from generation to generation and took on fresh colour and life with every telling. The MYTH collection is a journey through ancient characters, legendary tales and symbols rising from human culture and imagination. Each work is a window onto a world still alive in a corner of our imagination. Tales of the past, with new life today.",
+        "ar": "يومًا، قبل أن تُكتب الحكايات على صفحات الكتب، كانت تعيش في خيال البشر. كانت تسافر من جيل إلى جيل، وتكتسب مع كل رواية لونًا وحياة جديدة. مجموعة «الأسطورة» رحلة إلى أرض الأساطير، والروايات القديمة، والشخصيات الخيالية، والرموز النابعة من الثقافة والخيال الإنساني. كل عمل نافذة على عالم ما زال حيًا في زاوية من خيالنا. حكايات من الماضي بحياة جديدة في الحاضر."
+      },
+      "changeReason": "New editorial route; metadata uses the approved short collection description and links to the real members only.",
+      "evidence": "Inferred from approved collection names, identity, short description, and introduction; no search volume or ranking data asserted."
+    },
+    {
+      "type": "collection",
+      "id": "beyond",
+      "url": {
+        "fa": "/fablab/store/collections/beyond/",
+        "en": "/fablab/store/en/collections/beyond/",
+        "ar": "/fablab/store/ar/collections/beyond/"
+      },
+      "primaryKeyword": {
+        "fa": "آن‌سو",
+        "en": "Beyond",
+        "ar": "ما وراء"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "سینما، انیمه، بازی و نوستالژی",
+          "فیگورها، جاکلیدی‌ها و آثار دکوری از جهان‌های خیالی و بازی‌ها برای میز و دیوار."
+        ],
+        "en": [
+          "Cinema, anime, games and nostalgia",
+          "Figures, keychains and décor from imagined worlds and games for desk and wall."
+        ],
+        "ar": [
+          "السينما والأنمي والألعاب والحنين",
+          "مجسمات وميداليات وقطع ديكور من عوالم خيالية وألعاب للمكتب والجدار."
+        ]
+      },
+      "searchIntent": {
+        "fa": "مرور داستان مجموعه و محصولات مرتبط",
+        "en": "Explore the collection story and its products",
+        "ar": "استكشاف قصة المجموعة ومنتجاتها"
+      },
+      "existingTitle": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedTitle": {
+        "fa": "آن‌سو | مجموعهٔ روند",
+        "en": "Beyond | RAVAND Collection",
+        "ar": "ما وراء | مجموعة روند"
+      },
+      "existingDescription": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedDescription": {
+        "fa": "فیگورها، جاکلیدی‌ها و آثار دکوری از جهان‌های خیالی و بازی‌ها برای میز و دیوار.",
+        "en": "Figures, keychains and décor from imagined worlds and games for desk and wall.",
+        "ar": "مجسمات وميداليات وقطع ديكور من عوالم خيالية وألعاب للمكتب والجدار."
+      },
+      "approvedIntro": {
+        "fa": "بعضی جهان‌ها را هرگز از نزدیک ندیده‌ایم، اما کوچه‌هایشان را به خاطر داریم. با شخصیت‌هایشان بزرگ شده‌ایم، برایشان اشک ریخته‌ایم، با پیروزی‌هایشان لبخند زده‌ایم و گاهی آرزو کرده‌ایم کاش می‌توانستیم برای لحظه‌ای وارد دنیایشان شویم. مجموعه «آن سوی» برای همین آرزو خلق شده است. تکه‌هایی از جهان‌های محبوبمان که از مرز تصویر، داستان و خیال عبور کرده‌اند و حالا جایی در دنیای واقعی ما دارند. تکه‌هایی از جهان‌هایی که دوست‌شان داریم.",
+        "en": "Some worlds we have never seen up close, yet we remember their alleys. We grew up with their characters, wept for them, smiled at their victories, and sometimes wished we could step into their world for a moment. The BEYOND collection was created for that wish. Pieces of the worlds we love that have crossed the border of image, story and imagination and now have a place in our real world. Pieces of the worlds we love.",
+        "ar": "بعض العوالم لم نرها عن قرب قط، لكننا نتذكر أزقتها. كبرنا مع شخصياتها، وبكينا لها، وابتسمنا لانتصاراتها، وتمنينا أحيانًا لو استطعنا دخول عالمها للحظة. مجموعة «ما وراء» خُلقت لهذه الأمنية. قطع من عوالمنا المحبوبة تجاوزت حدود الصورة والحكاية والخيال، ولها الآن مكان في عالمنا الواقعي. قطع من عوالم نحبها."
+      },
+      "changeReason": "New editorial route; metadata uses the approved short collection description and links to the real members only.",
+      "evidence": "Inferred from approved collection names, identity, short description, and introduction; no search volume or ranking data asserted."
+    },
+    {
+      "type": "collection",
+      "id": "silence",
+      "url": {
+        "fa": "/fablab/store/collections/silence/",
+        "en": "/fablab/store/en/collections/silence/",
+        "ar": "/fablab/store/ar/collections/silence/"
+      },
+      "primaryKeyword": {
+        "fa": "سکوت",
+        "en": "Silence",
+        "ar": "الصمت"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "هنر، مینیمالیسم و آرامش",
+          "لاین‌آرت‌ها و اشیای کم‌جزئیات که آرام و بی‌صدا سخن می‌گویند."
+        ],
+        "en": [
+          "Art, minimalism and calm",
+          "Line art and reduced-detail objects that speak quietly and without sound."
+        ],
+        "ar": [
+          "الفن والبساطة والهدوء",
+          "أعمال خطية وقطع قليلة التفاصيل تتحدث بهدوء وبلا صوت."
+        ]
+      },
+      "searchIntent": {
+        "fa": "مرور داستان مجموعه و محصولات مرتبط",
+        "en": "Explore the collection story and its products",
+        "ar": "استكشاف قصة المجموعة ومنتجاتها"
+      },
+      "existingTitle": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedTitle": {
+        "fa": "سکوت | مجموعهٔ روند",
+        "en": "Silence | RAVAND Collection",
+        "ar": "الصمت | مجموعة روند"
+      },
+      "existingDescription": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedDescription": {
+        "fa": "لاین‌آرت‌ها و اشیای کم‌جزئیات که آرام و بی‌صدا سخن می‌گویند.",
+        "en": "Line art and reduced-detail objects that speak quietly and without sound.",
+        "ar": "أعمال خطية وقطع قليلة التفاصيل تتحدث بهدوء وبلا صوت."
+      },
+      "approvedIntro": {
+        "fa": "در میان تمام هیاهوی جهان، اشیایی هستند که آرام در گوشه‌ای از زندگی ما می‌نشینند. روی میز، کنار کتاب‌ها، بر دیوار یا در روشنایی کمرنگ شب. مجموعه «سکوت» روایتی از حضور همین اشیاست؛ آثاری که برای دیده شدن نیازی به فریاد ندارند. هر خط، هر انحنا و هر سایه، دعوتی‌ست به مکثی کوتاه، نگاهی دوباره و کشف زیبایی در ساده‌ترین لحظه‌های زندگی. برای لحظه‌هایی که جهان کمی آرام‌تر است.",
+        "en": "Amid all the noise of the world, there are objects that sit quietly in a corner of our lives. On a desk, beside books, on a wall, or in the dim light of night. The SILENCE collection tells of the presence of these very objects: works that need no shout to be seen. Every line, every curve and every shadow is an invitation to pause, look again, and discover beauty in the simplest moments of life. For moments when the world is a little calmer.",
+        "ar": "وسط كل ضجيج العالم، توجد أشياء تجلس بهدوء في زاوية من حياتنا. على المكتب، أو قرب الكتب، أو على الجدار، أو في ضوء الليل الخافت. مجموعة «الصمت» حكاية عن حضور هذه الأشياء نفسها؛ أعمال لا تحتاج إلى صراخ لتُرى. كل خط، وكل انحناء، وكل ظل، دعوة إلى وقفة قصيرة، ونظرة ثانية، واكتشاف الجمال في أبسط لحظات الحياة. للحظات التي يكون فيها العالم أهدأ قليلًا."
+      },
+      "changeReason": "New editorial route; metadata uses the approved short collection description and links to the real members only.",
+      "evidence": "Inferred from approved collection names, identity, short description, and introduction; no search volume or ranking data asserted."
+    },
+    {
+      "type": "collection",
+      "id": "orbit",
+      "url": {
+        "fa": "/fablab/store/collections/orbit/",
+        "en": "/fablab/store/en/collections/orbit/",
+        "ar": "/fablab/store/ar/collections/orbit/"
+      },
+      "primaryKeyword": {
+        "fa": "مدار",
+        "en": "Orbit",
+        "ar": "المدار"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "هندسه، فناوری و کارایی",
+          "اشیای کاربردی برای میز، دیوار و تجهیزات روزمره؛ نظم در مسیر هر روز."
+        ],
+        "en": [
+          "Geometry, technology and function",
+          "Functional objects for desk, wall and everyday gear; order along the daily route."
+        ],
+        "ar": [
+          "الهندسة والتقنية والوظيفة",
+          "أغراض عملية للمكتب والجدار والمعدات اليومية؛ تنظيم في مسار كل يوم."
+        ]
+      },
+      "searchIntent": {
+        "fa": "مرور داستان مجموعه و محصولات مرتبط",
+        "en": "Explore the collection story and its products",
+        "ar": "استكشاف قصة المجموعة ومنتجاتها"
+      },
+      "existingTitle": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedTitle": {
+        "fa": "مدار | مجموعهٔ روند",
+        "en": "Orbit | RAVAND Collection",
+        "ar": "المدار | مجموعة روند"
+      },
+      "existingDescription": {
+        "fa": "",
+        "en": "",
+        "ar": ""
+      },
+      "recommendedDescription": {
+        "fa": "اشیای کاربردی برای میز، دیوار و تجهیزات روزمره؛ نظم در مسیر هر روز.",
+        "en": "Functional objects for desk, wall and everyday gear; order along the daily route.",
+        "ar": "أغراض عملية للمكتب والجدار والمعدات اليومية؛ تنظيم في مسار كل يوم."
+      },
+      "approvedIntro": {
+        "fa": "زندگی ما از حرکت‌های کوچکی شکل گرفته است که هر روز تکرار می‌شوند، برداشتن، گذاشتن، چرخاندن، لمس کردن و دوباره آغاز کردن. در میان این حرکت‌های آشنا، اشیایی حضور دارند که به روزهای ما نظم، زیبایی و معنا می‌بخشند. مجموعه «مدار» حاصل پیوند هندسه، خلاقیت، فناوری و کاربرد است. آثاری با الهام از نظم جهان، فرم‌های معاصر و نیازهای زندگی امروز که هرکدام جای خود را در گردش روزمره زندگی ما پیدا می‌کنند. جایی که زیبایی و کارایی به یکدیگر می‌رسند.",
+        "en": "Our lives are shaped by small movements repeated every day: picking up, putting down, turning, touching, and beginning again. Among these familiar movements are objects that bring order, beauty and meaning to our days. The ORBIT collection is the meeting of geometry, creativity, technology and function. Works inspired by the order of the universe, contemporary forms and the needs of today’s life, each finding its place in our daily orbit. Where beauty and function meet.",
+        "ar": "تتشكل حياتنا من حركات صغيرة تتكرر كل يوم: الأخذ، والوضع، والتدوير، واللمس، والبدء من جديد. بين هذه الحركات المألوفة أشياء تمنح أيامنا النظام والجمال والمعنى. مجموعة «المدار» هي لقاء الهندسة والإبداع والتقنية والوظيفة. أعمال مستوحاة من نظام الكون، والأشكال المعاصرة، واحتياجات الحياة اليومية، يجد كل منها مكانه في مدار حياتنا اليومي. حيث يلتقي الجمال والوظيفة."
+      },
+      "changeReason": "New editorial route; metadata uses the approved short collection description and links to the real members only.",
+      "evidence": "Inferred from approved collection names, identity, short description, and introduction; no search volume or ranking data asserted."
+    },
+    {
+      "type": "store",
+      "id": "store-fa",
+      "url": {
+        "fa": "/fablab/store/"
+      },
+      "primaryKeyword": {
+        "fa": "فروشگاه روند",
+        "en": "RAVAND Store",
+        "ar": "متجر روند"
+      },
+      "secondaryKeywords": {
+        "fa": [
+          "اشیائی که روند دارند"
+        ]
+      },
+      "searchIntent": {
+        "fa": "مرور و یافتن محصولات فروشگاه"
+      },
+      "existingTitle": {
+        "fa": "فروشگاه روند | اشیائی که روند دارند"
+      },
+      "recommendedTitle": {
+        "fa": "فروشگاه روند | اشیائی که روند دارند"
+      },
+      "existingDescription": {
+        "fa": ""
+      },
+      "recommendedDescription": {
+        "fa": "فروشگاه روند؛ محصولات هنری و کاربردی در شش مجموعهٔ تحریریه با قیمت شفاف یا استعلامی."
+      },
+      "changeReason": "Static localized landing route with crawlable links to all products and approved collection pages.",
+      "evidence": "Inferred from RAVAND brand and approved store/collection data; no search volume or ranking data asserted."
+    },
+    {
+      "type": "store",
+      "id": "store-en",
+      "url": {
+        "en": "/fablab/store/en/"
+      },
+      "primaryKeyword": {
+        "fa": "فروشگاه روند",
+        "en": "RAVAND Store",
+        "ar": "متجر روند"
+      },
+      "secondaryKeywords": {
+        "en": [
+          "Objects with a process"
+        ]
+      },
+      "searchIntent": {
+        "en": "Browse and find store products"
+      },
+      "existingTitle": {
+        "en": "The RAVAND Store | Objects with a process"
+      },
+      "recommendedTitle": {
+        "en": "The RAVAND Store | Objects with a process"
+      },
+      "existingDescription": {
+        "en": ""
+      },
+      "recommendedDescription": {
+        "en": "RAVAND Store: artistic and functional products in six editorial collections with clear or on-request pricing."
+      },
+      "changeReason": "Static localized landing route with crawlable links to all products and approved collection pages.",
+      "evidence": "Inferred from RAVAND brand and approved store/collection data; no search volume or ranking data asserted."
+    },
+    {
+      "type": "store",
+      "id": "store-ar",
+      "url": {
+        "ar": "/fablab/store/ar/"
+      },
+      "primaryKeyword": {
+        "fa": "فروشگاه روند",
+        "en": "RAVAND Store",
+        "ar": "متجر روند"
+      },
+      "secondaryKeywords": {
+        "ar": [
+          "أشياء لها مسار"
+        ]
+      },
+      "searchIntent": {
+        "ar": "تصفح منتجات المتجر والعثور عليها"
+      },
+      "existingTitle": {
+        "ar": "متجر روند | أشياء لها مسار"
+      },
+      "recommendedTitle": {
+        "ar": "متجر روند | أشياء لها مسار"
+      },
+      "existingDescription": {
+        "ar": ""
+      },
+      "recommendedDescription": {
+        "ar": "متجر روند: منتجات فنية وعملية ضمن ست مجموعات تحريرية بأسعار واضحة أو عند الطلب."
+      },
+      "changeReason": "Static localized landing route with crawlable links to all products and approved collection pages.",
+      "evidence": "Inferred from RAVAND brand and approved store/collection data; no search volume or ranking data asserted."
+    }
+  ]
+}

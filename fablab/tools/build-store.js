@@ -12,8 +12,11 @@ const { shell, escapeHtml, jsonLd } = require('./layout');
 
 const ROOT = path.resolve(__dirname, '..');
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'products.json'), 'utf8'));
+const collectionData = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'collections.json'), 'utf8'));
+const imageManifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'product-images.json'), 'utf8'));
 const products = data.products || [];
 const page = shell({ prefix: '../', storeHref: './' });
+const locales = require('./store-locales');
 
 const itemList = products.map((product, index) => ({
   '@type': 'ListItem',
@@ -204,6 +207,18 @@ ${jsonLd(structured)}
               <svg aria-hidden="true"><use href="#icon-chevron"></use></svg>
             </div>
           </div>
+
+          <div class="store-sort store-price-filter">
+            <label for="store-price-filter" data-i18n="store.priceFilterLabel">وضعیت قیمت</label>
+            <div class="store-sort__field">
+              <select id="store-price-filter" data-store-price-filter>
+                <option value="all" data-i18n="store.priceFilterAll">همهٔ محصولات</option>
+                <option value="priced" data-i18n="store.priceFilterPriced">دارای قیمت اعلام‌شده</option>
+                <option value="inquiry" data-i18n="store.priceFilterInquiry">نیازمند استعلام قیمت</option>
+              </select>
+              <svg aria-hidden="true"><use href="#icon-chevron"></use></svg>
+            </div>
+          </div>
         </div>
 
         <p class="store-filter-label" data-i18n="store.collectionsLabel">مجموعه‌های تحریریه</p>
@@ -238,7 +253,7 @@ ${jsonLd(structured)}
         </div>
 
         <noscript>
-          <p class="store-noscript">برای دیدن فهرست محصولات، جاوااسکریپت را فعال کنید یا با روند تماس بگیرید.</p>
+          <p class="store-noscript" data-i18n="store.noscript">فهرست محصولات و پیوند به صفحهٔ هر محصول در همین صفحه در دسترس است؛ برای فیلتر و جست‌وجوی تعاملی، جاوااسکریپت را فعال کنید.</p>
         </noscript>
       </div>
     </section>
@@ -291,6 +306,94 @@ ${jsonLd(structured)}
 </html>
 `;
 
-const target = path.join(ROOT, 'store', 'index.html');
-fs.writeFileSync(target, html, 'utf8');
-console.log('Wrote ' + target + ' (' + products.length + ' products)');
+function renderCollectionCard(meta, lang, routeDirectory) {
+  const name = locales.localized(meta.name, lang);
+  const slogan = locales.localized(meta.slogan, lang);
+  const intro = locales.localized(meta.intro, lang);
+  const short = locales.localized(meta.short, lang);
+  const href = locales.relativeUrl(routeDirectory, locales.collectionPath(meta.key, lang));
+  const count = products.filter((product) => product.collection === meta.key).length;
+  return '<article class="collection-card" role="listitem" style="--collection-accent:' + locales.escapeHtml(meta.accent || '#164D3B') + '">' +
+    '<span class="collection-card__watermark" aria-hidden="true" dir="ltr">' + locales.escapeHtml(meta.latin || '') + '</span>' +
+    '<p class="collection-card__eyebrow"><span class="collection-card__dot" aria-hidden="true"></span><span dir="ltr">' + locales.escapeHtml(meta.latin || '') + '</span><span class="collection-card__index" dir="ltr">' + String(meta.order).padStart(2, '0') + '</span></p>' +
+    '<h3 class="collection-card__title"><a href="' + locales.escapeHtml(href) + '">' + locales.escapeHtml(name) + '</a></h3>' +
+    '<p class="collection-card__slogan">' + locales.escapeHtml(slogan) + '</p><p class="collection-card__text">' + locales.escapeHtml(short || intro) + '</p>' +
+    '<div class="collection-card__foot"><span class="collection-card__count">' + count + ' ' + locales.escapeHtml(locales.translate('store.statProducts', lang)) + '</span>' +
+    '<a class="collection-card__link" href="' + locales.escapeHtml(href) + '">' + locales.escapeHtml(locales.translate('store.viewCollection', lang)) + '<svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a></div></article>';
+}
+
+function buildLocalizedStore(lang) {
+  const routeDirectory = lang === 'fa' ? 'fablab/store/' : 'fablab/store/' + lang + '/';
+  const canonicalPath = locales.storePath(lang);
+  const description = locales.translate('store.schemaDescription', lang);
+  const title = locales.translate('store.pageTitle', lang) + ' | ' + locales.translate('store.title', lang);
+  const assetPrefix = lang === 'fa' ? '../assets/' : '../../assets/';
+  let output = html;
+
+  output = output.replace(/<link rel="alternate" hreflang="[^"]+" href="[^"]+">\s*/g, '');
+  output = output.replace('<link rel="canonical" href="https://tpe-co.ir/fablab/store/">',
+    '<link rel="canonical" href="https://tpe-co.ir' + canonicalPath + '">\n  ' + locales.addLanguageAlternates(canonicalPath));
+  output = output.replace(/<title>[\s\S]*?<\/title>/, '<title>' + locales.escapeHtml(title) + '</title>');
+  output = output.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + locales.escapeHtml(description) + '">');
+  output = output.replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="' + locales.escapeHtml(title) + '">');
+  output = output.replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="' + locales.escapeHtml(description) + '">');
+  output = output.replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://tpe-co.ir' + canonicalPath + '">');
+  output = output.replace(/<meta property="og:locale" content="[^"]*">/, '<meta property="og:locale" content="' + locales.OG_LOCALE[lang] + '">');
+  output = output.replace(/<meta name="twitter:title" content="[^"]*">/, '<meta name="twitter:title" content="' + locales.escapeHtml(title) + '">');
+  output = output.replace(/<meta name="twitter:description" content="[^"]*">/, '<meta name="twitter:description" content="' + locales.escapeHtml(description) + '">');
+
+  const collectionCards = collectionData.collections.map((item) => renderCollectionCard(item, lang, routeDirectory)).join('\n');
+  output = output.replace(/<div class="store-editorial__grid" data-store-collection-cards[^>]*><\/div>/,
+    '<div class="store-editorial__grid" data-store-collection-cards role="list" aria-label="' + locales.escapeHtml(locales.translate('store.collectionsGridLabel', lang)) + '">' + collectionCards + '</div>');
+
+  const cards = products.map((product) => locales.productCard(product, lang, imageManifest, assetPrefix, routeDirectory)).join('\n');
+  output = output.replace(/<div class="product-grid" data-store-grid[^>]*><\/div>/,
+    '<div class="product-grid" data-store-grid aria-label="' + locales.escapeHtml(locales.translate('store.gridLabel', lang)) + '">' + cards + '</div>');
+  output = output.replace('class="store-results" data-store-results hidden', 'class="store-results" data-store-results');
+  output = output.replace('data-store-loading data-i18n="store.loading"', 'data-store-loading hidden data-i18n="store.loading"');
+
+  if (lang !== 'fa') {
+    output = output.replace(/\.\.\/assets\//g, '../../assets/');
+    output = output.replace(/\.\.\/#/g, '../../#');
+  }
+  if (lang === 'en') {
+    output = output.replace(/\s*<link rel="preload" href="[^"]*\/fonts\/[^"]+"[^>]*>/g, '');
+  } else if (lang === 'ar') {
+    output = output.replace(/\s*<link rel="preload" href="[^"]*noto-nastaliq-urdu-arabic\.woff2"[^>]*>/g, '');
+    output = output.replace(/vazirmatn-arabic\.woff2/g, 'noto-naskh-arabic-arabic.woff2');
+  }
+
+  const jsonLdMatch = output.match(/<script type="application\/ld\+json">\s*([\s\S]*?)\s*<\/script>/);
+  if (jsonLdMatch) {
+    const graph = JSON.parse(jsonLdMatch[1]);
+    graph['@graph'].forEach((node) => {
+      if (node['@type'] === 'CollectionPage') {
+        node['@id'] = 'https://tpe-co.ir' + canonicalPath + '#page';
+        node.url = 'https://tpe-co.ir' + canonicalPath;
+        node.name = locales.translate('store.pageTitle', lang);
+        node.description = description;
+        node.inLanguage = lang;
+        node.mainEntity.itemListElement = products.map((product, index) => ({
+          '@type': 'ListItem', position: index + 1,
+          url: 'https://tpe-co.ir' + locales.productPath(product.slug, lang),
+          name: locales.localized(product.name, lang)
+        }));
+      } else if (node['@type'] === 'BreadcrumbList') {
+        node.itemListElement[0].name = locales.translate('brand.mark', lang);
+        node.itemListElement[1].name = locales.translate('product.storeCrumb', lang);
+        node.itemListElement[1].item = 'https://tpe-co.ir' + canonicalPath;
+      }
+    });
+    output = output.replace(jsonLdMatch[0], '<script type="application/ld+json">\n' + JSON.stringify(graph, null, 2).replace(/</g, '\\u003c') + '\n  </script>');
+  }
+
+  output = locales.pageLanguage(output, lang, canonicalPath, routeDirectory);
+  return output;
+}
+
+['fa', 'en', 'ar'].forEach((lang) => {
+  const route = lang === 'fa' ? path.join(ROOT, 'store', 'index.html') : path.join(ROOT, 'store', lang, 'index.html');
+  fs.mkdirSync(path.dirname(route), { recursive: true });
+  fs.writeFileSync(route, buildLocalizedStore(lang), 'utf8');
+  console.log('Wrote ' + route + ' (' + products.length + ' static product links, ' + lang + ')');
+});

@@ -94,8 +94,8 @@
        memory/network pressure, especially on iOS Safari. */
     if (!files.length) {
       return '<figure class="product-gallery__frame is-active" data-frame="0" data-empty>' +
-        placeholder('ravand-placeholder--hero') +
-        '<span class="sr-only">' + esc(t('product.imagePlaceholder')) + '</span>' +
+        C.art(product, { className: 'product-art--hero' }) +
+        '<p class="product-gallery__empty-note">' + esc(t('product.imagePlaceholder')) + '</p>' +
       '</figure>';
     }
     return files.map(function (file, index) {
@@ -104,7 +104,7 @@
           placeholder('ravand-placeholder--hero') +
           C.picture(product, file, {
             className: 'zoom-image',
-            alt: nameOf(product) + ' — ' + R.formatNumber(index + 1),
+            alt: C.altOf(product, file, lang(), index),
             sizes: '(min-width: 1180px) 620px, (min-width: 641px) 56vw, 92vw',
             loading: index === state.thumb ? 'eager' : 'lazy',
             fetchpriority: index === state.thumb ? 'high' : 'auto'
@@ -318,7 +318,8 @@
   function inquiryMessage(product) {
     var message = t('product.quoteMessage')
       .replace('{name}', nameOf(product))
-      .replace('{link}', CFG.productUrl(product.slug));
+      .replace('{link}', CFG.localizedProductUrl(product.slug, lang()));
+    message += '\n' + t('product.sku') + ': ' + product.id;
     if (product.woodBaseOptions && state.woodBase) {
       message += '\n' + t('product.woodBaseLabel') + ': ' + (state.woodBase === 'walnut' ? t('product.walnut') : t('product.russianPine'));
     }
@@ -374,6 +375,10 @@
 
     if (el.cat) el.cat.textContent = categoryOf(product);
     if (el.name) el.name.textContent = nameOf(product);
+    if (el.collection) {
+      el.collection.textContent = C.collectionOf(product);
+      el.collection.setAttribute('href', CFG.localizedCollectionUrl(product.collection || 'partner', lang()));
+    }
     if (el.summary) el.summary.textContent = summaryOf(product);
     if (el.price) {
       renderPrice();
@@ -406,13 +411,11 @@
 
     try {
       var seo = product.seo || {};
-      var seoTitle = R.localizedField(seo.title);
+      var seoTitle = document.title || R.localizedField(seo.title);
       var seoDesc = R.localizedField(seo.description) || descriptionOf(product);
       var canonical = $('link[rel="canonical"]');
       if (canonical) {
-        var canonicalUrl = new URL(canonical.href);
-        canonicalUrl.searchParams.delete('lang');
-        if (lang() !== CFG.defaultLang) canonicalUrl.searchParams.set('lang', lang());
+        var canonicalUrl = new URL(CFG.localizedProductUrl(product.slug, lang()), window.location.href);
         canonical.href = canonicalUrl.href;
         var ogUrl = $('meta[property="og:url"]');
         if (ogUrl) ogUrl.setAttribute('content', canonicalUrl.href);
@@ -513,32 +516,22 @@
   function load() {
     var slug = document.body.getAttribute('data-product-slug');
     if (!slug) { showMissing(); return; }
-    if (!window.fetch) { showMissing(); return; }
-
-    fetch(CFG.files.productsData, { cache: 'no-cache' }).then(function (response) {
-      if (!response.ok) throw new Error('products');
-      return response.json();
-    }).then(function (data) {
-      return Promise.all([
-        data,
-        fetch(CFG.files.imagesData + '?v=' + Date.now(), { cache: 'no-store' }).then(function (response) {
-          return response.ok ? response.json() : null;
-        }).catch(function () { return null; })
-      ]);
-    }).then(function (results) {
-      var data = results[0];
-      state.products = data.products || [];
-      C.setImageManifest(results[1]);
-      state.product = state.products.filter(function (p) { return p.slug === slug; })[0] || null;
+    var payload = $('#product-page-data');
+    if (!payload) return;
+    try {
+      var data = JSON.parse(payload.textContent || '{}');
+      state.product = data.product && data.product.slug === slug ? data.product : null;
       if (!state.product) { showMissing(); return; }
+      state.products = [state.product].concat(data.relatedProducts || []);
+      C.setImageManifest({ products: data.images || {} });
       state.ready = true;
       if (el.loading) el.loading.hidden = true;
       if (el.page) el.page.hidden = false;
       renderProduct();
       renderRelated();
-    }).catch(function () {
-      showMissing();
-    });
+    } catch (e) {
+      /* Static content remains visible if optional product interactions cannot initialize. */
+    }
   }
 
   function bind() {
@@ -547,6 +540,7 @@
     el.missing = $('[data-product-missing]');
     el.cat = $('[data-product-cat]');
     el.name = $('[data-product-name]');
+    el.collection = $('[data-product-collection]');
     el.summary = $('[data-product-summary]');
     el.price = $('[data-product-price]');
     el.woodBase = $('[data-wood-base]');
@@ -610,7 +604,7 @@
         })[0];
         if (!product) return;
       if (product.woodBaseOptions && product.woodBaseOptions.length) {
-        window.location.href = CFG.productUrl(product.slug);
+        window.location.href = CFG.localizedProductUrl(product.slug, lang());
         return;
       }
         var priced = product.price && product.price.amount != null;

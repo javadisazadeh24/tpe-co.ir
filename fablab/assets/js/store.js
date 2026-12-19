@@ -21,6 +21,7 @@
     query: '',
     collection: 'all',
     category: 'all',
+    priceAvailability: 'all',
     sort: 'featured',
     ready: false,
     error: false
@@ -46,6 +47,8 @@
       .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
       .replace(/[\u064A\u0649]/g, '\u06CC')
       .replace(/\u0643/g, '\u06A9')
+      .replace(/[٠-٩]/g, function (digit) { return String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit)); })
+      .replace(/[۰-۹]/g, function (digit) { return String('۰۱۲۳۴۵۶۷۸۹'.indexOf(digit)); })
       .replace(/\u200c/g, ' ')
       .replace(/\s+/g, ' ')
       .trim();
@@ -70,6 +73,8 @@
       product.name.fa, product.name.en, product.name.ar,
       product.category.fa, product.category.en, product.category.ar,
       product.summary && product.summary.fa, product.summary && product.summary.en, product.summary && product.summary.ar,
+      product.description && product.description.fa, product.description && product.description.en, product.description && product.description.ar,
+      product.searchAliases && product.searchAliases.fa, product.searchAliases && product.searchAliases.en, product.searchAliases && product.searchAliases.ar,
       (product.categoryKeys || []).join(' '),
       product.slug
     ];
@@ -108,8 +113,11 @@
   }
 
   function matches(product) {
+    var pending = !product.price || product.price.amount == null || product.price.status === 'quote' || product.price_status === 'inquiry';
     if (!matchesCollection(product, state.collection)) return false;
     if (!matchesCategory(product, state.category)) return false;
+    if (state.priceAvailability === 'priced' && pending) return false;
+    if (state.priceAvailability === 'inquiry' && !pending) return false;
     return matchesQuery(product);
   }
 
@@ -131,7 +139,7 @@
         return C.nameOf(a).localeCompare(C.nameOf(b), lang());
       }
 
-      if (state.sort === 'newest') return a.order - b.order;
+      if (state.sort === 'newest') return b.order - a.order;
 
       if (a.featured !== b.featured) return a.featured ? -1 : 1;
       return a.order - b.order;
@@ -149,9 +157,12 @@
       else url.searchParams.delete('cat');
       if (state.collection !== 'all') url.searchParams.set('collection', state.collection);
       else url.searchParams.delete('collection');
+      if (state.priceAvailability !== 'all') url.searchParams.set('price', state.priceAvailability);
+      else url.searchParams.delete('price');
       if (state.sort !== 'featured') url.searchParams.set('sort', state.sort);
       else url.searchParams.delete('sort');
       window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+      updateRobots();
     } catch (e) { /* file:// or older browser */ }
   }
 
@@ -161,10 +172,12 @@
       var q = params.get('q');
       var cat = params.get('cat');
       var collection = params.get('collection') || params.get('col');
+      var priceAvailability = params.get('price');
       var sort = params.get('sort');
       if (q) state.query = q;
       if (cat && cat !== 'all') state.category = cat;
       if (collection && collection !== 'all') state.collection = collection;
+      if (priceAvailability === 'priced' || priceAvailability === 'inquiry') state.priceAvailability = priceAvailability;
       if (sort) state.sort = sort;
     } catch (e) { /* ignore */ }
   }
@@ -176,8 +189,18 @@
   function localizedUrl(base, l) {
     var url = new URL(base);
     url.searchParams.delete('lang');
-    if ((l || lang()) !== CFG.defaultLang) url.searchParams.set('lang', l || lang());
+    var pathname = url.pathname.replace(/\/store\/(?:en|ar)\//, '/store/');
+    if ((l || lang()) !== CFG.defaultLang) pathname = pathname.replace('/store/', '/store/' + (l || lang()) + '/');
+    url.pathname = pathname;
     return url.href;
+  }
+
+  function updateRobots() {
+    var meta = document.querySelector('meta[name="robots"]');
+    if (!meta) return;
+    var params = new URLSearchParams(window.location.search);
+    var filteredState = ['q', 'cat', 'collection', 'col', 'sort', 'price'].some(function (key) { return params.has(key); });
+    meta.setAttribute('content', filteredState ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1');
   }
 
   function updateTitle() {
@@ -419,10 +442,10 @@
         '<p class="collection-card__text">' + esc(pickLocalized(meta.intro, l)) + '</p>' +
         '<div class="collection-card__foot">' +
           '<span class="collection-card__count">' + esc(R.formatNumber(count)) + ' ' + esc(t('store.statProducts')) + '</span>' +
-          '<button type="button" class="collection-card__link" data-store-collection-card="' + esc(meta.key) + '">' +
+          '<a class="collection-card__link" href="' + esc(CFG.localizedCollectionUrl(meta.key, lang())) + '">' +
             esc(t('store.viewCollection')) +
             '<svg aria-hidden="true"><use href="#icon-arrow"></use></svg>' +
-          '</button>' +
+          '</a>' +
         '</div>' +
       '</article>';
     }).join('');
@@ -434,11 +457,10 @@
     if (!el.grid) return;
 
     if (state.error) {
-      el.grid.innerHTML = '';
       if (el.loading) el.loading.hidden = true;
       if (el.empty) el.empty.hidden = true;
       if (el.error) el.error.hidden = false;
-      if (el.count) el.count.textContent = '';
+      if (el.results) el.results.hidden = false;
       return;
     }
 
@@ -503,18 +525,18 @@
   function load() {
     if (!window.fetch || !Promise.all) { state.error = true; render(); return; }
     Promise.all([
-      fetch(CFG.files.productsData, { cache: 'no-cache' }).then(function (r) {
+      fetch(CFG.files.productsData).then(function (r) {
         if (!r.ok) throw new Error('products');
         return r.json();
       }),
-      fetch(CFG.files.categoriesData, { cache: 'no-cache' }).then(function (r) {
+      fetch(CFG.files.categoriesData).then(function (r) {
         if (!r.ok) throw new Error('categories');
         return r.json();
       }),
-      fetch(CFG.files.collectionsData, { cache: 'no-cache' }).then(function (r) {
+      fetch(CFG.files.collectionsData).then(function (r) {
         return r.ok ? r.json() : { collections: [] };
       }).catch(function () { return { collections: [] }; }),
-      fetch(CFG.files.imagesData + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) {
+      fetch(CFG.files.imagesData).then(function (r) {
         return r.ok ? r.json() : { products: {} };
       }).catch(function () { return { products: {} }; })
     ]).then(function (data) {
@@ -562,8 +584,10 @@
     state.query = '';
     state.category = 'all';
     state.collection = 'all';
+    state.priceAvailability = 'all';
     state.sort = 'featured';
     if (el.search) el.search.value = '';
+    if (el.priceFilter) el.priceFilter.value = 'all';
     if (el.sort) el.sort.value = 'featured';
     updateSearchClear();
     syncUrl();
@@ -574,6 +598,7 @@
     el.search = $('[data-store-search]');
     el.clearSearch = $('[data-store-search-clear]');
     el.sort = $('[data-store-sort]');
+    el.priceFilter = $('[data-store-price-filter]');
     el.collections = $('[data-store-collections]');
     el.collectionCards = $('[data-store-collection-cards]');
     el.collectionMarquee = $('[data-store-collection-marquee]');
@@ -615,6 +640,14 @@
         state.sort = el.sort.value;
         syncUrl();
         render();
+      });
+    }
+
+    if (el.priceFilter) {
+      el.priceFilter.addEventListener('change', function () {
+        state.priceAvailability = el.priceFilter.value;
+        syncUrl();
+        renderAll();
       });
     }
 
@@ -669,8 +702,10 @@
   function init() {
     bind();
     readUrl();
+    if (el.priceFilter) el.priceFilter.value = state.priceAvailability;
     updateSearchClear();
     updateTitle();
+    updateRobots();
     if (el.sort) el.sort.value = state.sort;
     render();
     load();
