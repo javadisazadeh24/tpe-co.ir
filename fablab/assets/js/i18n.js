@@ -280,6 +280,7 @@ window.RAVAND_I18N = {
     "product.contactHint": "برای استعلام قیمت، موجودی یا سفارش تعدادی، از دکمهٔ پیام‌رسان بالا استفاده کنید.",
     "product.specs": "مشخصات فنی",
     "product.dimensions": "ابعاد محصول",
+    "product.dimensionsPending": "نیازمند تأیید",
     "product.weight": "وزن",
     "product.material": "متریال",
     "product.woodBaseLabel": "انتخاب جنس پایه",
@@ -392,6 +393,8 @@ window.RAVAND_I18N = {
     "product.storyNote": "برای استعلام قیمت، موجودی یا سفارش تعدادی، از دکمهٔ واتساپ بالا استفاده کنید.",
     "product.zoomLabel": "میزان بزرگ‌نمایی",
     "store.otherCollections": "شش مجموعهٔ تحریریه",
+    "store.collectionsLead": "هر اثر زیرمجموعهٔ یکی از شش مجموعهٔ تحریریه است؛ توضیح هر مجموعه را بخوانید و از همان‌جا محصولاتش را ببینید.",
+    "store.viewCollection": "دیدن محصولات مجموعه",
     "store.collectionsGridLabel": "فهرست مجموعه‌های تحریریه"
   },
   "en": {
@@ -671,6 +674,7 @@ window.RAVAND_I18N = {
     "product.contactHint": "For a quote, availability or a bulk request, use the messenger button above.",
     "product.specs": "Specifications",
     "product.dimensions": "Product dimensions",
+    "product.dimensionsPending": "Dimensions to be confirmed",
     "product.weight": "Weight",
     "product.material": "Material",
     "product.woodBaseLabel": "Base wood",
@@ -783,6 +787,8 @@ window.RAVAND_I18N = {
     "product.storyNote": "For pricing, availability or bulk requests, use the WhatsApp button above.",
     "product.zoomLabel": "Zoom level",
     "store.otherCollections": "Six editorial collections",
+    "store.collectionsLead": "Every piece belongs to one of the six editorial collections. Read each collection’s story and browse its products from here.",
+    "store.viewCollection": "View collection",
     "store.collectionsGridLabel": "Editorial collections list"
   },
   "ar": {
@@ -1062,6 +1068,7 @@ window.RAVAND_I18N = {
     "product.contactHint": "للاستفسار عن السعر أو التوفر أو طلب كمية، استخدم زر المراسلة أعلاه.",
     "product.specs": "المواصفات",
     "product.dimensions": "أبعاد المنتج",
+    "product.dimensionsPending": "الأبعاد تحتاج إلى تأكيد",
     "product.weight": "الوزن",
     "product.material": "المادة",
     "product.woodBaseLabel": "نوع خشب القاعدة",
@@ -1174,6 +1181,8 @@ window.RAVAND_I18N = {
     "product.storyNote": "للاستفسار عن السعر أو التوفر أو طلب كمية، استخدم زر واتساب أعلاه.",
     "product.zoomLabel": "مستوى التكبير",
     "store.otherCollections": "المجموعات التحريرية الست",
+    "store.collectionsLead": "كل عمل ينتمي إلى إحدى المجموعات التحريرية الست. اقرأ حكاية كل مجموعة وتصفّح منتجاتها من هنا.",
+    "store.viewCollection": "عرض المجموعة",
     "store.collectionsGridLabel": "قائمة المجموعات التحريرية"
   }
 };

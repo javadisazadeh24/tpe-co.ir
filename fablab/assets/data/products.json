@@ -20,20 +20,20 @@
       },
       "categoryKey": "sculptures-and-trophies",
       "summary": {
-        "fa": "تندیس کوچک برج مراقبت دریایی چابهار؛ روایتی از نقش این برج در هدایت ترافیک دریایی و جایگاه آن در ساحل مکران.",
-        "en": "A small-scale sculpture of the Chabahar maritime control tower, recalling its role in guiding coastal traffic and its place on the Makran coast.",
-        "ar": "تمثال صغير لبرج المراقبة البحرية في چابهار، يستحضر دوره في توجيه الحركة البحرية ومكانته على ساحل مكران."
+        "fa": "بازآفرینی برج مراقبت دریایی چابهار، در نقطه‌ای که سرزمین ایران به آب‌های آزاد پیوند می‌خورد.",
+        "en": "A re-creation of the Chabahar maritime watchtower, where Iranian land meets the open waters.",
+        "ar": "إعادة تصوّر لبرج المراقبة البحرية في چابهار، عند النقطة التي تتصل فيها أرض إيران بالمياه المفتوحة."
       },
       "description": {
-        "fa": "برج مراقبت دریایی چابهار در این تندیس با بدنهٔ سفید، پایهٔ پلکانی و جزئیات خطی نارنجی‌رنگ بازنمایی شده و روی پایهٔ چوبی با پلاک نام اثر قرار گرفته است. فرم عمودی برج و ترکیب آن با بافت چوب، اثر را برای میز کار، قفسه یا ویترین مناسب می‌کند و یادآور نقش چابهار در هدایت ترافیک دریایی و خدمات امداد ساحلی است.",
-        "en": "The Chabahar maritime control tower is rendered here with a white body, stepped base and orange linear details, mounted on a wooden base with a title plaque. The tower’s vertical form against the wood grain suits a desk, shelf or display cabinet and recalls Chabahar’s role in guiding maritime traffic and coastal rescue services.",
-        "ar": "يُقدَّم برج المراقبة البحرية في چابهار بجسم أبيض وقاعدة متدرّجة وتفاصيل خطية برتقالية، مثبّتًا على قاعدة خشبية تحمل لوحة العنوان. يناسب الشكل العمودي للبرج مع عروق الخشب المكتب أو الرف أو خزانة العرض، ويستحضر دور چابهار في توجيه الحركة البحرية وخدمات الإنقاذ الساحلي."
+        "fa": "بازآفرینی برج مراقبت دریایی چابهار، در نقطه‌ای که سرزمین ایران به آب‌های آزاد پیوند می‌خورد. «چشم مکران» روایتی از هویت دریایی جنوب، معماری و نگاه همیشگی انسان به افق‌های دوردست است.",
+        "en": "A re-creation of the Chabahar maritime watchtower, where Iranian land meets the open waters. “The Eye of Makran” tells a story of the south’s maritime identity, of architecture, and of humanity’s enduring gaze toward distant horizons.",
+        "ar": "إعادة تصوّر لبرج المراقبة البحرية في چابهار، عند النقطة التي تتصل فيها أرض إيران بالمياه المفتوحة. «عين مكران» حكاية عن الهوية البحرية للجنوب، وعن العمارة، وعن نظرة الإنسان الدائمة إلى الآفاق البعيدة."
       },
       "technical": {
         "dimensions": {
-          "fa": "پایه: 11*15*4 ارتفاع:20",
-          "en": "Base: 11*15*4; height: 20",
-          "ar": "القاعدة: 11*15*4؛ الارتفاع: 20"
+          "fa": "پایه: 11 *15*4 ارتفاع:20",
+          "en": "پایه: 11 *15*4 ارتفاع:20",
+          "ar": "پایه: 11 *15*4 ارتفاع:20"
         },
         "weight": {
           "fa": "",
@@ -69,9 +69,9 @@
           "ar": "تمثال برج المراقبة البحرية في چابهار | الاقتدار | متجر روند"
         },
         "description": {
-          "fa": "تندیس کوچک برج مراقبت دریایی چابهار؛ روایتی از نقش این برج در هدایت ترافیک دریایی و جایگاه آن در ساحل مکران. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A small-scale sculpture of the Chabahar maritime control tower, recalling its role in guiding… Price, details and request options at the RAVAND store.",
-          "ar": "تمثال صغير لبرج المراقبة البحرية في چابهار، يستحضر دوره في توجيه الحركة البحرية ومكانته على ساحل مكران. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "بازآفرینی برج مراقبت دریایی چابهار، در نقطه‌ای که سرزمین ایران به آب‌های آزاد پیوند می‌خورد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A re-creation of the Chabahar maritime watchtower, where Iranian land meets the open waters. Price, details and request options at the RAVAND store.",
+          "ar": "إعادة تصوّر لبرج المراقبة البحرية في چابهار، عند النقطة التي تتصل فيها أرض إيران بالمياه المفتوحة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -91,8 +91,7 @@
         ]
       },
       "categoryKeys": [
-        "sculptures-and-trophies",
-        "wall-decor"
+        "sculptures-and-trophies"
       ],
       "woodBaseOptions": [
         "russian-pine",
@@ -127,20 +126,20 @@
       },
       "categoryKey": "sculptures-and-trophies",
       "summary": {
-        "fa": "تندیس «باید برخاست» با مشت گره‌کرده‌ای که قلمی را نگه داشته؛ نشانه‌ای فشرده از عزم، ایستادگی و همراهی.",
-        "en": "The “Rise Up” sculpture: a clenched fist holding a pen, a compact sign of resolve, standing up and solidarity.",
-        "ar": "منحوتة «يجب النهوض» بقبضة مضمومة تمسك قلمًا؛ رمز مكثّف للعزم والثبات والتكاتف."
+        "fa": "ترکیب مشت گره‌کرده، انگشتر و پرچم سه‌رنگ ایران، ساختار بصری تندیس «میثاق» را شکل می‌دهد.",
+        "en": "A clenched fist, a ring and the three-coloured flag of Iran shape the visual structure of the “Mithaq” sculpture.",
+        "ar": "تشكّل قبضة مضمومة وخاتم وعلم إيران ثلاثي الألوان البنية البصرية لمنحوتة «ميثاق»."
       },
       "description": {
-        "fa": "مشت گره‌کرده در این تندیس روی پایهٔ چوبی با نوارهای رنگی و نوشتهٔ اثر قرار گرفته و قلم در دست، معنای نوشتن و ساختن را به فرم اضافه می‌کند. نسخهٔ عرضه‌شده برای میز کار، قفسه یا هدیه به کسانی مناسب است که پیام ایستادگی و آغاز دوباره را دوست دارند.",
-        "en": "A clenched fist rises from a wooden base wrapped with coloured bands and the work’s title, while the pen in its grip adds a sense of writing and making. The supplied version is suited to a desk, a shelf or as a gift for anyone drawn to its message of resolve and starting again.",
-        "ar": "ترتفع قبضة مضمومة من قاعدة خشبية تزيّنها أشرطة ملوّنة وعنوان العمل، ويضيف القلم في القبضة معنى الكتابة والبناء. تناسب النسخة المعروضة المكتب أو الرف أو الإهداء لمن يجذبهم معنى الثبات والبدء من جديد."
+        "fa": "ترکیب مشت گره‌کرده، انگشتر و پرچم سه‌رنگ ایران، ساختار بصری تندیس «میثاق» را شکل می‌دهد. اثری نمادین با محوریت مفاهیم اراده، پیمان و هویت سیاسی در تاریخ معاصر ایران.",
+        "en": "A clenched fist, a ring and the three-coloured flag of Iran shape the visual structure of the “Mithaq” sculpture. A symbolic work centred on will, covenant and political identity in Iran’s contemporary history.",
+        "ar": "تشكّل قبضة مضمومة وخاتم وعلم إيران ثلاثي الألوان البنية البصرية لمنحوتة «ميثاق». عمل رمزي يتمحور حول مفاهيم الإرادة والميثاق والهوية السياسية في تاريخ إيران المعاصر."
       },
       "technical": {
         "dimensions": {
-          "fa": "پایه: 11*11*3 ارتفاع:21",
-          "en": "Base: 11*11*3; height: 21",
-          "ar": "القاعدة: 11*11*3؛ الارتفاع: 21"
+          "fa": "پایه: 11 *11*3 ارتفاع:21",
+          "en": "پایه: 11 *11*3 ارتفاع:21",
+          "ar": "پایه: 11 *11*3 ارتفاع:21"
         },
         "weight": {
           "fa": "",
@@ -176,9 +175,9 @@
           "ar": "منحوتة «يجب النهوض» – قبضة الوحدة | الاقتدار | متجر روند"
         },
         "description": {
-          "fa": "تندیس «باید برخاست» با مشت گره‌کرده‌ای که قلمی را نگه داشته؛ نشانه‌ای فشرده از عزم، ایستادگی و همراهی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "The “Rise Up” sculpture: a clenched fist holding a pen, a compact sign of resolve, standing up and… Price, details and request options at the RAVAND store.",
-          "ar": "منحوتة «يجب النهوض» بقبضة مضمومة تمسك قلمًا؛ رمز مكثّف للعزم والثبات والتكاتف. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "ترکیب مشت گره‌کرده، انگشتر و پرچم سه‌رنگ ایران، ساختار بصری تندیس «میثاق» را شکل می‌دهد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A clenched fist, a ring and the three-coloured flag of Iran shape the visual structure of the “Mithaq”… Price, details and request options at the RAVAND store.",
+          "ar": "تشكّل قبضة مضمومة وخاتم وعلم إيران ثلاثي الألوان البنية البصرية لمنحوتة «ميثاق». السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -196,8 +195,7 @@
         "flags": []
       },
       "categoryKeys": [
-        "sculptures-and-trophies",
-        "wall-decor"
+        "sculptures-and-trophies"
       ],
       "woodBaseOptions": [
         "russian-pine",
@@ -224,26 +222,26 @@
         "ar": "مجسم «هذا من فضل ربي»"
       },
       "category": {
-        "fa": "تندیس و المان",
-        "en": "Sculptures & Trophies",
-        "ar": "منحوتات وتذكارات"
+        "fa": "تندیس مذهبی",
+        "en": "Religious Sculpture",
+        "ar": "منحوتة دينية"
       },
-      "categoryKey": "sculptures-and-trophies",
+      "categoryKey": "religious-sculpture",
       "summary": {
-        "fa": "المان «هذا من فضل ربی» با فرم خوشنویسانهٔ عمودی روی پایهٔ چوبی؛ یادآوری کوتاه از سپاس و قدردانی.",
-        "en": "An “This Is by the Grace of My Lord” sculpture with a vertical calligraphic form on a wooden base — a quiet reminder of gratitude.",
-        "ar": "مجسم «هذا من فضل ربي» بشكل خطّي عمودي على قاعدة خشبية؛ تذكير هادئ بالشكر والامتنان."
+        "fa": "تندیس «فضل» با عبارت «هٰذَا مِنْ فَضْلِ رَبِّی»، یادآور لحظه‌ای‌ست که در میان تمام دستاوردهایمان مکث می‌کنیم و به یاد می‌آوریم که هرچه داریم، از لطف اوست.",
+        "en": "The “Fadl” sculpture, bearing the words “This is by the grace of my Lord”, recalls the moment when, amid all our achievements, we pause and remember that everything we have is His…",
+        "ar": "منحوتة «فضل» بعبارة «هٰذَا مِنْ فَضْلِ رَبِّي»، تذكّرنا باللحظة التي نتوقف فيها وسط كل إنجازاتنا، ونتذكر أن كل ما لدينا من فضله."
       },
       "description": {
-        "fa": "عبارت «هذا من فضل ربی» در این المان به فرمی عمودی و کشیده تبدیل شده که روی پایهٔ چوبی می‌نشیند. ترکیب رنگ بنفش قطعه با بافت چوب، اثر را برای گوشهٔ مطالعه، میز کار یا هدیهٔ معنادار مناسب می‌کند و حضور کلمه را در فضای روزمره یادآور می‌شود.",
-        "en": "The phrase “This Is by the Grace of My Lord” is drawn out into a tall vertical form set on a wooden base. The purple finish against the wood grain makes it suitable for a study corner, a desk or a meaningful gift, keeping the words present in everyday space.",
-        "ar": "تتحول عبارة «هذا من فضل ربي» في هذا المجسم إلى شكل عمودي ممتد يستقر على قاعدة خشبية. يمنح اللون البنفسجي مع عروق الخشب العملَ ملاءمةً لزاوية الدراسة أو المكتب أو الإهداء ذي المعنى، فيُبقي الكلمة حاضرة في الحياة اليومية."
+        "fa": "تندیس «فضل» با عبارت «هٰذَا مِنْ فَضْلِ رَبِّی»، یادآور لحظه‌ای‌ست که در میان تمام دستاوردهایمان مکث می‌کنیم و به یاد می‌آوریم که هرچه داریم، از لطف اوست.",
+        "en": "The “Fadl” sculpture, bearing the words “This is by the grace of my Lord”, recalls the moment when, amid all our achievements, we pause and remember that everything we have is His grace.",
+        "ar": "منحوتة «فضل» بعبارة «هٰذَا مِنْ فَضْلِ رَبِّي»، تذكّرنا باللحظة التي نتوقف فيها وسط كل إنجازاتنا، ونتذكر أن كل ما لدينا من فضله."
       },
       "technical": {
         "dimensions": {
           "fa": "پایه: 13*3*4 ارتفاع:25",
-          "en": "Base: 13*3*4; height: 25",
-          "ar": "القاعدة: 13*3*4؛ الارتفاع: 25"
+          "en": "پایه: 13*3*4 ارتفاع:25",
+          "ar": "پایه: 13*3*4 ارتفاع:25"
         },
         "weight": {
           "fa": "",
@@ -279,9 +277,9 @@
           "ar": "مجسم «هذا من فضل ربي» | الإيمان | متجر روند"
         },
         "description": {
-          "fa": "المان «هذا من فضل ربی» با فرم خوشنویسانهٔ عمودی روی پایهٔ چوبی؛ یادآوری کوتاه از سپاس و قدردانی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "An “This Is by the Grace of My Lord” sculpture with a vertical calligraphic form on a wooden base —… Price, details and request options at the RAVAND store.",
-          "ar": "مجسم «هذا من فضل ربي» بشكل خطّي عمودي على قاعدة خشبية؛ تذكير هادئ بالشكر والامتنان. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "تندیس «فضل» با عبارت «هٰذَا مِنْ فَضْلِ رَبِّی»، یادآور لحظه‌ای‌ست که در میان تمام دستاوردهایمان مکث می‌کنیم و به ی… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "The “Fadl” sculpture, bearing the words “This is by the grace of my Lord”, recalls the moment when, ami… Price, details and request options at the RAVAND store.",
+          "ar": "منحوتة «فضل» بعبارة «هٰذَا مِنْ فَضْلِ رَبِّي»، تذكّرنا باللحظة التي نتوقف فيها وسط كل إنجازاتنا، ونتذكر أن كل ما لدي… السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -299,8 +297,8 @@
         "flags": []
       },
       "categoryKeys": [
-        "sculptures-and-trophies",
-        "wall-decor"
+        "religious-sculpture",
+        "sculptures-and-trophies"
       ],
       "woodBaseOptions": [
         "russian-pine",
@@ -333,20 +331,20 @@
       },
       "categoryKey": "sculptures-and-trophies",
       "summary": {
-        "fa": "المان رشد و توسعه با فرمی صعودی و پرتحرک روی پایهٔ چوبی؛ نشانه‌ای برای آغاز، پیشرفت و حرکت رو به جلو.",
-        "en": "A Growth & Development sculpture with an upward, dynamic form on a wooden base — a marker for beginnings, progress and moving forward.",
-        "ar": "مجسم النمو والتطوير بشكل صاعد وحيوي على قاعدة خشبية؛ رمز للبدايات والتقدّم والحركة إلى الأمام."
+        "fa": "در تندیس «بالندگی»، خطی طلایی از میان ساختارهای پیچیده می‌گذرد و در بالاترین نقطه به بال‌هایی گشوده می‌رسد.",
+        "en": "In the “Growth” sculpture, a golden line passes through intricate structures and reaches open wings at its highest point.",
+        "ar": "في منحوتة «النماء»، يمر خط ذهبي بين بُنى معقّدة ويصل عند أعلى نقطة إلى أجنحة مفتوحة."
       },
       "description": {
-        "fa": "فرم این المان از چند لایهٔ خمیده و سطوح نقطه‌چین ساخته شده که رو به بالا امتداد پیدا می‌کند و روی پایهٔ چوبی با نوشته‌ای کوتاه قرار گرفته است. حرکت صعودی قطعه، ایدهٔ رشد را بدون شلوغی بصری منتقل می‌کند و آن را برای میز کار، فضای آموزشی یا هدیهٔ پایان یک دوره مناسب می‌سازد.",
-        "en": "The sculpture is built from curved layers and perforated planes that sweep upward from a wooden base bearing a short inscription. Its rising movement communicates growth without visual clutter, making it suitable for a work desk, a learning space or a gift marking the end of a course.",
-        "ar": "يتكوّن المجسم من طبقات منحنية ومستويات مثقّبة تمتد نحو الأعلى من قاعدة خشبية تحمل عبارة قصيرة. تنقل الحركة الصاعدة فكرة النمو بوضوح وبلا ازدحام بصري، مما يجعله مناسبًا لمكتب العمل أو المساحة التعليمية أو هدية بمناسبة إتمام دورة."
+        "fa": "در تندیس «بالندگی»، خطی طلایی از میان ساختارهای پیچیده می‌گذرد و در بالاترین نقطه به بال‌هایی گشوده می‌رسد. هر پیچ این مسیر، یادآور یکی از قدم‌هایی‌ست که برای رشد و ساختن آینده برمی‌داریم.",
+        "en": "In the “Growth” sculpture, a golden line passes through intricate structures and reaches open wings at its highest point. Each turn of this path recalls one of the steps we take to grow and build the future.",
+        "ar": "في منحوتة «النماء»، يمر خط ذهبي بين بُنى معقّدة ويصل عند أعلى نقطة إلى أجنحة مفتوحة. كل منعطف في هذا المسار يذكّرنا بخطوة من الخطوات التي نخطوها للنمو وبناء المستقبل."
       },
       "technical": {
         "dimensions": {
-          "fa": "پایه: 14*8*5 ارتفاع:23",
-          "en": "Base: 14*8*5; height: 23",
-          "ar": "القاعدة: 14*8*5؛ الارتفاع: 23"
+          "fa": "پایه: 14 *8*5 ارتفاع:23",
+          "en": "پایه: 14 *8*5 ارتفاع:23",
+          "ar": "پایه: 14 *8*5 ارتفاع:23"
         },
         "weight": {
           "fa": "",
@@ -382,9 +380,9 @@
           "ar": "مجسم النمو والتطوير | الاقتدار | متجر روند"
         },
         "description": {
-          "fa": "المان رشد و توسعه با فرمی صعودی و پرتحرک روی پایهٔ چوبی؛ نشانه‌ای برای آغاز، پیشرفت و حرکت رو به جلو. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A Growth & Development sculpture with an upward, dynamic form on a wooden base — a marker for… Price, details and request options at the RAVAND store.",
-          "ar": "مجسم النمو والتطوير بشكل صاعد وحيوي على قاعدة خشبية؛ رمز للبدايات والتقدّم والحركة إلى الأمام. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "در تندیس «بالندگی»، خطی طلایی از میان ساختارهای پیچیده می‌گذرد و در بالاترین نقطه به بال‌هایی گشوده می‌رسد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "In the “Growth” sculpture, a golden line passes through intricate structures and reaches open wings at… Price, details and request options at the RAVAND store.",
+          "ar": "في منحوتة «النماء»، يمر خط ذهبي بين بُنى معقّدة ويصل عند أعلى نقطة إلى أجنحة مفتوحة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -402,8 +400,7 @@
         "flags": []
       },
       "categoryKeys": [
-        "sculptures-and-trophies",
-        "desk-accessories"
+        "sculptures-and-trophies"
       ],
       "woodBaseOptions": [
         "russian-pine",
@@ -436,20 +433,20 @@
       },
       "categoryKey": "sculptures-and-trophies",
       "summary": {
-        "fa": "المان صلح و آزادی با دو دست و پرنده‌ای سپید روی پایهٔ استوانه‌ای؛ فرمی ساده و گویا از مراقبت و رهایی.",
-        "en": "Peace & Freedom: two hands raising a white dove above a cylindrical base — a simple, legible form about care and release.",
-        "ar": "مجسم السلام والحرية: يدان ترفعان حمامة بيضاء فوق قاعدة أسطوانية؛ شكل بسيط ومعبّر عن الرعاية والتحرر."
+        "fa": "تجسم آرزویی مشترک میان انسان‌ها برای زندگی در جهانی آرام و آزاد.",
+        "en": "An embodiment of a shared human longing to live in a peaceful, free world.",
+        "ar": "تجسيد لرغبة مشتركة بين البشر في العيش في عالم هادئ وحر."
       },
       "description": {
-        "fa": "در این المان، دو دست با فرمی خطی و کشیده پرنده‌ای سپید را در مرکز اثر نگه داشته‌اند و پایهٔ استوانه‌ای با نوارهای رنگی، ترکیب را کامل می‌کند. اجتماع دست‌ها و پرنده بدون جزئیات اضافه، پیام صلح را به شکلی آرام و قابل فهم در فضای شخصی یا اداری منتقل می‌کند.",
-        "en": "Two stylised hands hold a white bird at the centre of the composition, above a cylindrical base finished in coloured bands. The pairing of hands and bird, without extra detail, carries the idea of peace in a calm and legible way for a personal or office space.",
-        "ar": "تحتضن يدان بأسلوب خطي طائرًا أبيض في مركز العمل، فوق قاعدة أسطوانية بأشرطة ملوّنة. يجسّد اجتماع اليدين والطائر، بلا تفاصيل زائدة، رسالة السلام بهدوء ووضوح في المساحة الشخصية أو المكتبية."
+        "fa": "تجسم آرزویی مشترک میان انسان‌ها برای زندگی در جهانی آرام و آزاد. «آواز رهایی» با بیانی هنری، مفاهیم همزیستی، امید و رؤیای فردایی دور از خشونت را به تصویر می‌کشد.",
+        "en": "An embodiment of a shared human longing to live in a peaceful, free world. “Song of Freedom” depicts coexistence, hope and the dream of a tomorrow free from violence.",
+        "ar": "تجسيد لرغبة مشتركة بين البشر في العيش في عالم هادئ وحر. «أغنية الحرية» تصوّر التعايش والأمل وحلم غدٍ بعيد عن العنف."
       },
       "technical": {
         "dimensions": {
-          "fa": "پایه: 3*قطر8 ارتفاع:18",
-          "en": "Base: 3*diameter 8; height: 18",
-          "ar": "القاعدة: 3*قطر 8؛ الارتفاع: 18"
+          "fa": "پایه: 3 *قطر8 ارتفاع:18",
+          "en": "پایه: 3 *قطر8 ارتفاع:18",
+          "ar": "پایه: 3 *قطر8 ارتفاع:18"
         },
         "weight": {
           "fa": "",
@@ -485,9 +482,9 @@
           "ar": "مجسم السلام والحرية | الاقتدار | متجر روند"
         },
         "description": {
-          "fa": "المان صلح و آزادی با دو دست و پرنده‌ای سپید روی پایهٔ استوانه‌ای؛ فرمی ساده و گویا از مراقبت و رهایی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Peace & Freedom: two hands raising a white dove above a cylindrical base — a simple, legible form… Price, details and request options at the RAVAND store.",
-          "ar": "مجسم السلام والحرية: يدان ترفعان حمامة بيضاء فوق قاعدة أسطوانية؛ شكل بسيط ومعبّر عن الرعاية والتحرر. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "تجسم آرزویی مشترک میان انسان‌ها برای زندگی در جهانی آرام و آزاد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "An embodiment of a shared human longing to live in a peaceful, free world. Price, details and request options at the RAVAND store.",
+          "ar": "تجسيد لرغبة مشتركة بين البشر في العيش في عالم هادئ وحر. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -505,8 +502,7 @@
         "flags": []
       },
       "categoryKeys": [
-        "sculptures-and-trophies",
-        "wall-decor"
+        "sculptures-and-trophies"
       ],
       "woodBaseOptions": [
         "russian-pine",
@@ -539,20 +535,20 @@
       },
       "categoryKey": "sculptures-and-trophies",
       "summary": {
-        "fa": "تندیس کوه‌های مریخی چابهار؛ یادگاری از فرم‌های فرسایشی و شیارهای ممتاز این چشم‌انداز ساحلی.",
-        "en": "A sculpture inspired by the Chabahar Martian Mountains, preserving the eroded ridges and gullies of this coastal landscape in miniature.",
-        "ar": "منحوتة مستوحاة من جبال چابهار المريخية، تختصر في حجم صغير التضاريس والتشققات المميزة لهذا المشهد الساحلي."
+        "fa": "بازآفرینی یکی از چشم‌اندازهای شگفت‌انگیز ایران.",
+        "en": "A re-creation of one of Iran’s remarkable landscapes.",
+        "ar": "إعادة تصوّر لأحد المشاهد الطبيعية المذهلة في إيران."
       },
       "description": {
-        "fa": "کوه‌های مریخی چابهار با شیارها و برجستگی‌های حاصل از فرسایش شناخته می‌شوند و این تندیس می‌کوشد همان ریتم طبیعی را در قالبی رومیزی بازنمایی کند. محصول در وضعیت استعلام قیمت است و ابعاد و جزئیات نهایی آن پس از هماهنگی با روند ثبت می‌شود؛ تصویر محصول نیز هنوز منتشر نشده است.",
-        "en": "The Martian Mountains of Chabahar are known for the gullies and ridges carved by erosion, and this sculpture seeks to bring that natural rhythm onto a desk. The piece is currently price on request; its final dimensions and details are confirmed with RAVAND, and product photography has not yet been published.",
-        "ar": "تُعرف جبال چابهار المريخية بأخاديدها ونتوءاتها الناتجة من التعرية، ويسعى هذا المجسم إلى نقل ذلك الإيقاع الطبيعي إلى حجم مكتبي. المنتج حاليًا بسعر عند الطلب، وتُثبَّت أبعاده وتفاصيله النهائية بالاتفاق مع روند، كما لم تُنشر صورته بعد."
+        "fa": "بازآفرینی یکی از چشم‌اندازهای شگفت‌انگیز ایران. «سرزمین مریخی» فرم‌های کوه‌های مریخی چابهار را در ابعادی کوچک به نمایش می‌گذارد و گوشه‌ای از شکوه طبیعت مکران را به خانه می‌آورد.",
+        "en": "A re-creation of one of Iran’s remarkable landscapes. “Martian Land” presents the forms of the Chabahar Martian Mountains at a small scale, bringing a corner of Makran’s natural splendour into the home.",
+        "ar": "إعادة تصوّر لأحد المشاهد الطبيعية المذهلة في إيران. «أرض المريخ» تعرض أشكال جبال چابهار المريخية بمقياس صغير، وتنقل جانبًا من جمال طبيعة مكران إلى المنزل."
       },
       "technical": {
         "dimensions": {
-          "fa": "نیازمند تأیید",
-          "en": "Needs confirmation",
-          "ar": "يحتاج إلى تأكيد"
+          "fa": "پایه: ارتفاع:",
+          "en": "پایه: ارتفاع:",
+          "ar": "پایه: ارتفاع:"
         },
         "weight": {
           "fa": "",
@@ -588,9 +584,9 @@
           "ar": "مجسم جبال چابهار المريخية | الاقتدار | متجر روند"
         },
         "description": {
-          "fa": "تندیس کوه‌های مریخی چابهار؛ یادگاری از فرم‌های فرسایشی و شیارهای ممتاز این چشم‌انداز ساحلی. استعلام قیمت و ثبت درخواست در فروشگاه روند.",
-          "en": "A sculpture inspired by the Chabahar Martian Mountains, preserving the eroded ridges and gullies… Price on request; send an inquiry through the RAVAND store.",
-          "ar": "منحوتة مستوحاة من جبال چابهار المريخية، تختصر في حجم صغير التضاريس والتشققات المميزة لهذا المشهد الساحلي. السعر عند الطلب؛ أرسل طلبك عبر متجر روند."
+          "fa": "بازآفرینی یکی از چشم‌اندازهای شگفت‌انگیز ایران. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A re-creation of one of Iran’s remarkable landscapes. Price, details and request options at the RAVAND store.",
+          "ar": "إعادة تصوّر لأحد المشاهد الطبيعية المذهلة في إيران. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -612,8 +608,7 @@
         ]
       },
       "categoryKeys": [
-        "sculptures-and-trophies",
-        "wall-decor"
+        "sculptures-and-trophies"
       ],
       "collection": "power",
       "partner": false,
@@ -639,26 +634,26 @@
         "ar": "مجسم الموكب"
       },
       "category": {
-        "fa": "تندیس و المان",
-        "en": "Sculptures & Trophies",
-        "ar": "منحوتات وتذكارات"
+        "fa": "تندیس مذهبی",
+        "en": "Religious Sculpture",
+        "ar": "منحوتة دينية"
       },
-      "categoryKey": "sculptures-and-trophies",
+      "categoryKey": "religious-sculpture",
       "summary": {
-        "fa": "المان موکب؛ نشانی کوچک از فضای جمعی، میزبانی و همراهی در مناسبت‌های آیینی.",
-        "en": "The Mawkeb sculpture: a small marker of communal space, hospitality and companionship during religious occasions.",
-        "ar": "مجسم الموكب: رمز صغير للمساحة الجماعية والضيافة والمرافقة في المناسبات الدينية."
+        "fa": "یادگاری از مسیر دلدادگی و مهمان‌نوازی بی‌چشمداشت.",
+        "en": "A keepsake from a path of devotion and selfless hospitality.",
+        "ar": "تذكار من طريق التعلق والضيافة بلا مقابل."
       },
       "description": {
-        "fa": "المان موکب با فرمی معمارانه و ریتمی از بازشوها، نشانی از خیمه‌ها و ایستگاه‌های پذیرایی راهیان را در قالبی رومیزی خلاصه می‌کند. اثر روی پایهٔ چوبی قرار می‌گیرد و برای قفسه، ویترین یا هدیه به خادمان و فعالان فضای موکب مناسب است.",
-        "en": "With an architectural silhouette and a rhythm of openings, the Mawkeb sculpture condenses the image of hospitality tents and service stations into a desk-scale piece. It stands on a wooden base and suits a shelf, a display cabinet or a gift for those who serve in mawkeb spaces.",
-        "ar": "بصورة معمارية وإيقاع من الفتحات، يختصر مجسم الموكب صورة الخيام ومحطات الاستقبال في قطعة بحجم المكتب. يستقر على قاعدة خشبية ويناسب الرف أو خزانة العرض أو الإهداء لمن يخدمون في فضاءات المواكب."
+        "fa": "یادگاری از مسیر دلدادگی و مهمان‌نوازی بی‌چشمداشت. «قرار» تصویری کوچک از موکب‌هایی‌ست که در امتداد مسیر اربعین، با استکانی چای و لبخندی آشنا، خستگی را از جان زائران می‌گیرند.",
+        "en": "A keepsake from a path of devotion and selfless hospitality. “Qarar” is a small image of the mawkebs along the Arbaeen route, where a glass of tea and a familiar smile ease the pilgrims’ weariness.",
+        "ar": "تذكار من طريق التعلق والضيافة بلا مقابل. «قرار» صورة صغيرة للمواكب على طريق الأربعين، حيث يخفف كوب الشاي والابتسامة المألوفة تعب الزائرين."
       },
       "technical": {
         "dimensions": {
           "fa": "پایه: 7*4*5 ارتفاع:15",
-          "en": "Base: 7*4*5; height: 15",
-          "ar": "القاعدة: 7*4*5؛ الارتفاع: 15"
+          "en": "پایه: 7*4*5 ارتفاع:15",
+          "ar": "پایه: 7*4*5 ارتفاع:15"
         },
         "weight": {
           "fa": "",
@@ -694,9 +689,9 @@
           "ar": "مجسم الموكب | الإيمان | متجر روند"
         },
         "description": {
-          "fa": "المان موکب؛ نشانی کوچک از فضای جمعی، میزبانی و همراهی در مناسبت‌های آیینی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "The Mawkeb sculpture: a small marker of communal space, hospitality and companionship during… Price, details and request options at the RAVAND store.",
-          "ar": "مجسم الموكب: رمز صغير للمساحة الجماعية والضيافة والمرافقة في المناسبات الدينية. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "یادگاری از مسیر دلدادگی و مهمان‌نوازی بی‌چشمداشت. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A keepsake from a path of devotion and selfless hospitality. Price, details and request options at the RAVAND store.",
+          "ar": "تذكار من طريق التعلق والضيافة بلا مقابل. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -714,8 +709,8 @@
         "flags": []
       },
       "categoryKeys": [
-        "sculptures-and-trophies",
-        "wall-decor"
+        "religious-sculpture",
+        "sculptures-and-trophies"
       ],
       "woodBaseOptions": [
         "russian-pine",
@@ -742,26 +737,26 @@
         "ar": "مجسم العَلَم"
       },
       "category": {
-        "fa": "تندیس و المان",
-        "en": "Sculptures & Trophies",
-        "ar": "منحوتات وتذكارات"
+        "fa": "تندیس مذهبی",
+        "en": "Religious Sculpture",
+        "ar": "منحوتة دينية"
       },
-      "categoryKey": "sculptures-and-trophies",
+      "categoryKey": "religious-sculpture",
       "summary": {
-        "fa": "المان علم با فرمی آیینی و مشبک روی پایهٔ چوبی؛ یادآوری نشانهٔ همراهی و ارادت در فضای شخصی.",
-        "en": "Alam: a ritual-form sculpture with openwork detailing on a wooden base, keeping a familiar symbol of devotion in personal space.",
-        "ar": "مجسم العَلَم بشكل احتفالي مفرّغ على قاعدة خشبية؛ يستحضر رمزًا مألوفًا للولاء والإخلاص في المساحة الشخصية."
+        "fa": "«بیرق» با الهام از علم عزاداری، نشانی از ارادت به سیدالشهدا و یادآور قامت استوار علمدار کربلاست.",
+        "en": "“The Banner”, inspired by the mourning alam, is a sign of devotion to Imam Hussein and recalls the steadfast stature of the standard-bearer of Karbala.",
+        "ar": "«البيرق»، مستوحى من العَلَم الحسيني، علامة على الولاء للإمام الحسين ويستحضر قامة حامل لواء كربلاء الثابتة."
       },
       "description": {
-        "fa": "این المان، فرم علم را با لبه‌های تزئینی و ساختار مشبک سفیدرنگ بازنمایی می‌کند و آن را روی پایهٔ چوبی ساده می‌نشاند. تضاد قطعهٔ سفید با پایهٔ چوبی، تمرکز را بر خطوط و نقش‌های علم می‌گذارد؛ اثری برای قفسه، میز یا ویترین در ایام مناسبتی و تمام سال.",
-        "en": "The sculpture renders the alam form with ornamental edges and white openwork, set on a simple wooden base. The contrast between the white piece and the wood keeps attention on the contours and patterns of the alam, making it suitable for a shelf, desk or display cabinet during occasions or all year.",
-        "ar": "يجسّد المجسم هيئة العَلَم بحوافّه الزخرفية وتفريغه الأبيض فوق قاعدة خشبية بسيطة. يُبقي التباين بين القطعة البيضاء والخشب التركيز على خطوط العَلَم وزخارفه، فيناسب الرف أو المكتب أو خزانة العرض في المناسبات وطوال العام."
+        "fa": "«بیرق» با الهام از علم عزاداری، نشانی از ارادت به سیدالشهدا و یادآور قامت استوار علمدار کربلاست. روایتی از وفاداری و پیمانی که قرن‌هاست در قلب‌ها زنده مانده است.",
+        "en": "“The Banner”, inspired by the mourning alam, is a sign of devotion to Imam Hussein and recalls the steadfast stature of the standard-bearer of Karbala. A story of loyalty and a covenant kept alive in hearts for centuries.",
+        "ar": "«البيرق»، مستوحى من العَلَم الحسيني، علامة على الولاء للإمام الحسين ويستحضر قامة حامل لواء كربلاء الثابتة. حكاية وفاء وميثاق بقي حيًا في القلوب قرونًا."
       },
       "technical": {
         "dimensions": {
-          "fa": "پایه: 7*4*5 ارتفاع:18",
-          "en": "Base: 7*4*5; height: 18",
-          "ar": "القاعدة: 7*4*5؛ الارتفاع: 18"
+          "fa": "پایه: 7 *4*5 ارتفاع:18",
+          "en": "پایه: 7 *4*5 ارتفاع:18",
+          "ar": "پایه: 7 *4*5 ارتفاع:18"
         },
         "weight": {
           "fa": "",
@@ -797,9 +792,9 @@
           "ar": "مجسم العَلَم | الإيمان | متجر روند"
         },
         "description": {
-          "fa": "المان علم با فرمی آیینی و مشبک روی پایهٔ چوبی؛ یادآوری نشانهٔ همراهی و ارادت در فضای شخصی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Alam: a ritual-form sculpture with openwork detailing on a wooden base, keeping a familiar symbol of… Price, details and request options at the RAVAND store.",
-          "ar": "مجسم العَلَم بشكل احتفالي مفرّغ على قاعدة خشبية؛ يستحضر رمزًا مألوفًا للولاء والإخلاص في المساحة الشخصية. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "«بیرق» با الهام از علم عزاداری، نشانی از ارادت به سیدالشهدا و یادآور قامت استوار علمدار کربلاست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "“The Banner”, inspired by the mourning alam, is a sign of devotion to Imam Hussein and recalls the stea… Price, details and request options at the RAVAND store.",
+          "ar": "«البيرق»، مستوحى من العَلَم الحسيني، علامة على الولاء للإمام الحسين ويستحضر قامة حامل لواء كربلاء الثابتة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -817,8 +812,8 @@
         "flags": []
       },
       "categoryKeys": [
-        "sculptures-and-trophies",
-        "wall-decor"
+        "religious-sculpture",
+        "sculptures-and-trophies"
       ],
       "woodBaseOptions": [
         "russian-pine",
@@ -845,26 +840,26 @@
         "ar": "مجسم السيف الفارسي الزخرفي"
       },
       "category": {
-        "fa": "تندیس و المان",
-        "en": "Sculptures & Trophies",
-        "ar": "منحوتات وتذكارات"
+        "fa": "تندیس مذهبی",
+        "en": "Religious Sculpture",
+        "ar": "منحوتة دينية"
       },
-      "categoryKey": "sculptures-and-trophies",
+      "categoryKey": "religious-sculpture",
       "summary": {
-        "fa": "المان شمشیر زخرفی با فرمی کشیده و جزئیات ایرانی؛ قطعه‌ای نمایشی برای دکور، ویترین یا مجموعه‌های موضوعی.",
-        "en": "A decorative Persian sword sculpture with an elongated form and Persian detailing — a display piece for décor, cabinets or themed collections.",
-        "ar": "مجسم سيف فارسي زخرفي بشكل ممتد وتفاصيل فارسية؛ قطعة للعرض في الديكور أو خزائن العرض أو المجموعات الموضوعية."
+        "fa": "اثری نمادین با الهام از مفاهیم عدالت، جوانمردی و حق‌طلبی.",
+        "en": "A symbolic work inspired by justice, chivalry and the pursuit of truth.",
+        "ar": "عمل رمزي مستوحى من مفاهيم العدل والفتوة وطلب الحق."
       },
       "description": {
-        "fa": "شمشیر در این المان با تیغه‌ای کشیده و دسته‌ای جزئیات‌دار بازنمایی شده و برای نمایش روی پایه، قفسه یا دیوار طراحی شده است. نقش‌ها و رنگ نسخهٔ عرضه‌شده در تصاویر محصول دیده می‌شود و کاربرد اثر صرفاً تزئینی است؛ قیمت و ثبت درخواست از طریق همین صفحه انجام می‌شود.",
-        "en": "The sword is rendered with an elongated blade and a detailed hilt for display on a stand, shelf or wall. The patterns and colours of the supplied version are visible in the product images, and the piece is decorative in purpose; pricing and requests are handled through this page.",
-        "ar": "يُقدَّم السيف بنصل ممتد ومقبض غني بالتفاصيل للعرض على حامل أو رف أو جدار. تظهر نقوش النسخة المعروضة وألوانها في صور المنتج، والقطعة زخرفية الطابع؛ ويُدار السعر والطلب من خلال هذه الصفحة."
+        "fa": "اثری نمادین با الهام از مفاهیم عدالت، جوانمردی و حق‌طلبی. «عدل» یادآور مکتب امیرالمؤمنین (ع) و ارزشی‌ست که در آن، قدرت با انصاف و مسئولیت معنا پیدا می‌کند.",
+        "en": "A symbolic work inspired by justice, chivalry and the pursuit of truth. “Adl” recalls the school of Imam Ali (PBUH) and a value in which power finds meaning through fairness and responsibility.",
+        "ar": "عمل رمزي مستوحى من مفاهيم العدل والفتوة وطلب الحق. «العدل» يستحضر مدرسة الإمام علي (ع) وقيمةً يكتسب فيها القوة معناها بالإنصاف والمسؤولية."
       },
       "technical": {
         "dimensions": {
-          "fa": "نیازمند تأیید",
-          "en": "Needs confirmation",
-          "ar": "يحتاج إلى تأكيد"
+          "fa": "پایه: ارتفاع:",
+          "en": "پایه: ارتفاع:",
+          "ar": "پایه: ارتفاع:"
         },
         "weight": {
           "fa": "",
@@ -900,9 +895,9 @@
           "ar": "مجسم السيف الفارسي الزخرفي | الإيمان | متجر روند"
         },
         "description": {
-          "fa": "المان شمشیر زخرفی با فرمی کشیده و جزئیات ایرانی؛ قطعه‌ای نمایشی برای دکور، ویترین یا مجموعه‌های موضوعی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A decorative Persian sword sculpture with an elongated form and Persian detailing — a display piece… Price, details and request options at the RAVAND store.",
-          "ar": "مجسم سيف فارسي زخرفي بشكل ممتد وتفاصيل فارسية؛ قطعة للعرض في الديكور أو خزائن العرض أو المجموعات الموضوعية. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "اثری نمادین با الهام از مفاهیم عدالت، جوانمردی و حق‌طلبی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A symbolic work inspired by justice, chivalry and the pursuit of truth. Price, details and request options at the RAVAND store.",
+          "ar": "عمل رمزي مستوحى من مفاهيم العدل والفتوة وطلب الحق. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -922,8 +917,8 @@
         ]
       },
       "categoryKeys": [
-        "sculptures-and-trophies",
-        "wall-decor"
+        "religious-sculpture",
+        "sculptures-and-trophies"
       ],
       "collection": "faith",
       "partner": false,
@@ -953,20 +948,20 @@
       },
       "categoryKey": "line-art",
       "summary": {
-        "fa": "لاین‌آرت کیهان کلهر؛ چهرهٔ نوازنده در خطوط پیوسته روی پایهٔ چوبی، با تمرکز بر حال‌وهوای موسیقی.",
-        "en": "Kihan Kalhor line art: the musician’s face drawn in continuous lines on a wooden base, with an emphasis on the mood of his music.",
-        "ar": "فن خطي لكيهان كلهر: ملامح العازف بخطوط متصلة على قاعدة خشبية، بتركيز على روح موسيقاه."
+        "fa": "روایتی خطی از کیهان کلهر و پیوند او با کمانچه.",
+        "en": "A linear portrait of Kihan Kalhor and his bond with the kamancheh.",
+        "ar": "بورتريه خطي لكيهان كلهر وارتباطه بالكمانجة."
       },
       "description": {
-        "fa": "چهرهٔ کیهان کلهر در این اثر با خطوط ساده و پیوسته بازآفرینی شده و روی پایهٔ چوبی با نوشتهٔ نام او قرار گرفته است. انتخاب خطوط کم و بدون سایه، تمرکز را به فرم چهره و ساز می‌برد؛ قطعه‌ای برای میز کار، گوشهٔ موسیقی یا هدیه به دوستداران موسیقی ایرانی.",
-        "en": "The portrait of Kihan Kalhor is recreated with simple continuous lines and set on a wooden base carrying his name. The minimal, shadow-free linework keeps focus on the face and instrument, making it a piece for a desk, a music corner or a gift for listeners of Iranian music.",
-        "ar": "أُعيد رسم ملامح كيهان كلهر بخطوط بسيطة متصلة، ووُضع العمل على قاعدة خشبية تحمل اسمه. تُبقي الخطوط القليلة بلا تظليل التركيز على الوجه والآلة، مما يجعله مناسبًا للمكتب أو زاوية الموسيقى أو الإهداء لمحبي الموسيقى الإيرانية."
+        "fa": "روایتی خطی از کیهان کلهر و پیوند او با کمانچه. «ساز خاموش» لحظه‌ای از موسیقی را در امتداد خطوط ثبت کرده است؛ لحظه‌ای که حتی در سکوت می‌توان طنین ساز را در ذهن شنید.",
+        "en": "A linear portrait of Kihan Kalhor and his bond with the kamancheh. “The Silent Instrument” captures a musical moment along its lines: a moment when the instrument’s resonance can be heard in the mind even in silence.",
+        "ar": "بورتريه خطي لكيهان كلهر وارتباطه بالكمانجة. «الآلة الصامتة» سجّلت لحظة موسيقية على امتداد الخطوط؛ لحظة يمكن فيها سماع رنين الآلة في الذهن حتى في الصمت."
       },
       "technical": {
         "dimensions": {
-          "fa": "پایه: 13*5*3 ارتفاع:17",
-          "en": "Base: 13*5*3; height: 17",
-          "ar": "القاعدة: 13*5*3؛ الارتفاع: 17"
+          "fa": "پایه: 13 *5*3 ارتفاع:17",
+          "en": "پایه: 13 *5*3 ارتفاع:17",
+          "ar": "پایه: 13 *5*3 ارتفاع:17"
         },
         "weight": {
           "fa": "",
@@ -1002,9 +997,9 @@
           "ar": "فن خطي لكيهان كلهر | الصمت | متجر روند"
         },
         "description": {
-          "fa": "لاین‌آرت کیهان کلهر؛ چهرهٔ نوازنده در خطوط پیوسته روی پایهٔ چوبی، با تمرکز بر حال‌وهوای موسیقی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Kihan Kalhor line art: the musician’s face drawn in continuous lines on a wooden base, with an… Price, details and request options at the RAVAND store.",
-          "ar": "فن خطي لكيهان كلهر: ملامح العازف بخطوط متصلة على قاعدة خشبية، بتركيز على روح موسيقاه. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "روایتی خطی از کیهان کلهر و پیوند او با کمانچه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A linear portrait of Kihan Kalhor and his bond with the kamancheh. Price, details and request options at the RAVAND store.",
+          "ar": "بورتريه خطي لكيهان كلهر وارتباطه بالكمانجة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -1055,20 +1050,20 @@
       },
       "categoryKey": "line-art",
       "summary": {
-        "fa": "لاین‌آرت باریستای خانم؛ تصویری خطی از حرفهٔ کافه با خطوط ساده روی پایهٔ چوبی.",
-        "en": "Female barista line art: a clean line portrait of the café profession on a wooden base.",
-        "ar": "فن خطي لباريستا: بورتريه خطي بسيط لمهنة المقهى على قاعدة خشبية."
+        "fa": "تصویری از ظرافت دست‌هایی که روز بسیاری از آدم‌ها را با عطر قهوه آغاز می‌کنند.",
+        "en": "A portrait of the delicacy of hands that begin many people’s day with the aroma of coffee.",
+        "ar": "صورة لرهافة أيدٍ تبدأ يوم كثيرين بعطر القهوة."
       },
       "description": {
-        "fa": "این اثر، باریستا را در حال کار با ابزارهای قهوه و با خطوطی ساده و پیوسته نشان می‌دهد و روی پایهٔ چوبی قرار گرفته است. انتخاب فرم مینیمال، جزئیات لباس و حرکت دست را برجسته می‌کند؛ قطعه‌ای برای کافه، میز کار یا هدیه به کسی که در این حرفه فعالیت می‌کند.",
-        "en": "The piece shows a barista at work with coffee tools in simple continuous lines, mounted on a wooden base. Its minimal form highlights the apron and hand movement, making it suitable for a café, a desk or a gift for someone working in the trade.",
-        "ar": "يُظهر العمل باريستا أثناء العمل بأدوات القهوة بخطوط بسيطة متصلة فوق قاعدة خشبية. يُبرز الشكل المبسّط تفاصيل المريلة وحركة اليد، فيناسب المقهى أو المكتب أو الإهداء لمن يعمل في هذه المهنة."
+        "fa": "تصویری از ظرافت دست‌هایی که روز بسیاری از آدم‌ها را با عطر قهوه آغاز می‌کنند. «جرعه» با طراحی خطی و مینیمال، آرامش یک کافه و لذت لحظه‌ای کوتاه برای خود را تداعی می‌کند.",
+        "en": "A portrait of the delicacy of hands that begin many people’s day with the aroma of coffee. “A Sip”, drawn in a minimal line style, evokes the calm of a café and the pleasure of a short moment for oneself.",
+        "ar": "صورة لرهافة أيدٍ تبدأ يوم كثيرين بعطر القهوة. «جرعة» بتصميم خطي بسيط تستحضر هدوء المقهى ومتعة لحظة قصيرة للذات."
       },
       "technical": {
         "dimensions": {
-          "fa": "پایه: 14*4*5 ارتفاع:20",
-          "en": "Base: 14*4*5; height: 20",
-          "ar": "القاعدة: 14*4*5؛ الارتفاع: 20"
+          "fa": "پایه:14 *4*5 ارتفاع:20",
+          "en": "پایه:14 *4*5 ارتفاع:20",
+          "ar": "پایه:14 *4*5 ارتفاع:20"
         },
         "weight": {
           "fa": "",
@@ -1104,9 +1099,9 @@
           "ar": "فن خطي لباريستا | الصمت | متجر روند"
         },
         "description": {
-          "fa": "لاین‌آرت باریستای خانم؛ تصویری خطی از حرفهٔ کافه با خطوط ساده روی پایهٔ چوبی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Female barista line art: a clean line portrait of the café profession on a wooden base. Price, details and request options at the RAVAND store.",
-          "ar": "فن خطي لباريستا: بورتريه خطي بسيط لمهنة المقهى على قاعدة خشبية. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "تصویری از ظرافت دست‌هایی که روز بسیاری از آدم‌ها را با عطر قهوه آغاز می‌کنند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A portrait of the delicacy of hands that begin many people’s day with the aroma of coffee. Price, details and request options at the RAVAND store.",
+          "ar": "صورة لرهافة أيدٍ تبدأ يوم كثيرين بعطر القهوة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -1157,20 +1152,20 @@
       },
       "categoryKey": "line-art",
       "summary": {
-        "fa": "لاین‌آرت پزشک خانم؛ تصویری خطی از کادر درمان با پایهٔ چوبی قابل شخصی‌سازی.",
-        "en": "Female doctor line art: a straightforward line portrait of a doctor on a personalised wooden base.",
-        "ar": "فن خطي لطبيبة: بورتريه خطي بسيط لطبيبة على قاعدة خشبية قابلة للتخصيص."
+        "fa": "ادای احترامی به کسانی که بخش مهمی از زندگی خود را صرف آرام کردن درد دیگران می‌کنند.",
+        "en": "A tribute to those who devote a major part of their lives to easing others’ pain.",
+        "ar": "تحية لمن يكرّسون جزءًا مهمًا من حياتهم لتخفيف آلام الآخرين."
       },
       "description": {
-        "fa": "این لاین‌آرت، پزشک خانم را با خطوط ساده و بدون جزئیات اضافه نشان می‌دهد و روی پایهٔ چوبی با امکان درج نام قرار می‌گیرد. تصویر نمونهٔ محصول، نام یک پزشک را به‌عنوان نمونهٔ شخصی‌سازی روی پایه نشان می‌دهد؛ اثر برای هدیه به کادر درمان یا دکور مطب و دفتر کار مناسب است.",
-        "en": "The line art depicts a female doctor with clean, minimal lines and sits on a wooden base that can carry a name. The sample product photo shows a doctor’s name on the base as an example of personalisation; the piece works as a gift for medical staff or décor for a clinic or office.",
-        "ar": "يُظهر الفن الخطي طبيبة بخطوط بسيطة ودون تفاصيل زائدة، على قاعدة خشبية يمكن إضافة اسم عليها. تُظهر صورة العيّنة اسم طبيبة على القاعدة كمثال على التخصيص؛ ويناسب العمل الإهداء للكوادر الطبية أو ديكور العيادة أو المكتب."
+        "fa": "ادای احترامی به کسانی که بخش مهمی از زندگی خود را صرف آرام کردن درد دیگران می‌کنند. «التیام» با خطوطی ساده و ظریف، پیوند میان دانش، همدلی و هنر درمان را به تصویر می‌کشد.",
+        "en": "A tribute to those who devote a major part of their lives to easing others’ pain. “Healing”, with simple, delicate lines, portrays the bond between knowledge, empathy and the art of care.",
+        "ar": "تحية لمن يكرّسون جزءًا مهمًا من حياتهم لتخفيف آلام الآخرين. «الالتئام» بخطوط بسيطة ورقيقة تصوّر الصلة بين المعرفة والتعاطف وفن العلاج."
       },
       "technical": {
         "dimensions": {
-          "fa": "پایه: 14*4*5 ارتفاع:20",
-          "en": "Base: 14*4*5; height: 20",
-          "ar": "القاعدة: 14*4*5؛ الارتفاع: 20"
+          "fa": "پایه:14*4*5 ارتفاع:20",
+          "en": "پایه:14*4*5 ارتفاع:20",
+          "ar": "پایه:14*4*5 ارتفاع:20"
         },
         "weight": {
           "fa": "",
@@ -1206,9 +1201,9 @@
           "ar": "فن خطي لطبيبة | الصمت | متجر روند"
         },
         "description": {
-          "fa": "لاین‌آرت پزشک خانم؛ تصویری خطی از کادر درمان با پایهٔ چوبی قابل شخصی‌سازی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Female doctor line art: a straightforward line portrait of a doctor on a personalised wooden base. Price, details and request options at the RAVAND store.",
-          "ar": "فن خطي لطبيبة: بورتريه خطي بسيط لطبيبة على قاعدة خشبية قابلة للتخصيص. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "ادای احترامی به کسانی که بخش مهمی از زندگی خود را صرف آرام کردن درد دیگران می‌کنند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A tribute to those who devote a major part of their lives to easing others’ pain. Price, details and request options at the RAVAND store.",
+          "ar": "تحية لمن يكرّسون جزءًا مهمًا من حياتهم لتخفيف آلام الآخرين. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -1263,20 +1258,20 @@
       },
       "categoryKey": "line-art",
       "summary": {
-        "fa": "لاین‌آرت پزشک آقا؛ تصویری مینیمال از پزشک با خطوط پیوسته روی پایهٔ چوبی.",
-        "en": "Male doctor line art: a minimal continuous-line portrait on a wooden base.",
-        "ar": "فن خطي لطبيب: بورتريه بسيط بخطوط متصلة على قاعدة خشبية."
+        "fa": "در سکوت اتاق معاینه، پزشک لحظه‌ای مکث می‌کند تا صدای قلبی را بشنود.",
+        "en": "In the quiet of the examination room, the doctor pauses for a moment to listen to a heartbeat.",
+        "ar": "في صمت غرفة الفحص، يتوقف الطبيب لحظة لينصت إلى نبض قلب."
       },
       "description": {
-        "fa": "پزشک در این اثر با خطوط پیوسته و بدون سایه بازنمایی شده و روی پایهٔ چوبی قرار دارد. توجه اثر به ردا، گوشی پزشکی و حالت دست‌هاست و همین جزئیات کم، حرفه را بدون توضیح اضافه معرفی می‌کند؛ مناسب میز کار، مطب یا هدیه به کادر درمان.",
-        "en": "The doctor is drawn in continuous lines without shading and mounted on a wooden base. The work focuses on the coat, stethoscope and hand position, letting those few cues identify the profession; suited to a desk, a practice or as a gift for medical staff.",
-        "ar": "يُرسم الطبيب بخطوط متصلة بلا تظليل فوق قاعدة خشبية. يركز العمل على المعطف وسماعة الطبيب ووضعية اليدين، فتُعرّف هذه التفاصيل القليلة المهنة دون شرح زائد؛ ويناسب المكتب أو العيادة أو الإهداء للكوادر الطبية."
+        "fa": "در سکوت اتاق معاینه، پزشک لحظه‌ای مکث می‌کند تا صدای قلبی را بشنود. «نبض» با چند خط ساده، آرامش و تمرکز آن لحظه را در قالب یک اثر رومیزی به تصویر می‌کشد.",
+        "en": "In the quiet of the examination room, the doctor pauses for a moment to listen to a heartbeat. “Pulse” captures the calm and focus of that moment in a few simple lines for the desk.",
+        "ar": "في صمت غرفة الفحص، يتوقف الطبيب لحظة لينصت إلى نبض قلب. «النبض» ببضعة خطوط بسيطة يجسّد هدوء تلك اللحظة وتركيزها في عمل مكتبي."
       },
       "technical": {
         "dimensions": {
-          "fa": "پایه: 14*4*5 ارتفاع:20",
-          "en": "Base: 14*4*5; height: 20",
-          "ar": "القاعدة: 14*4*5؛ الارتفاع: 20"
+          "fa": "پایه:14 *4*5 ارتفاع:20",
+          "en": "پایه:14 *4*5 ارتفاع:20",
+          "ar": "پایه:14 *4*5 ارتفاع:20"
         },
         "weight": {
           "fa": "",
@@ -1307,14 +1302,14 @@
       },
       "seo": {
         "title": {
-          "fa": "لاین‌آرت پزشک آقا | ایمان | فروشگاه روند",
-          "en": "Male Doctor Line Art | Faith Collection | RAVAND Store",
-          "ar": "فن خطي لطبيب | الإيمان | متجر روند"
+          "fa": "لاین‌آرت پزشک آقا | سکوت | فروشگاه روند",
+          "en": "Male Doctor Line Art | Silence Collection | RAVAND Store",
+          "ar": "فن خطي لطبيب | الصمت | متجر روند"
         },
         "description": {
-          "fa": "لاین‌آرت پزشک آقا؛ تصویری مینیمال از پزشک با خطوط پیوسته روی پایهٔ چوبی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Male doctor line art: a minimal continuous-line portrait on a wooden base. Price, details and request options at the RAVAND store.",
-          "ar": "فن خطي لطبيب: بورتريه بسيط بخطوط متصلة على قاعدة خشبية. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "در سکوت اتاق معاینه، پزشک لحظه‌ای مکث می‌کند تا صدای قلبی را بشنود. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "In the quiet of the examination room, the doctor pauses for a moment to listen to a heartbeat. Price, details and request options at the RAVAND store.",
+          "ar": "في صمت غرفة الفحص، يتوقف الطبيب لحظة لينصت إلى نبض قلب. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -1341,7 +1336,7 @@
         "walnut"
       ],
       "woodBaseReview": "Base wood choices are presented as Russian pine / walnut options; exact wood grade and finish require confirmation before production.",
-      "collection": "faith",
+      "collection": "silence",
       "partner": false,
       "price_status": "priced",
       "imageAlt": {
@@ -1363,20 +1358,20 @@
         "ar": "لوحة خط اسم النبي محمد ﷺ"
       },
       "category": {
-        "fa": "لاین‌آرت",
-        "en": "Line Art",
-        "ar": "فن خطي"
+        "fa": "دکور دیواری",
+        "en": "Wall Décor",
+        "ar": "ديكور جداري"
       },
-      "categoryKey": "line-art",
+      "categoryKey": "wall-decor",
       "summary": {
-        "fa": "تابلوی دیواری نام حضرت محمد (ص) با تمرکز بر خوشنویسی؛ اثری معنوی برای خانه، دفتر کار یا هدیه.",
-        "en": "A wall piece centred on the calligraphy of the name of Prophet Muhammad (PBUH): a devotional work for home, office or gifting.",
-        "ar": "لوحة جدارية محورها خط اسم النبي محمد ﷺ؛ عمل ذو طابع إيماني للبيت أو المكتب أو الإهداء."
+        "fa": "تابلوی «خاتم» با جلوه‌ای هنری از نام پیامبر اکرم (ص)، یادآور مهربانی، رحمت و زیبایی اخلاق اوست.",
+        "en": "The “Khatam” panel offers an artistic rendering of the name of Prophet Muhammad (PBUH), recalling his kindness, mercy and beautiful character.",
+        "ar": "لوحة «الخاتم» بعرض فني لاسم النبي محمد ﷺ، تستحضر لطفه ورحمته وجمال أخلاقه."
       },
       "description": {
-        "fa": "این تابلو نام حضرت محمد (ص) را در قالب خوشنویسی و برای نصب روی دیوار ارائه می‌کند. ترکیب خط و زمینه، حضور آرامی به فضای خانه یا دفتر می‌بخشد و ابعاد ثبت‌شدهٔ آن ۱۵ در ۱۵ سانتی‌متر است؛ جزئیات خط و رنگ زمینه را می‌توان در تصویر محصول دید.",
-        "en": "This wall piece presents the name of Prophet Muhammad (PBUH) in calligraphy for wall display. The linework and background bring a calm presence to a home or office, and the recorded size is 15 × 15 cm; the lettering and background colour can be checked in the product photo.",
-        "ar": "تقدّم هذه اللوحة اسم النبي محمد ﷺ بخطّ عربي للتعليق على الجدار. يمنح الخط والخلفية حضورًا هادئًا في البيت أو المكتب، والمقاس المسجّل ١٥ × ١٥ سم؛ ويمكن مراجعة تفاصيل الخط ولون الخلفية في صورة المنتج."
+        "fa": "تابلوی «خاتم» با جلوه‌ای هنری از نام پیامبر اکرم (ص)، یادآور مهربانی، رحمت و زیبایی اخلاق اوست. نامی آشنا که با دیدنش صلواتی آرام بر لب‌ها می‌نشیند.",
+        "en": "The “Khatam” panel offers an artistic rendering of the name of Prophet Muhammad (PBUH), recalling his kindness, mercy and beautiful character. A familiar name that quietly brings a blessing to the lips at the sight of it.",
+        "ar": "لوحة «الخاتم» بعرض فني لاسم النبي محمد ﷺ، تستحضر لطفه ورحمته وجمال أخلاقه. اسم مألوف تهمس الصلاة على النبي عند رؤيته بهدوء على الشفاه."
       },
       "technical": {
         "dimensions": {
@@ -1418,9 +1413,9 @@
           "ar": "لوحة خط اسم النبي محمد ﷺ | الإيمان | متجر روند"
         },
         "description": {
-          "fa": "تابلوی دیواری نام حضرت محمد (ص) با تمرکز بر خوشنویسی؛ اثری معنوی برای خانه، دفتر کار یا هدیه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A wall piece centred on the calligraphy of the name of Prophet Muhammad (PBUH): a devotional work… Price, details and request options at the RAVAND store.",
-          "ar": "لوحة جدارية محورها خط اسم النبي محمد ﷺ؛ عمل ذو طابع إيماني للبيت أو المكتب أو الإهداء. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "تابلوی «خاتم» با جلوه‌ای هنری از نام پیامبر اکرم (ص)، یادآور مهربانی، رحمت و زیبایی اخلاق اوست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "The “Khatam” panel offers an artistic rendering of the name of Prophet Muhammad (PBUH), recalling his k… Price, details and request options at the RAVAND store.",
+          "ar": "لوحة «الخاتم» بعرض فني لاسم النبي محمد ﷺ، تستحضر لطفه ورحمته وجمال أخلاقه. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -1440,8 +1435,8 @@
         ]
       },
       "categoryKeys": [
-        "line-art",
-        "wall-decor"
+        "wall-decor",
+        "line-art-and-books"
       ],
       "collection": "faith",
       "partner": false,
@@ -1471,14 +1466,14 @@
       },
       "categoryKey": "accessories",
       "summary": {
-        "fa": "کلیپس موی پروانه‌ای با فرمی سبک و آشنا؛ اکسسوری روزمره برای مو یا هدیه‌ای کوچک.",
-        "en": "A butterfly hair clip with a light, familiar silhouette: an everyday hair accessory or a small gift.",
-        "ar": "مشبك شعر على شكل فراشة بخطوط خفيفة ومألوفة؛ إكسسوار يومي للشعر أو هدية صغيرة."
+        "fa": "کلیپس «پرنیان» با الهام از ظرافت بال‌های پروانه، جلوه‌ای خیال‌انگیز به موهایت می‌دهد.",
+        "en": "Inspired by the delicacy of butterfly wings, the “Parnian” clip lends a dreamlike touch to your hair.",
+        "ar": "مستوحى من رقة أجنحة الفراشة، يمنح مشبك «برنيان» لمسة حالمة لشعرك."
       },
       "description": {
-        "fa": "فرم پروانه در این کلیپس به‌جای تزئین پرکار، یک نشانهٔ طبیعی و ساده را به اکسسوری روزمره می‌آورد. ابعاد ثبت‌شدهٔ آن ۱۳ در ۱۲ سانتی‌متر است و رنگ و جزئیات نسخهٔ عرضه‌شده در تصویر محصول دیده می‌شود؛ گیره برای جمع‌کردن بخشی از مو یا تکمیل مدل مو طراحی شده است.",
-        "en": "The butterfly form gives this clip a simple natural cue instead of heavy ornament. Its recorded size is 13 × 12 cm, and the supplied colourway and details are visible in the product photo; the clip is intended to gather part of the hair or finish a hairstyle.",
-        "ar": "يمنح شكل الفراشة هذا المشبك إشارة طبيعية بسيطة بدل الزخرفة الكثيفة. المقاس المسجّل ١٣ × ١٢ سم، وتظهر ألوان النسخة وتفاصيلها في صورة المنتج؛ صُمّم المشبك لتثبيت جزء من الشعر أو استكمال تسريحة."
+        "fa": "کلیپس «پرنیان» با الهام از ظرافت بال‌های پروانه، جلوه‌ای خیال‌انگیز به موهایت می‌دهد. انگار پروانه‌ای برای چند لحظه از دنیای افسانه‌ها آمده و روی موهایت نشسته است.",
+        "en": "Inspired by the delicacy of butterfly wings, the “Parnian” clip lends a dreamlike touch to your hair. It is as if a butterfly has stepped out of a fairy-tale world for a moment and settled on your hair.",
+        "ar": "مستوحى من رقة أجنحة الفراشة، يمنح مشبك «برنيان» لمسة حالمة لشعرك. وكأن فراشة خرجت للحظات من عالم الحكايات واستقرت على شعرك."
       },
       "technical": {
         "dimensions": {
@@ -1520,9 +1515,9 @@
           "ar": "مشبك شعر على شكل فراشة | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "کلیپس موی پروانه‌ای با فرمی سبک و آشنا؛ اکسسوری روزمره برای مو یا هدیه‌ای کوچک. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A butterfly hair clip with a light, familiar silhouette: an everyday hair accessory or a small gift. Price, details and request options at the RAVAND store.",
-          "ar": "مشبك شعر على شكل فراشة بخطوط خفيفة ومألوفة؛ إكسسوار يومي للشعر أو هدية صغيرة. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "کلیپس «پرنیان» با الهام از ظرافت بال‌های پروانه، جلوه‌ای خیال‌انگیز به موهایت می‌دهد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "Inspired by the delicacy of butterfly wings, the “Parnian” clip lends a dreamlike touch to your hair. Price, details and request options at the RAVAND store.",
+          "ar": "مستوحى من رقة أجنحة الفراشة، يمنح مشبك «برنيان» لمسة حالمة لشعرك. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -1540,8 +1535,7 @@
         "flags": []
       },
       "categoryKeys": [
-        "accessories",
-        "figures"
+        "accessories"
       ],
       "collection": "beyond",
       "partner": false,
@@ -1569,20 +1563,20 @@
       },
       "categoryKey": "accessories",
       "summary": {
-        "fa": "کانزاشی گربه؛ گیرهٔ موی الهام‌گرفته از فرم گربه با میله‌ای به طول ثبت‌شدهٔ ۱۷ سانتی‌متر.",
-        "en": "Cat kanzashi: a hair ornament built around a cat motif, with a recorded stick length of 17 cm.",
-        "ar": "زينة شعر كانزاشي بشكل قطة، بعود مسجّل الطول ١٧ سم."
+        "fa": "ترکیبی از ظرافت اکسسوری‌های سنتی ژاپنی و بازیگوشی دنیای گربه‌ها.",
+        "en": "A blend of the elegance of traditional Japanese accessories and the playfulness of the cat world.",
+        "ar": "مزيج من أناقة الإكسسوارات اليابانية التقليدية ومرح عالم القطط."
       },
       "description": {
-        "fa": "کانزاشی گربه ایدهٔ گیرهٔ موی الهام‌گرفته از گربه را با ساختار کانزاشی پیوند می‌دهد. ابعاد ثبت‌شدهٔ اثر ۱۰ در ۱۷ سانتی‌متر و طول میله ۱۷ سانتی‌متر است؛ ابعاد برای نگهداری و قرارگیری در مو باید با مدل مو و نیاز خریدار تطبیق داده شود و تصویر محصول فرم و رنگ نسخهٔ عرضه‌شده را نشان می‌دهد.",
-        "en": "Cat kanzashi joins a cat-inspired hair ornament to the kanzashi format. The recorded size is 10 × 17 cm and the stick length is 17 cm; buyers should match those dimensions to their hairstyle, and the product photo shows the form and colour of the supplied version.",
-        "ar": "يجمع كانزاشي القطة بين فكرة زينة الشعر المستوحاة من القط وشكل الكانزاشي. المقاس المسجّل ١٠ × ١٧ سم وطول العود ١٧ سم؛ ينبغي مطابقة الأبعاد مع تسريحة الشعر، وتُظهر صورة المنتج شكل النسخة ولونها."
+        "fa": "ترکیبی از ظرافت اکسسوری‌های سنتی ژاپنی و بازیگوشی دنیای گربه‌ها. «میو» سنجاق مویی فانتزی برای آراستن موها و افزودن جزئیاتی متفاوت به استایل روزمره است.",
+        "en": "A blend of the elegance of traditional Japanese accessories and the playfulness of the cat world. “Mew” is a whimsical hair pin for styling your hair and adding a distinctive detail to everyday looks.",
+        "ar": "مزيج من أناقة الإكسسوارات اليابانية التقليدية ومرح عالم القطط. «ميو» دبوس شعر خيالي لتزيين الشعر وإضافة تفصيل مختلف إلى إطلالتك اليومية."
       },
       "technical": {
         "dimensions": {
           "fa": "10*17 طول چوب:17",
-          "en": "10*17; stick length: 17",
-          "ar": "10*17؛ طول العود: 17"
+          "en": "10*17 طول چوب:17",
+          "ar": "10*17 طول چوب:17"
         },
         "weight": {
           "fa": "",
@@ -1618,9 +1612,9 @@
           "ar": "زينة شعر كانزاشي بشكل قطة | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "کانزاشی گربه؛ گیرهٔ موی الهام‌گرفته از فرم گربه با میله‌ای به طول ثبت‌شدهٔ ۱۷ سانتی‌متر. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Cat kanzashi: a hair ornament built around a cat motif, with a recorded stick length of 17 cm. Price, details and request options at the RAVAND store.",
-          "ar": "زينة شعر كانزاشي بشكل قطة، بعود مسجّل الطول ١٧ سم. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "ترکیبی از ظرافت اکسسوری‌های سنتی ژاپنی و بازیگوشی دنیای گربه‌ها. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A blend of the elegance of traditional Japanese accessories and the playfulness of the cat world. Price, details and request options at the RAVAND store.",
+          "ar": "مزيج من أناقة الإكسسوارات اليابانية التقليدية ومرح عالم القطط. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -1638,8 +1632,7 @@
         "flags": []
       },
       "categoryKeys": [
-        "accessories",
-        "figures"
+        "accessories"
       ],
       "collection": "beyond",
       "partner": false,
@@ -1661,26 +1654,26 @@
         "ar": "مجسم شخصية الفريق حاجي‌زاده"
       },
       "category": {
-        "fa": "فیگور",
-        "en": "Figures",
-        "ar": "مجسمات"
+        "fa": "تندیس و المان",
+        "en": "Sculptures & Trophies",
+        "ar": "منحوتات وتذكارات"
       },
-      "categoryKey": "figures",
+      "categoryKey": "sculptures-and-trophies",
       "summary": {
-        "fa": "فیگور کلکسیونی سردار حاجی‌زاده روی پایهٔ چوبی؛ قیمت با استعلام و انتخاب جنس پایه پیش از ثبت درخواست.",
-        "en": "A collectible figure of General Hajizadeh on a wooden base; price is on request and base wood is chosen before ordering.",
-        "ar": "مجسم شخصية الفريق حاجي‌زاده على قاعدة خشبية؛ السعر عند الطلب ويُختار نوع خشب القاعدة قبل الطلب."
+        "fa": "فیگوری یادبود از امیرعلی حاجی‌زاده، یکی از چهره‌های نظامی تاریخ معاصر ایران.",
+        "en": "A commemorative figure of Amir Ali Hajizadeh, one of the military figures of Iran’s contemporary history.",
+        "ar": "مجسم تذكاري لأمير علي حاجي زاده، أحد الوجوه العسكرية في تاريخ إيران المعاصر."
       },
       "description": {
-        "fa": "این فیگور کلکسیونی، تصویری کوچک از سردار حاجی‌زاده را برای نگهداری و نمایش بازآفرینی می‌کند. ابعاد پایه ۱۰ در ۱۰ در ۳ سانتی‌متر و ارتفاع اثر ۱۹ سانتی‌متر ثبت شده است و پایه با دو گزینهٔ چوب روس و گردو ارائه می‌شود. قیمت این محصول در حال استعلام است؛ تصویر و نام اثر برای نمایش شخصیت عمومی ارائه شده و تأیید نهایی نمایش/عرضهٔ آن با مالک محصول است.",
-        "en": "This collectible figure renders General Hajizadeh for keeping and display. The recorded base is 10 × 10 × 3 cm and the height is 19 cm, with Russian pine and walnut base options. Pricing is by inquiry; the name and likeness are presented as a public-figure depiction, and final approval for its display and sale rests with the product owner.",
-        "ar": "يعيد هذا المجسم تمثيل شخصية الفريق حاجي‌زاده للاقتناء والعرض. القاعدة المسجّلة ١٠ × ١٠ × ٣ سم والارتفاع ١٩ سم، مع خيارَي قاعدة من الصنوبر الروسي والجوز. السعر عند الطلب؛ ويُعرض الاسم والهيئة بوصفهما تمثيلًا لشخصية عامة، وتبقى الموافقة النهائية على العرض والبيع لدى مالك المنتج."
+        "fa": "فیگوری یادبود از امیرعلی حاجی‌زاده، یکی از چهره‌های نظامی تاریخ معاصر ایران. «ماندگار» بازآفرینی چهره او در قالب یک اثر سه‌بعدی برای علاقه‌مندان به آثار یادبود و مجموعه‌های تاریخی است.",
+        "en": "A commemorative figure of Amir Ali Hajizadeh, one of the military figures of Iran’s contemporary history. “Enduring” re-creates his likeness as a three-dimensional piece for those interested in memorial works and historical collections.",
+        "ar": "مجسم تذكاري لأمير علي حاجي زاده، أحد الوجوه العسكرية في تاريخ إيران المعاصر. «الخالد» إعادة تصوّر لملامحه في عمل ثلاثي الأبعاد لمحبي الأعمال التذكارية والمجموعات التاريخية."
       },
       "technical": {
         "dimensions": {
-          "fa": "پایه: 10*10*3 ارتفاع:19",
-          "en": "Base: 10*10*3; height: 19",
-          "ar": "القاعدة: 10*10*3؛ الارتفاع: 19"
+          "fa": "پایه: 10 *10*3 ارتفاع:19",
+          "en": "پایه: 10 *10*3 ارتفاع:19",
+          "ar": "پایه: 10 *10*3 ارتفاع:19"
         },
         "weight": {
           "fa": "",
@@ -1716,9 +1709,9 @@
           "ar": "مجسم شخصية الفريق حاجي‌زاده | الاقتدار | متجر روند"
         },
         "description": {
-          "fa": "فیگور کلکسیونی سردار حاجی‌زاده روی پایهٔ چوبی؛ قیمت با استعلام و انتخاب جنس پایه پیش از ثبت درخواست. استعلام قیمت و ثبت درخواست در فروشگاه روند.",
-          "en": "A collectible figure of General Hajizadeh on a wooden base; price is on request and base wood is… Price on request; send an inquiry through the RAVAND store.",
-          "ar": "مجسم شخصية الفريق حاجي‌زاده على قاعدة خشبية؛ السعر عند الطلب ويُختار نوع خشب القاعدة قبل الطلب. السعر عند الطلب؛ أرسل طلبك عبر متجر روند."
+          "fa": "فیگوری یادبود از امیرعلی حاجی‌زاده، یکی از چهره‌های نظامی تاریخ معاصر ایران. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A commemorative figure of Amir Ali Hajizadeh, one of the military figures of Iran’s contemporary histor… Price, details and request options at the RAVAND store.",
+          "ar": "مجسم تذكاري لأمير علي حاجي زاده، أحد الوجوه العسكرية في تاريخ إيران المعاصر. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -1740,8 +1733,8 @@
         ]
       },
       "categoryKeys": [
-        "figures",
-        "figures-and-decor"
+        "sculptures-and-trophies",
+        "figures"
       ],
       "woodBaseOptions": [
         "russian-pine",
@@ -1772,26 +1765,26 @@
         "ar": "مجسم سيدة إيرانية مع رمانة"
       },
       "category": {
-        "fa": "فیگور",
-        "en": "Figures",
-        "ar": "مجسمات"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "figures",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "فیگور بانوی ایرانی با انار؛ تنها اثر مجموعهٔ اسطوره، با ارتفاع ۱۱ سانتی‌متر و قیمت استعلامی.",
-        "en": "Persian Pomegranate Lady figure: the sole work in the Myth collection, 11 cm tall and priced on request.",
-        "ar": "مجسم سيدة إيرانية مع رمانة؛ العمل الوحيد في مجموعة الأسطورة، بارتفاع ١١ سم وسعر عند الطلب."
+        "fa": "در باغی میان خیال و خاطره، ناردخت نگهبان آرزوهایی‌ست که در دل دانه‌های انار پنهان شده‌اند.",
+        "en": "In a garden between imagination and memory, Nardokht guards the wishes hidden in pomegranate seeds.",
+        "ar": "في حديقة بين الخيال والذكرى، تحرس ناردخت أمنيات مخبأة في بذور الرمان."
       },
       "description": {
-        "fa": "این فیگور بانویی با پوشش ایرانی و انار را در یک قاب کوچک کنار هم می‌نشاند و مجموعهٔ اسطوره را با همین یک اثر آغاز می‌کند. ارتفاع ثبت‌شدهٔ آن ۱۱ سانتی‌متر است و فرم و رنگ نسخهٔ عرضه‌شده در تصاویر محصول دیده می‌شود. قیمت این محصول به‌صورت استعلامی است و پیش از ثبت سفارش، موجودی و زمان ساخت اعلام می‌شود.",
-        "en": "The figure places a woman in Iranian dress beside a pomegranate in a compact composition, opening the Myth collection with a single work. Its recorded height is 11 cm, and the form and colours of the supplied version appear in the product images. Pricing is on request; availability and production time are confirmed before an order is placed.",
-        "ar": "تجمع المجسمة بين امرأة بزيّ إيراني ورمانة في تكوين صغير، وتفتتح مجموعة الأسطورة بهذا العمل الوحيد. الارتفاع المسجّل ١١ سم، ويظهر شكل النسخة وألوانها في صور المنتج. السعر عند الطلب، ويُعلن التوفر ومدة التنفيذ قبل تأكيد الطلب."
+        "fa": "در باغی میان خیال و خاطره، ناردخت نگهبان آرزوهایی‌ست که در دل دانه‌های انار پنهان شده‌اند. جامه‌ای با نقش‌ونگار ایرانی، گلی سرخ میان موها و اناری در دست، روایتی از زیبایی زن ایرانی را شکل می‌دهند. شاید یکی از دانه‌های انار، آرزوی تو باشد.",
+        "en": "In a garden between imagination and memory, Nardokht guards the wishes hidden in pomegranate seeds. An Iranian-patterned dress, a red flower in her hair and a pomegranate in her hand shape a story of Persian feminine beauty. One of those seeds might be your wish.",
+        "ar": "في حديقة بين الخيال والذكرى، تحرس ناردخت أمنيات مخبأة في بذور الرمان. ثوب بنقوش إيرانية، وزهرة حمراء بين الشعر، ورمانة في اليد، تشكّل حكاية عن جمال المرأة الإيرانية. ربما تكون إحدى تلك البذور أمنيتك."
       },
       "technical": {
         "dimensions": {
-          "fa": "11سانتی متر",
-          "en": "11 cm",
-          "ar": "11 سم"
+          "fa": "11",
+          "en": "11",
+          "ar": "11"
         },
         "weight": {
           "fa": "",
@@ -1827,9 +1820,9 @@
           "ar": "مجسم سيدة إيرانية مع رمانة | الأسطورة | متجر روند"
         },
         "description": {
-          "fa": "فیگور بانوی ایرانی با انار؛ تنها اثر مجموعهٔ اسطوره، با ارتفاع ۱۱ سانتی‌متر و قیمت استعلامی. استعلام قیمت و ثبت درخواست در فروشگاه روند.",
-          "en": "Persian Pomegranate Lady figure: the sole work in the Myth collection, 11 cm tall and priced on… Price on request; send an inquiry through the RAVAND store.",
-          "ar": "مجسم سيدة إيرانية مع رمانة؛ العمل الوحيد في مجموعة الأسطورة، بارتفاع ١١ سم وسعر عند الطلب. السعر عند الطلب؛ أرسل طلبك عبر متجر روند."
+          "fa": "در باغی میان خیال و خاطره، ناردخت نگهبان آرزوهایی‌ست که در دل دانه‌های انار پنهان شده‌اند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "In a garden between imagination and memory, Nardokht guards the wishes hidden in pomegranate seeds. Price, details and request options at the RAVAND store.",
+          "ar": "في حديقة بين الخيال والذكرى، تحرس ناردخت أمنيات مخبأة في بذور الرمان. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -1850,8 +1843,8 @@
         ]
       },
       "categoryKeys": [
-        "figures",
-        "figures-and-decor"
+        "desk-decor",
+        "figures"
       ],
       "collection": "myth",
       "partner": false,
@@ -1876,20 +1869,20 @@
         "ar": "مجسم نو-فيس من فيلم المخطوفة"
       },
       "category": {
-        "fa": "فیگور",
-        "en": "Figures",
-        "ar": "مجسمات"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "figures",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "فیگور نو‌فیس با چهرهٔ پوشیده و حضور آرام؛ اثری ۷ در ۳ سانتی‌متری برای قفسه و ویترین.",
-        "en": "A No-Face figure with masked face and quiet presence; a 7 × 3 cm piece for shelves and display cabinets.",
-        "ar": "مجسم نو-فيس بوجهه المغطى وحضوره الهادئ؛ قطعة ٧ × ٣ سم للرفوف وخزائن العرض."
+        "fa": "مهمان خاموش دنیای شهر اشباح، با نقابی سفید و حضوری مرموز.",
+        "en": "The silent guest of the Spirit World, with a white mask and a mysterious presence.",
+        "ar": "الضيف الصامت لعالم الأرواح، بقناع أبيض وحضور غامض."
       },
       "description": {
-        "fa": "نو‌فیسِ شهر اشباح با چهرهٔ پوشیده و سکوت مشخصش شناخته می‌شود و این فیگور همان نشانه‌ها را در ابعاد ۷ در ۳ سانتی‌متر خلاصه می‌کند. اثر برای نمایش در قفسه، میز یا کنار سایر فیگورهای مجموعه ساخته شده و تصویر محصول فرم و رنگ نسخهٔ عرضه‌شده را نشان می‌دهد.",
-        "en": "No-Face from Spirited Away is recognisable by the masked face and his silence, and this figure compresses those cues into 7 × 3 cm. It is made for a shelf, desk or beside other figures in the collection, and the product photos show the supplied form and colour.",
-        "ar": "يُعرف نو-فيس من فيلم المخطوفة بوجهه المغطى وصمته، ويختصر هذا المجسم تلك العلامات في ٧ × ٣ سم. صُمّم للعرض على الرف أو المكتب أو بجوار مجسمات المجموعة، وتُظهر صور المنتج شكله ولونه."
+        "fa": "مهمان خاموش دنیای شهر اشباح، با نقابی سفید و حضوری مرموز. نوفیس یادآور شخصیتی‌ست که در میان تمام شلوغی‌های آن جهان عجیب، بیش از هر چیزی در جست‌وجوی همراهی بود.",
+        "en": "The silent guest of the Spirit World, with a white mask and a mysterious presence. No-Face recalls a character who, amid all the bustle of that strange world, was above all seeking companionship.",
+        "ar": "الضيف الصامت لعالم الأرواح، بقناع أبيض وحضور غامض. نو-فيس يذكّرنا بشخصية كانت، وسط كل صخب ذلك العالم الغريب، تبحث قبل كل شيء عن الصحبة."
       },
       "technical": {
         "dimensions": {
@@ -1931,9 +1924,9 @@
           "ar": "مجسم نو-فيس من فيلم المخطوفة | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "فیگور نو‌فیس با چهرهٔ پوشیده و حضور آرام؛ اثری ۷ در ۳ سانتی‌متری برای قفسه و ویترین. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A No-Face figure with masked face and quiet presence; a 7 × 3 cm piece for shelves and display… Price, details and request options at the RAVAND store.",
-          "ar": "مجسم نو-فيس بوجهه المغطى وحضوره الهادئ؛ قطعة ٧ × ٣ سم للرفوف وخزائن العرض. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "مهمان خاموش دنیای شهر اشباح، با نقابی سفید و حضوری مرموز. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "The silent guest of the Spirit World, with a white mask and a mysterious presence. Price, details and request options at the RAVAND store.",
+          "ar": "الضيف الصامت لعالم الأرواح، بقناع أبيض وحضور غامض. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -1954,8 +1947,8 @@
         ]
       },
       "categoryKeys": [
-        "figures",
-        "figures-and-decor"
+        "desk-decor",
+        "figures"
       ],
       "collection": "beyond",
       "partner": false,
@@ -1980,20 +1973,20 @@
         "ar": "مجسم صوفي"
       },
       "category": {
-        "fa": "فیگور",
-        "en": "Figures",
-        "ar": "مجسمات"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "figures",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "فیگور سوفی در ابعاد ۶ در ۵ سانتی‌متر؛ همراهی کوچک برای علاقه‌مندان قلعهٔ متحرک هاول.",
-        "en": "A Sophie figure at 6 × 5 cm: a small companion for fans of Howl’s Moving Castle.",
-        "ar": "مجسم صوفي بمقاس ٦ × ٥ سم؛ رفيقة صغيرة لمحبي فيلم قلعة هاول المتحركة."
+        "fa": "دختر کلاه‌دوزی که با ورود به قلعه‌ای متحرک، شجاعت پنهان در وجودش را کشف کرد.",
+        "en": "The hat-maker girl who, on entering a moving castle, discovered the courage hidden within her.",
+        "ar": "فتاة صانعة القبعات التي اكتشفت، بدخولها قلعة متحركة، الشجاعة المخبأة داخلها."
       },
       "description": {
-        "fa": "سوفی، شخصیت محوری قلعهٔ متحرک هاول، در این فیگور ۶ در ۵ سانتی‌متری به شیئی برای نگهداری و نمایش تبدیل شده است. پرداخت و ژست نسخهٔ عرضه‌شده در تصویر محصول دیده می‌شود و اثر می‌تواند در کنار فیگور هاول در یک مجموعه قرار گیرد.",
-        "en": "Sophie, the central character of Howl’s Moving Castle, becomes a 6 × 5 cm object for keeping and display. The finish and pose of the supplied version are visible in the product photo, and the piece can sit beside the Howl figure in a collection.",
-        "ar": "تتحول صوفي، شخصية فيلم قلعة هاول المتحركة الرئيسية، إلى قطعة ٦ × ٥ سم للاقتناء والعرض. يظهر تشطيب النسخة ووضعيتها في صورة المنتج، ويمكن وضع القطعة إلى جانب مجسم هاول في المجموعة."
+        "fa": "دختر کلاه‌دوزی که با ورود به قلعه‌ای متحرک، شجاعت پنهان در وجودش را کشف کرد. فیگور سوفی یادگاری از داستانی‌ست که در آن، عشق و پذیرش خود حتی از قدرتمندترین طلسم‌ها پیشی می‌گیرند.",
+        "en": "The hat-maker girl who, on entering a moving castle, discovered the courage hidden within her. The Sophie figure is a keepsake from a story where love and self-acceptance outdo even the most powerful spells.",
+        "ar": "فتاة صانعة القبعات التي اكتشفت، بدخولها قلعة متحركة، الشجاعة المخبأة داخلها. مجسم صوفي تذكار من حكاية يتجاوز فيها الحب وتقبّل الذات أقوى التعاويذ."
       },
       "technical": {
         "dimensions": {
@@ -2035,9 +2028,9 @@
           "ar": "مجسم صوفي | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "فیگور سوفی در ابعاد ۶ در ۵ سانتی‌متر؛ همراهی کوچک برای علاقه‌مندان قلعهٔ متحرک هاول. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A Sophie figure at 6 × 5 cm: a small companion for fans of Howl’s Moving Castle. Price, details and request options at the RAVAND store.",
-          "ar": "مجسم صوفي بمقاس ٦ × ٥ سم؛ رفيقة صغيرة لمحبي فيلم قلعة هاول المتحركة. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "دختر کلاه‌دوزی که با ورود به قلعه‌ای متحرک، شجاعت پنهان در وجودش را کشف کرد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "The hat-maker girl who, on entering a moving castle, discovered the courage hidden within her. Price, details and request options at the RAVAND store.",
+          "ar": "فتاة صانعة القبعات التي اكتشفت، بدخولها قلعة متحركة، الشجاعة المخبأة داخلها. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -2057,8 +2050,8 @@
         ]
       },
       "categoryKeys": [
-        "figures",
-        "figures-and-decor"
+        "desk-decor",
+        "figures"
       ],
       "collection": "beyond",
       "partner": false,
@@ -2082,20 +2075,20 @@
         "ar": "مجسم هاول"
       },
       "category": {
-        "fa": "فیگور",
-        "en": "Figures",
-        "ar": "مجسمات"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "figures",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "فیگور هاول در ابعاد ۶ در ۶ سانتی‌متر؛ جفتی برای سوفی یا اثری مستقل روی قفسه.",
-        "en": "A Howl figure at 6 × 6 cm: a partner for Sophie or a standalone shelf piece.",
-        "ar": "مجسم هاول بمقاس ٦ × ٦ سم؛ رفيق لصوفي أو قطعة مستقلة على الرف."
+        "fa": "بازآفرینی جادوگر اسرارآمیز قلعه متحرک، همان جوانی که روزی قلبش را به ستاره‌ای سپرد.",
+        "en": "A re-creation of the mysterious wizard of the moving castle, the young man who once entrusted his heart to a star.",
+        "ar": "إعادة تصوّر لساحر القلعة المتحركة الغامض، الشاب الذي سلّم قلبه يومًا لنجمة."
       },
       "description": {
-        "fa": "این فیگور به هاول، شخصیت دنیای قلعهٔ متحرک هاول، اشاره دارد و با ابعاد ۶ در ۶ سانتی‌متر در قفسه یا میز جای می‌گیرد. جزئیات پوشش و ژست نسخهٔ عرضه‌شده را تصویر محصول نشان می‌دهد و اثر برای ساخت مجموعه‌ای کنار سوفی نیز مناسب است.",
-        "en": "The figure refers to Howl from Howl’s Moving Castle and fits a shelf or desk at 6 × 6 cm. The product photo shows the costume details and pose of the supplied version, and the piece works well as part of a set with Sophie.",
-        "ar": "يشير المجسم إلى هاول من فيلم قلعة هاول المتحركة، ويستقر على الرف أو المكتب بمقاس ٦ × ٦ سم. تُظهر صورة المنتج تفاصيل اللباس ووضعية النسخة المعروضة، ويناسب أيضًا تكوين مجموعة مع صوفي."
+        "fa": "بازآفرینی جادوگر اسرارآمیز قلعه متحرک، همان جوانی که روزی قلبش را به ستاره‌ای سپرد. «طلامو» تکه‌ای از جهان جادویی هاول را به مجموعه شخصی تو می‌آورد.",
+        "en": "A re-creation of the mysterious wizard of the moving castle, the young man who once entrusted his heart to a star. “Talamo” brings a piece of Howl’s magical world into your personal collection.",
+        "ar": "إعادة تصوّر لساحر القلعة المتحركة الغامض، الشاب الذي سلّم قلبه يومًا لنجمة. «طلامو» تنقل قطعة من عالم هاول السحري إلى مجموعتك الخاصة."
       },
       "technical": {
         "dimensions": {
@@ -2137,9 +2130,9 @@
           "ar": "مجسم هاول | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "فیگور هاول در ابعاد ۶ در ۶ سانتی‌متر؛ جفتی برای سوفی یا اثری مستقل روی قفسه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A Howl figure at 6 × 6 cm: a partner for Sophie or a standalone shelf piece. Price, details and request options at the RAVAND store.",
-          "ar": "مجسم هاول بمقاس ٦ × ٦ سم؛ رفيق لصوفي أو قطعة مستقلة على الرف. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "بازآفرینی جادوگر اسرارآمیز قلعه متحرک، همان جوانی که روزی قلبش را به ستاره‌ای سپرد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A re-creation of the mysterious wizard of the moving castle, the young man who once entrusted his heart… Price, details and request options at the RAVAND store.",
+          "ar": "إعادة تصوّر لساحر القلعة المتحركة الغامض، الشاب الذي سلّم قلبه يومًا لنجمة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -2159,8 +2152,8 @@
         ]
       },
       "categoryKeys": [
-        "figures",
-        "figures-and-decor"
+        "desk-decor",
+        "figures"
       ],
       "collection": "beyond",
       "partner": false,
@@ -2184,20 +2177,20 @@
         "ar": "ميدالية مفاتيح كالسيفر"
       },
       "category": {
-        "fa": "جاکلیدی",
-        "en": "Keychains",
-        "ar": "ميداليات مفاتيح"
+        "fa": "اکسسوری",
+        "en": "Accessories",
+        "ar": "إكسسوارات"
       },
-      "categoryKey": "keychains",
+      "categoryKey": "accessories",
       "summary": {
-        "fa": "جاکلیدی کالسیفر، شعلهٔ کوچک و پرجنب‌وجوش مجموعهٔ هاول برای کلید یا کیف.",
-        "en": "Calcifer keychain: the lively little flame from Howl’s world for keys or a bag.",
-        "ar": "ميدالية مفاتيح كالسيفر: اللهب الصغير النشيط من عالم هاول للمفاتيح أو الحقيبة."
+        "fa": "شعله کوچک، بداخلاق و دوست‌داشتنی قلعه متحرک هاول که تمام قلعه به نیروی او وابسته بود.",
+        "en": "The small, grumpy and lovable flame of Howl’s moving castle, on whose power the whole castle depended.",
+        "ar": "الشعلة الصغيرة الغاضبة والمحبوبة في قلعة هاول المتحركة، التي كانت القلعة كلها تعتمد على قوتها."
       },
       "description": {
-        "fa": "کالسیفر، شعلهٔ پرجنب‌وجوش دنیای قلعهٔ متحرک هاول، در این جاکلیدی ۵ در ۳ سانتی‌متری همراه روزانه می‌شود. حلقهٔ جاکلیدی آن را می‌توان به کلید، کیف یا زیپ متصل کرد؛ فرم و رنگ نسخهٔ عرضه‌شده در تصویر محصول مشخص است.",
-        "en": "Calcifer, the lively flame from Howl’s Moving Castle, becomes an everyday companion in this 5 × 3 cm keychain. Its ring can attach to keys, a bag or a zip, and the supplied form and colour are shown in the product photo.",
-        "ar": "يصبح كالسيفر، اللهب النشيط من عالم قلعة هاول المتحركة، رفيقًا يوميًا في هذه الميدالية بمقاس ٥ × ٣ سم. يمكن تعليق الحلقة بالمفاتيح أو الحقيبة أو السحّاب، ويظهر شكل النسخة ولونها في صورة المنتج."
+        "fa": "شعله کوچک، بداخلاق و دوست‌داشتنی قلعه متحرک هاول که تمام قلعه به نیروی او وابسته بود. کالسیفر این بار در قامت یک جاکلیدی همراهت می‌شود تا گوشه‌ای از جادوی قلعه را همیشه با خودت داشته باشی.",
+        "en": "The small, grumpy and lovable flame of Howl’s moving castle, on whose power the whole castle depended. This time Calcifer accompanies you as a keychain, so you always carry a corner of the castle’s magic with you.",
+        "ar": "الشعلة الصغيرة الغاضبة والمحبوبة في قلعة هاول المتحركة، التي كانت القلعة كلها تعتمد على قوتها. هذه المرة يرافقك كالسيفر كميدالية مفاتيح، لتحمل دائمًا معك جانبًا من سحر القلعة."
       },
       "technical": {
         "dimensions": {
@@ -2239,9 +2232,9 @@
           "ar": "ميدالية مفاتيح كالسيفر | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "جاکلیدی کالسیفر، شعلهٔ کوچک و پرجنب‌وجوش مجموعهٔ هاول برای کلید یا کیف. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Calcifer keychain: the lively little flame from Howl’s world for keys or a bag. Price, details and request options at the RAVAND store.",
-          "ar": "ميدالية مفاتيح كالسيفر: اللهب الصغير النشيط من عالم هاول للمفاتيح أو الحقيبة. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "شعله کوچک، بداخلاق و دوست‌داشتنی قلعه متحرک هاول که تمام قلعه به نیروی او وابسته بود. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "The small, grumpy and lovable flame of Howl’s moving castle, on whose power the whole castle depended. Price, details and request options at the RAVAND store.",
+          "ar": "الشعلة الصغيرة الغاضبة والمحبوبة في قلعة هاول المتحركة، التي كانت القلعة كلها تعتمد على قوتها. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -2261,6 +2254,7 @@
         ]
       },
       "categoryKeys": [
+        "accessories",
         "keychains"
       ],
       "collection": "beyond",
@@ -2285,20 +2279,20 @@
         "ar": "مجسم إيتاتشي"
       },
       "category": {
-        "fa": "فیگور",
-        "en": "Figures",
-        "ar": "مجسمات"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "figures",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "فیگور ایتاچی در ابعاد ۸ در ۵٫۵ سانتی‌متر؛ برای نمایش در قفسه و مجموعه‌های ناروتو.",
-        "en": "An Itachi figure at 8 × 5.5 cm for shelf display and Naruto collections.",
-        "ar": "مجسم إيتاتشي بمقاس ٨ × ٥٫٥ سم للعرض على الرف ومجموعات ناروتو."
+        "fa": "پشت نگاه آرام و چشمان سرخ ایتاچی، داستانی از انتخاب‌های دشوار، تنهایی و عشق برادرانه پنهان شده است.",
+        "en": "Behind Itachi’s calm gaze and red eyes lies a story of difficult choices, loneliness and brotherly love.",
+        "ar": "خلف نظرة إيتاتشي الهادئة وعينيه الحمراوين حكاية عن خيارات صعبة ووحدة وحب أخوي."
       },
       "description": {
-        "fa": "این اکشن‌فیگور، ایتاچی را با جزئیات لباس و حالت بدنی مشخص در قالب کلکسیونی بازنمایی می‌کند. ابعاد ثبت‌شده ۸ در ۵٫۵ سانتی‌متر است و تصاویر محصول جزئیات پرداخت و ژست نسخهٔ عرضه‌شده را نشان می‌دهند؛ اثر برای قفسه، میز یا ویترین مجموعه‌داران مناسب است.",
-        "en": "The figure renders Itachi in collectible form with defined costume details and posture. The recorded size is 8 × 5.5 cm, and the product photos show the finish and pose of the supplied version; it suits a shelf, desk or collector’s cabinet.",
-        "ar": "يعيد المجسم تمثيل إيتاتشي بشكل قابل للاقتناء مع تفاصيل واضحة للباس والوضعية. المقاس المسجّل ٨ × ٥٫٥ سم، وتُظهر صور المنتج التشطيب ووضعية النسخة المعروضة؛ ويناسب الرف أو المكتب أو خزانة المقتني."
+        "fa": "پشت نگاه آرام و چشمان سرخ ایتاچی، داستانی از انتخاب‌های دشوار، تنهایی و عشق برادرانه پنهان شده است. این فیگور یادگاری از یکی از شخصیت‌های پیچیده و فراموش‌نشدنی جهان ناروتوست.",
+        "en": "Behind Itachi’s calm gaze and red eyes lies a story of difficult choices, loneliness and brotherly love. This figure is a keepsake of one of the most complex and unforgettable characters of the Naruto world.",
+        "ar": "خلف نظرة إيتاتشي الهادئة وعينيه الحمراوين حكاية عن خيارات صعبة ووحدة وحب أخوي. هذا المجسم تذكار لإحدى أعقد شخصيات عالم ناروتو وأكثرها حضورًا."
       },
       "technical": {
         "dimensions": {
@@ -2340,9 +2334,9 @@
           "ar": "مجسم إيتاتشي | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "فیگور ایتاچی در ابعاد ۸ در ۵٫۵ سانتی‌متر؛ برای نمایش در قفسه و مجموعه‌های ناروتو. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "An Itachi figure at 8 × 5.5 cm for shelf display and Naruto collections. Price, details and request options at the RAVAND store.",
-          "ar": "مجسم إيتاتشي بمقاس ٨ × ٥٫٥ سم للعرض على الرف ومجموعات ناروتو. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "پشت نگاه آرام و چشمان سرخ ایتاچی، داستانی از انتخاب‌های دشوار، تنهایی و عشق برادرانه پنهان شده است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "Behind Itachi’s calm gaze and red eyes lies a story of difficult choices, loneliness and brotherly love. Price, details and request options at the RAVAND store.",
+          "ar": "خلف نظرة إيتاتشي الهادئة وعينيه الحمراوين حكاية عن خيارات صعبة ووحدة وحب أخوي. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -2362,8 +2356,8 @@
         ]
       },
       "categoryKeys": [
-        "figures",
-        "figures-and-decor"
+        "desk-decor",
+        "figures"
       ],
       "collection": "beyond",
       "partner": false,
@@ -2387,26 +2381,26 @@
         "ar": "مجسم ريك"
       },
       "category": {
-        "fa": "فیگور",
-        "en": "Figures",
-        "ar": "مجسمات"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "figures",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "فیگور ریک از Rick and Morty با ارتفاع ۹ سانتی‌متر؛ اثری طنزآمیز برای میز و قفسه.",
-        "en": "A Rick figure from Rick and Morty, 9 cm tall: a wry piece for a desk or shelf.",
-        "ar": "مجسم ريك من Rick and Morty بارتفاع ٩ سم؛ قطعة ساخرة للمكتب أو الرف."
+        "fa": "دانشمندی که برایش عبور از جهان‌های موازی به سادگی باز کردن یک در است.",
+        "en": "A scientist for whom crossing parallel worlds is as simple as opening a door.",
+        "ar": "عالم يعدّ عبور العوالم الموازية عنده بسيطًا كفتح باب."
       },
       "description": {
-        "fa": "ریک از مجموعهٔ Rick and Morty در این فیگور ۹ سانتی‌متری برای نمایش عرضه شده است. شخصیت‌پردازی متمایز کاراکتر در فرم و رنگ نسخهٔ عرضه‌شده دیده می‌شود و اثر برای هواداران سریال یا تکمیل مجموعهٔ فیگورهای فرهنگ عامه مناسب است.",
-        "en": "Rick from Rick and Morty is presented for display in this 9 cm figure. The character’s distinctive styling appears in the form and colour of the supplied version, making it suitable for fans of the series or a pop-culture figure collection.",
-        "ar": "يُعرض ريك من Rick and Morty للزينة في هذا المجسم البالغ ٩ سم. تظهر السمات المميزة للشخصية في شكل النسخة ولونها، مما يناسب محبي المسلسل أو استكمال مجموعة مجسمات الثقافة الشعبية."
+        "fa": "دانشمندی که برایش عبور از جهان‌های موازی به سادگی باز کردن یک در است. «نابغه سرگردان» با الهام از شخصیت ریک، کمی نبوغ، آشوب و طنز عجیب‌وغریب را به میزت اضافه می‌کند.",
+        "en": "A scientist for whom crossing parallel worlds is as simple as opening a door. “The Wandering Genius”, inspired by Rick, adds a little brilliance, chaos and strange humour to your desk.",
+        "ar": "عالم يعدّ عبور العوالم الموازية عنده بسيطًا كفتح باب. «العالم المتجول» مستوحى من ريك، يضيف إلى مكتبك قليلًا من العبقرية والفوضى والفكاهة الغريبة."
       },
       "technical": {
         "dimensions": {
-          "fa": "9سانتی متر",
-          "en": "9 cm",
-          "ar": "9 سم"
+          "fa": "9",
+          "en": "9",
+          "ar": "9"
         },
         "weight": {
           "fa": "",
@@ -2442,9 +2436,9 @@
           "ar": "مجسم ريك | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "فیگور ریک از Rick and Morty با ارتفاع ۹ سانتی‌متر؛ اثری طنزآمیز برای میز و قفسه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A Rick figure from Rick and Morty, 9 cm tall: a wry piece for a desk or shelf. Price, details and request options at the RAVAND store.",
-          "ar": "مجسم ريك من Rick and Morty بارتفاع ٩ سم؛ قطعة ساخرة للمكتب أو الرف. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "دانشمندی که برایش عبور از جهان‌های موازی به سادگی باز کردن یک در است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A scientist for whom crossing parallel worlds is as simple as opening a door. Price, details and request options at the RAVAND store.",
+          "ar": "عالم يعدّ عبور العوالم الموازية عنده بسيطًا كفتح باب. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -2464,8 +2458,8 @@
         ]
       },
       "categoryKeys": [
-        "figures",
-        "figures-and-decor"
+        "desk-decor",
+        "figures"
       ],
       "collection": "beyond",
       "partner": false,
@@ -2489,20 +2483,20 @@
         "ar": "مجسم القط الصياد"
       },
       "category": {
-        "fa": "فیگور",
-        "en": "Figures",
-        "ar": "مجسمات"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "figures",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "فیگور گربهٔ ماهیگیر؛ صحنه‌ای کوچک و بازیگوش که ابعاد آن هنوز نیازمند تأیید است.",
-        "en": "Fishing Cat figure: a small, playful scene whose dimensions still need confirmation.",
-        "ar": "مجسم القط الصياد: مشهد صغير ومرح لم تُؤكَّد أبعاده بعد."
+        "fa": "ساعت‌هاست با قلاب کوچکش نشسته و منتظر یک صید تازه است.",
+        "en": "For hours it has sat with its little hook, waiting for a fresh catch.",
+        "ar": "منذ ساعات يجلس بخطّافه الصغير منتظرًا صيدًا جديدًا."
       },
       "description": {
-        "fa": "فیگور گربهٔ ماهیگیر، گربه و ماهیگیری را در صحنه‌ای کوچک و بازیگوش کنار هم می‌آورد و برای نمایش روی میز یا قفسه در نظر گرفته شده است. ابعاد این محصول در دادهٔ فروشگاه ثبت نشده و با برچسب «نیازمند تأیید» نمایش داده می‌شود؛ فرم و رنگ نسخهٔ عرضه‌شده را تصویر محصول نشان می‌دهد.",
-        "en": "The Fishing Cat figure brings a cat and fishing together in a small, playful scene intended for a desk or shelf. Dimensions are not recorded in the store data and are shown as “needs confirmation”; the product photo shows the form and colour of the supplied version.",
-        "ar": "يجمع مجسم القط الصياد بين القطة والصيد في مشهد صغير ومرح مخصص للمكتب أو الرف. لم تُسجَّل الأبعاد في بيانات المتجر وتظهر بعبارة «يحتاج إلى تأكيد»؛ وتُظهر صورة المنتج شكل النسخة المعروضة ولونها."
+        "fa": "ساعت‌هاست با قلاب کوچکش نشسته و منتظر یک صید تازه است. «پیشی صبور» مهمانی کوچک برای لبه میز یا مانیتور توست که با آرامش تمام، مشغول مهم‌ترین کار روزانه‌اش یعنی ماهیگیری است.",
+        "en": "For hours it has sat with its little hook, waiting for a fresh catch. “The Patient Cat” is a small guest for the edge of your desk or monitor, calmly busy with the most important task of its day: fishing.",
+        "ar": "منذ ساعات يجلس بخطّافه الصغير منتظرًا صيدًا جديدًا. «القط الصبور» ضيف صغير على حافة مكتبك أو شاشتك، منهمك بهدوء في أهم مهمة يومه: الصيد."
       },
       "technical": {
         "dimensions": {
@@ -2544,9 +2538,9 @@
           "ar": "مجسم القط الصياد | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "فیگور گربهٔ ماهیگیر؛ صحنه‌ای کوچک و بازیگوش که ابعاد آن هنوز نیازمند تأیید است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Fishing Cat figure: a small, playful scene whose dimensions still need confirmation. Price, details and request options at the RAVAND store.",
-          "ar": "مجسم القط الصياد: مشهد صغير ومرح لم تُؤكَّد أبعاده بعد. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "ساعت‌هاست با قلاب کوچکش نشسته و منتظر یک صید تازه است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "For hours it has sat with its little hook, waiting for a fresh catch. Price, details and request options at the RAVAND store.",
+          "ar": "منذ ساعات يجلس بخطّافه الصغير منتظرًا صيدًا جديدًا. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -2566,8 +2560,8 @@
         ]
       },
       "categoryKeys": [
-        "figures",
-        "figures-and-decor"
+        "desk-decor",
+        "figures"
       ],
       "collection": "beyond",
       "partner": false,
@@ -2591,20 +2585,20 @@
         "ar": "مجسم باندا"
       },
       "category": {
-        "fa": "فیگور",
-        "en": "Figures",
-        "ar": "مجسمات"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "figures",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "فیگور پاندا در ابعاد ۵ در ۴ سانتی‌متر؛ فرمی آرام و آشنا برای میز یا قفسه.",
-        "en": "A panda figure at 5 × 4 cm: a calm, familiar form for a desk or shelf.",
-        "ar": "مجسم باندا بمقاس ٥ × ٤ سم؛ شكل هادئ ومألوف للمكتب أو الرف."
+        "fa": "پاندویی کوچک از دنیایی که در آن، عجله کردن هیچ معنایی ندارد.",
+        "en": "A little panda from a world where hurrying means nothing.",
+        "ar": "باندا صغير من عالم لا معنى فيه للعجلة."
       },
       "description": {
-        "fa": "فیگور پاندا بر فرم آرام و شناختهٔ این جانور تکیه دارد و در ابعاد ۵ در ۴ سانتی‌متر ارائه می‌شود. اندازهٔ کوچک آن برای قرار گرفتن روی میز، قفسه یا کنار گلدان مناسب است و می‌تواند هدیه‌ای ساده برای دوستداران حیوانات باشد. رنگ و جزئیات نسخهٔ عرضه‌شده در تصویر محصول مشخص است.",
-        "en": "The panda figure draws on the animal’s calm, familiar form and measures 5 × 4 cm. Its small size suits a desk, shelf or spot beside a plant, and it makes a simple gift for animal lovers. The supplied colour and details are shown in the product photo.",
-        "ar": "يعتمد مجسم الباندا على الشكل الهادئ والمألوف لهذا الحيوان ويأتي بمقاس ٥ × ٤ سم. يناسب حجمه الصغير المكتب أو الرف أو جوار نبتة، ويصلح هدية بسيطة لمحبي الحيوانات. تظهر ألوان النسخة المعروضة وتفاصيلها في صورة المنتج."
+        "fa": "پاندویی کوچک از دنیایی که در آن، عجله کردن هیچ معنایی ندارد. این فیگور سیاه‌وسفید با حال‌وهوای دوست‌داشتنی‌اش، مهمان آرام و بامزه میز کار یا قفسه کتاب‌هایت خواهد بود.",
+        "en": "A little panda from a world where hurrying means nothing. With its endearing black-and-white mood, this figure makes a calm and charming guest for your desk or bookshelf.",
+        "ar": "باندا صغير من عالم لا معنى فيه للعجلة. هذا المجسم الأسود والأبيض بأجوائه المحبوبة ضيف هادئ وطريف لمكتبك أو رف كتبك."
       },
       "technical": {
         "dimensions": {
@@ -2646,9 +2640,9 @@
           "ar": "مجسم باندا | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "فیگور پاندا در ابعاد ۵ در ۴ سانتی‌متر؛ فرمی آرام و آشنا برای میز یا قفسه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A panda figure at 5 × 4 cm: a calm, familiar form for a desk or shelf. Price, details and request options at the RAVAND store.",
-          "ar": "مجسم باندا بمقاس ٥ × ٤ سم؛ شكل هادئ ومألوف للمكتب أو الرف. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "پاندویی کوچک از دنیایی که در آن، عجله کردن هیچ معنایی ندارد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A little panda from a world where hurrying means nothing. Price, details and request options at the RAVAND store.",
+          "ar": "باندا صغير من عالم لا معنى فيه للعجلة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -2666,8 +2660,8 @@
         "flags": []
       },
       "categoryKeys": [
-        "figures",
-        "figures-and-decor"
+        "desk-decor",
+        "figures"
       ],
       "collection": "beyond",
       "partner": false,
@@ -2689,26 +2683,26 @@
         "ar": "زينة لوحة القيادة – ضفدع الفطر"
       },
       "category": {
-        "fa": "دکور خودرو",
-        "en": "Car Décor",
-        "ar": "زينة السيارات"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "car-decor",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "قورباغهٔ قارچی ۳ سانتی‌متری برای دکور داشبورد؛ ترکیبی بازیگوش برای فضای خودرو.",
-        "en": "A 3 cm mushroom frog for dashboard décor: a playful pairing for the car interior.",
-        "ar": "ضفدع الفطر بمقاس ٣ سم لزينة لوحة القيادة؛ تركيبة مرحة لمقصورة السيارة."
+        "fa": "ساکن کوچکی از جنگل‌های خیال که با کلاه قارچی‌اش آماده کشف دنیاست.",
+        "en": "A little dweller from imagined forests who, with his mushroom cap, is ready to explore the world.",
+        "ar": "ساكن صغير من غابات الخيال، بقبعته الفطرية مستعد لاستكشاف العالم."
       },
       "description": {
-        "fa": "قورباغهٔ قارچی با ترکیب دو فرم آشنا، قطعه‌ای بازیگوش برای دکور داشبورد می‌سازد و اندازهٔ ثبت‌شدهٔ آن ۳ سانتی‌متر است. این محصول صرفاً تزئینی است؛ محل قرارگیری باید سطحی امن و بدون مزاحمت برای دید راننده یا عملکرد خودرو باشد و شیوهٔ نصب باید پیش از استفاده تأیید شود.",
-        "en": "Combining two familiar forms, the mushroom frog is a playful dashboard decorative piece with a recorded size of 3 cm. It is decorative only; placement must be on a safe surface that does not obstruct the driver’s view or vehicle controls, and the mounting method should be confirmed before use.",
-        "ar": "يجمع ضفدع الفطر بين شكلين مألوفين ليشكّل قطعة مرحّة لزينة لوحة القيادة بمقاس مسجّل ٣ سم. المنتج للزينة فقط؛ يجب وضعه على سطح آمن لا يحجب رؤية السائق أو يعيق أدوات السيارة، ويُفضّل تأكيد طريقة التثبيت قبل الاستخدام."
+        "fa": "ساکن کوچکی از جنگل‌های خیال که با کلاه قارچی‌اش آماده کشف دنیاست. «قارغور» تصمیم گرفته این بار به‌جای برکه، روی داشبورد ماشین تو بنشیند و به تماشای جاده‌ها برود.",
+        "en": "A little dweller from imagined forests who, with his mushroom cap, is ready to explore the world. “Qarqour” has decided to sit on your car dashboard this time instead of a pond and watch the roads go by.",
+        "ar": "ساكن صغير من غابات الخيال، بقبعته الفطرية مستعد لاستكشاف العالم. قرّر «قارغور» هذه المرة أن يجلس على لوحة قيادة سيارتك بدلًا من البركة، ويتفرج على الطرق."
       },
       "technical": {
         "dimensions": {
-          "fa": "3سانتی متر",
-          "en": "3 cm",
-          "ar": "3 سم"
+          "fa": "3",
+          "en": "3",
+          "ar": "3"
         },
         "weight": {
           "fa": "",
@@ -2744,9 +2738,9 @@
           "ar": "زينة لوحة القيادة – ضفدع الفطر | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "قورباغهٔ قارچی ۳ سانتی‌متری برای دکور داشبورد؛ ترکیبی بازیگوش برای فضای خودرو. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A 3 cm mushroom frog for dashboard décor: a playful pairing for the car interior. Price, details and request options at the RAVAND store.",
-          "ar": "ضفدع الفطر بمقاس ٣ سم لزينة لوحة القيادة؛ تركيبة مرحة لمقصورة السيارة. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "ساکن کوچکی از جنگل‌های خیال که با کلاه قارچی‌اش آماده کشف دنیاست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A little dweller from imagined forests who, with his mushroom cap, is ready to explore the world. Price, details and request options at the RAVAND store.",
+          "ar": "ساكن صغير من غابات الخيال، بقبعته الفطرية مستعد لاستكشاف العالم. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -2764,6 +2758,7 @@
         "flags": []
       },
       "categoryKeys": [
+        "desk-decor",
         "car-decor"
       ],
       "collection": "beyond",
@@ -2786,20 +2781,20 @@
         "ar": "زينة لوحة القيادة – كلب مستلقٍ"
       },
       "category": {
-        "fa": "دکور خودرو",
-        "en": "Car Décor",
-        "ar": "زينة السيارات"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "car-decor",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "سگ لمیدهٔ داشبوردی با ابعاد ۲ در ۴ در ۵ سانتی‌متر؛ ژستی آرام برای دکور خودرو.",
-        "en": "A lying dog for the dashboard at 2 × 4 × 5 cm: a relaxed pose for car décor.",
-        "ar": "كلب مستلقٍ للوحة القيادة بمقاس ٢ × ٤ × ٥ سم؛ وضعية هادئة لزينة السيارة."
+        "fa": "لمبو برای امروز برنامه‌های زیادی داشت، اما ترجیح داد اول کمی استراحت کند!",
+        "en": "Lambo had many plans for today, but preferred to rest a little first!",
+        "ar": "كان لدى لمبو خطط كثيرة اليوم، لكنه فضّل أن يستريح قليلًا أولًا!"
       },
       "description": {
-        "fa": "سگ لمیده لحظه‌ای از آسودگی را به دکور داشبورد می‌آورد و در ابعاد ثبت‌شدهٔ ۲ در ۴ در ۵ سانتی‌متر ارائه می‌شود. فرم کوچک و ژست آرام آن برای قفسه یا میز نیز قابل استفاده است. این قطعه تزئینی است و نباید دید راننده یا عملکرد خودرو را مختل کند؛ تصویر محصول رنگ نسخهٔ عرضه‌شده را نشان می‌دهد.",
-        "en": "The lying dog brings a moment of rest to dashboard décor and measures 2 × 4 × 5 cm. Its small form and relaxed pose also suit a shelf or desk. The piece is decorative and must not obstruct the driver’s view or vehicle operation; the product photo shows the supplied colour.",
-        "ar": "يضيف الكلب المستلقي لحظة من الهدوء إلى زينة لوحة القيادة بمقاس مسجّل ٢ × ٤ × ٥ سم. يناسب شكله الصغير ووضعيته الهادئة الرف أو المكتب أيضًا. القطعة للزينة ولا يجوز أن تحجب رؤية السائق أو تعيق تشغيل السيارة؛ وتُظهر صورة المنتج لون النسخة المعروضة."
+        "fa": "لمبو برای امروز برنامه‌های زیادی داشت، اما ترجیح داد اول کمی استراحت کند! این سگ کوچک و آسوده‌خاطر، با همان حالت همیشگی‌اش روی داشبورد می‌نشیند و در تمام مسیر همراهت می‌شود.",
+        "en": "Lambo had many plans for today, but preferred to rest a little first! This small, easy-going dog sits on the dashboard in his usual pose and keeps you company along the whole road.",
+        "ar": "كان لدى لمبو خطط كثيرة اليوم، لكنه فضّل أن يستريح قليلًا أولًا! هذا الكلب الصغير المرتاح يجلس على لوحة القيادة على حالته المعتادة ويرافقك طوال الطريق."
       },
       "technical": {
         "dimensions": {
@@ -2841,9 +2836,9 @@
           "ar": "زينة لوحة القيادة – كلب مستلقٍ | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "سگ لمیدهٔ داشبوردی با ابعاد ۲ در ۴ در ۵ سانتی‌متر؛ ژستی آرام برای دکور خودرو. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A lying dog for the dashboard at 2 × 4 × 5 cm: a relaxed pose for car décor. Price, details and request options at the RAVAND store.",
-          "ar": "كلب مستلقٍ للوحة القيادة بمقاس ٢ × ٤ × ٥ سم؛ وضعية هادئة لزينة السيارة. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "لمبو برای امروز برنامه‌های زیادی داشت، اما ترجیح داد اول کمی استراحت کند! قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "Lambo had many plans for today, but preferred to rest a little first! Price, details and request options at the RAVAND store.",
+          "ar": "كان لدى لمبو خطط كثيرة اليوم، لكنه فضّل أن يستريح قليلًا أولًا! السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -2863,6 +2858,7 @@
         ]
       },
       "categoryKeys": [
+        "desk-decor",
         "car-decor"
       ],
       "collection": "beyond",
@@ -2893,20 +2889,20 @@
       },
       "categoryKey": "desk-decor",
       "summary": {
-        "fa": "اردک نگهدارندهٔ قاب عکس چنگیز؛ قاب ۱۲ در ۹٫۵ سانتی‌متری برای عکس شخصی روی میز.",
-        "en": "Chingis the photo-frame duck: a 12 × 9.5 cm frame for a personal photo on a desk.",
-        "ar": "بطة تشينغيز الحاملة لإطار الصور؛ إطار ١٢ × ٩٫٥ سم لصورة شخصية على المكتب."
+        "fa": "اردکی کنجکاو که از گوشه قاب سرک می‌کشد تا ببیند چه خاطره‌ای را برای نگهداری انتخاب کرده‌ای.",
+        "en": "A curious duck peeking from the corner of the frame to see which memory you have chosen to keep.",
+        "ar": "بطة فضولية تطل من زاوية الإطار لترى أي ذكرى اخترت أن تحتفظ بها."
       },
       "description": {
-        "fa": "چنگیز اردکی است که قاب عکس را نگه می‌دارد و کاربرد و شخصیت را در یک شیء رومیزی جمع می‌کند. ابعاد قاب ۱۲ در ۹٫۵ سانتی‌متر ثبت شده است؛ قاب می‌تواند عکس شخصی را کنار این کاراکتر نگه دارد. جنس و شیوهٔ ساخت پایه و اتصال قاب نیازمند تأیید است و سازگاری اندازهٔ عکس با قاب پیش از سفارش بررسی می‌شود.",
-        "en": "Chingis is a duck holding a photo frame, combining function and character in one desk object. The frame is recorded at 12 × 9.5 cm and can hold a personal photo beside the figure. Material and construction of the base and frame joint need confirmation, and photo compatibility with the frame should be checked before ordering.",
-        "ar": "تشينغيز بطة تحمل إطار صورة، وتجمع بين الوظيفة والشخصية في قطعة مكتبية واحدة. أبعاد الإطار المسجّلة ١٢ × ٩٫٥ سم ويمكنه حمل صورة شخصية إلى جانب الشخصية. تحتاج مادة القاعدة وطريقة تثبيت الإطار إلى تأكيد، ويُفضّل مراجعة توافق حجم الصورة قبل الطلب."
+        "fa": "اردکی کنجکاو که از گوشه قاب سرک می‌کشد تا ببیند چه خاطره‌ای را برای نگهداری انتخاب کرده‌ای. «دالی» با طراحی فانتزی خود، لحظه‌های دوست‌داشتنی زندگی را در آغوش می‌گیرد.",
+        "en": "A curious duck peeking from the corner of the frame to see which memory you have chosen to keep. With its whimsical design, “Dali” embraces the cherished moments of life.",
+        "ar": "بطة فضولية تطل من زاوية الإطار لترى أي ذكرى اخترت أن تحتفظ بها. بتصميمها الخيالي، «دالي» تحتضن لحظات الحياة المحبوبة."
       },
       "technical": {
         "dimensions": {
-          "fa": "ابعاد قاب: 12*9.5",
-          "en": "Frame dimensions: 12*9.5",
-          "ar": "أبعاد الإطار: 12*9.5"
+          "fa": "ابعاد قاب:12 *9.5",
+          "en": "ابعاد قاب:12 *9.5",
+          "ar": "ابعاد قاب:12 *9.5"
         },
         "weight": {
           "fa": "",
@@ -2942,9 +2938,9 @@
           "ar": "بطة تشينغيز الحاملة لإطار الصور | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "اردک نگهدارندهٔ قاب عکس چنگیز؛ قاب ۱۲ در ۹٫۵ سانتی‌متری برای عکس شخصی روی میز. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Chingis the photo-frame duck: a 12 × 9.5 cm frame for a personal photo on a desk. Price, details and request options at the RAVAND store.",
-          "ar": "بطة تشينغيز الحاملة لإطار الصور؛ إطار ١٢ × ٩٫٥ سم لصورة شخصية على المكتب. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "اردکی کنجکاو که از گوشه قاب سرک می‌کشد تا ببیند چه خاطره‌ای را برای نگهداری انتخاب کرده‌ای. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A curious duck peeking from the corner of the frame to see which memory you have chosen to keep. Price, details and request options at the RAVAND store.",
+          "ar": "بطة فضولية تطل من زاوية الإطار لترى أي ذكرى اخترت أن تحتفظ بها. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -2962,8 +2958,7 @@
         "flags": []
       },
       "categoryKeys": [
-        "desk-decor",
-        "figures-and-decor"
+        "desk-decor"
       ],
       "collection": "beyond",
       "partner": false,
@@ -2985,26 +2980,26 @@
         "ar": "مجموعة بطات للزينة المنزلية والمكتبية"
       },
       "category": {
-        "fa": "دکور رومیزی",
-        "en": "Desk Décor",
-        "ar": "ديكور مكتبي"
+        "fa": "فیگور",
+        "en": "Figures",
+        "ar": "مجسمات"
       },
-      "categoryKey": "desk-decor",
+      "categoryKey": "figures",
       "summary": {
-        "fa": "مجموعه اردک‌های دکوراتیو رومیزی در اندازه‌های ۳ تا ۴ سانتی‌متر؛ تعداد و ترکیب نهایی نیازمند تأیید.",
-        "en": "A set of decorative desk ducks sized 3–4 cm; final count and assortment need confirmation.",
-        "ar": "مجموعة بطات زينة مكتبية بمقاسات ٣–٤ سم؛ العدد والتشكيلة النهائية يحتاجان إلى تأكيد."
+        "fa": "گروهی از اردک‌های کوچک و بازیگوش که از برکه راه افتاده‌اند و حالا به خانه تو رسیده‌اند.",
+        "en": "A group of small, playful ducks that have left the pond and arrived at your home.",
+        "ar": "مجموعة من البط الصغير المرح الذي غادر البركة ووصل إلى بيتك."
       },
       "description": {
-        "fa": "این مجموعه از اردک‌های کوچک دکوراتیو برای چیدمان روی میز، قفسه یا خانه در نظر گرفته شده و اندازه‌های ثبت‌شدهٔ ۳ تا ۴ سانتی‌متر به ایجاد ترکیبی لایه‌دار کمک می‌کند. تعداد دقیق قطعات و تنوع طرح‌ها در دادهٔ فروشگاه ثبت نشده است و باید پیش از سفارش با روند تأیید شود؛ تصاویر محصول نمونه‌هایی از فرم و رنگ‌ها را نشان می‌دهند.",
-        "en": "This collection of small decorative ducks is intended for arranging on a desk, shelf or around the home, and the recorded 3–4 cm sizes help create a layered grouping. The exact number of pieces and mix of designs are not recorded in the store data and must be confirmed with RAVAND before ordering; the product images show examples of forms and colours.",
-        "ar": "صُمّمت هذه المجموعة من البطات الصغيرة للزينة على المكتب أو الرف أو في المنزل، وتساعد المقاسات المسجّلة ٣–٤ سم على تكوين ترتيب متدرّج. لم يُسجَّل العدد الدقيق للقطع وتنوّع التصاميم في بيانات المتجر، ويجب تأكيدهما مع روند قبل الطلب؛ وتُظهر صور المنتج أمثلة على الأشكال والألوان."
+        "fa": "گروهی از اردک‌های کوچک و بازیگوش که از برکه راه افتاده‌اند و حالا به خانه تو رسیده‌اند. «رفقای برکه» را هرطور که دوست داری کنار هم بچین و هر بار داستان تازه‌ای برایشان بساز.",
+        "en": "A group of small, playful ducks that have left the pond and arrived at your home. Arrange the “Pond Friends” together however you like and give them a new story each time.",
+        "ar": "مجموعة من البط الصغير المرح الذي غادر البركة ووصل إلى بيتك. رتّب «رفقاء البركة» معًا كما تشاء، واصنع لهم في كل مرة حكاية جديدة."
       },
       "technical": {
         "dimensions": {
-          "fa": "3-4سانتی متر",
-          "en": "3-4 cm",
-          "ar": "3-4 سم"
+          "fa": "3-4",
+          "en": "3-4",
+          "ar": "3-4"
         },
         "weight": {
           "fa": "",
@@ -3040,9 +3035,9 @@
           "ar": "مجموعة بطات للزينة المنزلية والمكتبية | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "مجموعه اردک‌های دکوراتیو رومیزی در اندازه‌های ۳ تا ۴ سانتی‌متر؛ تعداد و ترکیب نهایی نیازمند تأیید. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A set of decorative desk ducks sized 3–4 cm; final count and assortment need confirmation. Price, details and request options at the RAVAND store.",
-          "ar": "مجموعة بطات زينة مكتبية بمقاسات ٣–٤ سم؛ العدد والتشكيلة النهائية يحتاجان إلى تأكيد. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "گروهی از اردک‌های کوچک و بازیگوش که از برکه راه افتاده‌اند و حالا به خانه تو رسیده‌اند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A group of small, playful ducks that have left the pond and arrived at your home. Price, details and request options at the RAVAND store.",
+          "ar": "مجموعة من البط الصغير المرح الذي غادر البركة ووصل إلى بيتك. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -3062,8 +3057,8 @@
         ]
       },
       "categoryKeys": [
-        "desk-decor",
-        "figures-and-decor"
+        "figures",
+        "desk-decor"
       ],
       "collection": "beyond",
       "partner": false,
@@ -3093,20 +3088,20 @@
       },
       "categoryKey": "car-decor",
       "summary": {
-        "fa": "خرگوش ۵ سانتی‌متری داشبورد؛ فرمی آشنا و کوچک برای فضای خودرو یا قفسه.",
-        "en": "A 5 cm dashboard bunny: a familiar small form for a car interior or shelf.",
-        "ar": "أرنب للوحة القيادة بمقاس ٥ سم؛ شكل مألوف وصغير لمقصورة السيارة أو الرف."
+        "fa": "خرگوش کوچکی که عاشق جاده‌ها و کشف مسیرهای تازه است.",
+        "en": "A little rabbit in love with roads and new routes.",
+        "ar": "أرنب صغير مغرم بالطرق واكتشاف مسارات جديدة."
       },
       "description": {
-        "fa": "خرگوش داشبوردی یک فرم آشنا و دوست‌داشتنی را به فضای خودرو می‌آورد و اندازهٔ ثبت‌شدهٔ آن ۵ سانتی‌متر است. محصول تزئینی است و باید دور از محدودهٔ دید راننده و کیسهٔ هوا قرار گیرد؛ رنگ و جزئیات نسخهٔ عرضه‌شده در تصویر محصول دیده می‌شود.",
-        "en": "The dashboard bunny brings a familiar, friendly form into the car and has a recorded size of 5 cm. It is decorative and should be placed away from the driver’s sightline and airbag area; the product photo shows the supplied colour and details.",
-        "ar": "يضيف أرنب لوحة القيادة شكلًا مألوفًا ومحببًا إلى مقصورة السيارة بمقاس مسجّل ٥ سم. المنتج للزينة ويجب وضعه بعيدًا عن مجال رؤية السائق ومنطقة الوسادة الهوائية؛ وتُظهر صورة المنتج لون النسخة المعروضة وتفاصيلها."
+        "fa": "خرگوش کوچکی که عاشق جاده‌ها و کشف مسیرهای تازه است. «بانی‌رو» روی داشبورد ماشین، با گوش‌های بلندش منتظر شروع ماجراجویی بعدی‌ست.",
+        "en": "A little rabbit in love with roads and new routes. On the car dashboard, “Bunny-Row” waits with long ears for the next adventure to begin.",
+        "ar": "أرنب صغير مغرم بالطرق واكتشاف مسارات جديدة. على لوحة قيادة السيارة، ينتظر «باني رو» بأذنيه الطويلتين بدء المغامرة التالية."
       },
       "technical": {
         "dimensions": {
-          "fa": "5سانتی متر",
-          "en": "5 cm",
-          "ar": "5 سم"
+          "fa": "5",
+          "en": "5",
+          "ar": "5"
         },
         "weight": {
           "fa": "",
@@ -3142,9 +3137,9 @@
           "ar": "أرنب للوحة القيادة | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "خرگوش ۵ سانتی‌متری داشبورد؛ فرمی آشنا و کوچک برای فضای خودرو یا قفسه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A 5 cm dashboard bunny: a familiar small form for a car interior or shelf. Price, details and request options at the RAVAND store.",
-          "ar": "أرنب للوحة القيادة بمقاس ٥ سم؛ شكل مألوف وصغير لمقصورة السيارة أو الرف. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "خرگوش کوچکی که عاشق جاده‌ها و کشف مسیرهای تازه است. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A little rabbit in love with roads and new routes. Price, details and request options at the RAVAND store.",
+          "ar": "أرنب صغير مغرم بالطرق واكتشاف مسارات جديدة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -3184,26 +3179,26 @@
         "ar": "قرن شيطاني من الحجر الصناعي"
       },
       "category": {
-        "fa": "دکور سنگ مصنوعی",
-        "en": "Artificial-Stone Décor",
-        "ar": "ديكور من الحجر الصناعي"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "artificial-stone-decor",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "قطعهٔ دکوراتیو شاخ با عنوان سنگ مصنوعی و ابعاد ۱٫۵ سانتی‌متر؛ کاربرد و محل نصب نیازمند تأیید.",
-        "en": "A 1.5 cm horn decorative piece titled artificial stone; its use and mounting location need confirmation.",
-        "ar": "قطعة زينة بشكل قرن بعنوان حجر صناعي وبمقاس ١٫٥ سم؛ الاستخدام ومكان التثبيت يحتاجان إلى تأكيد."
+        "fa": "اثری کوچک با الهام از فانتزی تاریک و شخصیت‌های سرکش جهان‌های خیالی.",
+        "en": "A small piece inspired by dark fantasy and the rebellious characters of imagined worlds.",
+        "ar": "عمل صغير مستوحى من الفانتازيا المظلمة وشخصيات العوالم الخيالية المتمردة."
       },
       "description": {
-        "fa": "این قطعهٔ کوچک با فرم شاخ برای دکور ارائه شده و ابعاد ثبت‌شدهٔ آن ۱٫۵ سانتی‌متر است. تصاویر محصول آن را در فضای خودرو نشان می‌دهند، در حالی که دسته‌بندی ثبت‌شده «دکور سنگ مصنوعی» است؛ بنابراین کاربرد دقیق، سازگاری و شیوهٔ نصب باید پیش از سفارش با روند تأیید شود. عنوان محصول جنس سنگ مصنوعی را ذکر می‌کند، اما ترکیب و روش ساخت آن نیازمند تأیید است.",
-        "en": "This small horn-form piece is offered for décor and has a recorded size of 1.5 cm. The product images show it inside a car, while the recorded category is artificial-stone décor; its exact use, compatibility and mounting method should therefore be confirmed with RAVAND before ordering. The title names artificial stone, but composition and production method need confirmation.",
-        "ar": "تُقدَّم هذه القطعة الصغيرة بشكل قرن للزينة بمقاس مسجّل ١٫٥ سم. تُظهر صور المنتج وجودها داخل السيارة بينما الفئة المسجّلة هي ديكور الحجر الصناعي؛ لذلك يجب تأكيد الاستخدام الدقيق والتوافق وطريقة التثبيت مع روند قبل الطلب. يشير العنوان إلى الحجر الصناعي، لكن التركيب وطريقة التصنيع يحتاجان إلى تأكيد."
+        "fa": "اثری کوچک با الهام از فانتزی تاریک و شخصیت‌های سرکش جهان‌های خیالی. «ابلیس» با فرم شاخ‌مانند و جنس سنگ مصنوعی، جزئیاتی جسورانه به مجموعه آثار فانتزی شما اضافه می‌کند.",
+        "en": "A small piece inspired by dark fantasy and the rebellious characters of imagined worlds. With its horn-like form and artificial-stone material, “Iblis” adds a bold detail to your fantasy collection.",
+        "ar": "عمل صغير مستوحى من الفانتازيا المظلمة وشخصيات العوالم الخيالية المتمردة. «إبليس» بشكله القرني ومادة الحجر الصناعي، يضيف تفصيلًا جسورًا إلى مجموعتك الفانتازية."
       },
       "technical": {
         "dimensions": {
-          "fa": "1.5سانتی متر",
-          "en": "1.5 cm",
-          "ar": "1.5 سم"
+          "fa": "1.5",
+          "en": "1.5",
+          "ar": "1.5"
         },
         "weight": {
           "fa": "",
@@ -3234,14 +3229,14 @@
       },
       "seo": {
         "title": {
-          "fa": "شاخ شیطانی سنگ مصنوعی | سکوت | فروشگاه روند",
-          "en": "Demonic Horn Sculpture | Silence Collection | RAVAND Store",
-          "ar": "قرن شيطاني من الحجر الصناعي | الصمت | متجر روند"
+          "fa": "شاخ شیطانی سنگ مصنوعی | آن‌سو | فروشگاه روند",
+          "en": "Demonic Horn Sculpture | Beyond Collection | RAVAND Store",
+          "ar": "قرن شيطاني من الحجر الصناعي | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "قطعهٔ دکوراتیو شاخ با عنوان سنگ مصنوعی و ابعاد ۱٫۵ سانتی‌متر؛ کاربرد و محل نصب نیازمند تأیید. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A 1.5 cm horn decorative piece titled artificial stone; its use and mounting location need… Price, details and request options at the RAVAND store.",
-          "ar": "قطعة زينة بشكل قرن بعنوان حجر صناعي وبمقاس ١٫٥ سم؛ الاستخدام ومكان التثبيت يحتاجان إلى تأكيد. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "اثری کوچک با الهام از فانتزی تاریک و شخصیت‌های سرکش جهان‌های خیالی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A small piece inspired by dark fantasy and the rebellious characters of imagined worlds. Price, details and request options at the RAVAND store.",
+          "ar": "عمل صغير مستوحى من الفانتازيا المظلمة وشخصيات العوالم الخيالية المتمردة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -3263,6 +3258,7 @@
         ]
       },
       "categoryKeys": [
+        "desk-decor",
         "artificial-stone-decor"
       ],
       "collection": "beyond",
@@ -3295,20 +3291,20 @@
       },
       "categoryKey": "figures-and-decor",
       "summary": {
-        "fa": "فیگور کلاه گروه‌بندی هری پاتر با ارتفاع ۴ سانتی‌متر؛ یادآور لحظهٔ انتخاب گروه.",
-        "en": "A Harry Potter Sorting Hat figure, 4 cm tall, recalling the moment of house selection.",
-        "ar": "مجسم قبعة التصنيف من هاري بوتر بارتفاع ٤ سم؛ يستحضر لحظة اختيار المنزل."
+        "fa": "کلاهی که انتخابش می‌توانست مسیر زندگی هر جادوگر جوانی را تغییر دهد.",
+        "en": "The hat whose choice could change the course of every young wizard’s life.",
+        "ar": "القبعة التي كان اختيارها قادرًا على تغيير مسار حياة كل ساحر شاب."
       },
       "description": {
-        "fa": "کلاه گروه‌بندی یکی از نمادهای آشنای دنیای جادوگری است و این فیگور ۴ سانتی‌متری آن را برای قفسه، میز یا ویترین بازمی‌آورد. فرم و پرداخت نسخهٔ عرضه‌شده در تصاویر محصول دیده می‌شود؛ اثر برای طرفداران داستان و مجموعه‌داران مناسب است.",
-        "en": "The Sorting Hat is a familiar symbol of the wizarding world, and this 4 cm figure brings it to a shelf, desk or cabinet. The form and finish of the supplied version appear in the product photos; it suits fans of the story and collectors.",
-        "ar": "قبعة التصنيف من الرموز المألوفة في عالم السحر، ويعيدها هذا المجسم البالغ ٤ سم إلى الرف أو المكتب أو خزانة العرض. يظهر شكل النسخة المعروضة وتشطيبها في صور المنتج؛ ويناسب محبي القصة وهواة الاقتناء."
+        "fa": "کلاهی که انتخابش می‌توانست مسیر زندگی هر جادوگر جوانی را تغییر دهد. این فیگور کوچک، خاطره اولین شب ورود به هاگوارتز و انتظار برای شنیدن نام یکی از چهار گروه را زنده می‌کند.",
+        "en": "The hat whose choice could change the course of every young wizard’s life. This small figure brings back the memory of the first night at Hogwarts and the wait to hear the name of one of the four houses.",
+        "ar": "القبعة التي كان اختيارها قادرًا على تغيير مسار حياة كل ساحر شاب. هذا المجسم الصغير يحيي ذكرى الليلة الأولى في هوغوورتس والانتظار لسماع اسم أحد البيوت الأربعة."
       },
       "technical": {
         "dimensions": {
-          "fa": "4سانتی متر",
-          "en": "4 cm",
-          "ar": "4 سم"
+          "fa": "4",
+          "en": "4",
+          "ar": "4"
         },
         "weight": {
           "fa": "",
@@ -3344,9 +3340,9 @@
           "ar": "قبعة التصنيف من هاري بوتر | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "فیگور کلاه گروه‌بندی هری پاتر با ارتفاع ۴ سانتی‌متر؛ یادآور لحظهٔ انتخاب گروه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A Harry Potter Sorting Hat figure, 4 cm tall, recalling the moment of house selection. Price, details and request options at the RAVAND store.",
-          "ar": "مجسم قبعة التصنيف من هاري بوتر بارتفاع ٤ سم؛ يستحضر لحظة اختيار المنزل. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "کلاهی که انتخابش می‌توانست مسیر زندگی هر جادوگر جوانی را تغییر دهد. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "The hat whose choice could change the course of every young wizard’s life. Price, details and request options at the RAVAND store.",
+          "ar": "القبعة التي كان اختيارها قادرًا على تغيير مسار حياة كل ساحر شاب. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -3366,8 +3362,7 @@
         ]
       },
       "categoryKeys": [
-        "figures-and-decor",
-        "figures"
+        "figures-and-decor"
       ],
       "collection": "beyond",
       "partner": false,
@@ -3391,20 +3386,20 @@
         "ar": "حامل هاتف بأجنحة ملائكية"
       },
       "category": {
-        "fa": "هولدر موبایل",
-        "en": "Phone Stands",
-        "ar": "حوامل الهواتف"
+        "fa": "اکسسوری",
+        "en": "Accessories",
+        "ar": "إكسسوارات"
       },
-      "categoryKey": "phone-stands",
+      "categoryKey": "accessories",
       "summary": {
-        "fa": "هولدر موبایل بال فرشته در ابعاد ۹ در ۸ سانتی‌متر؛ تکیه‌گاهی نمادین برای میز و کنار تخت.",
-        "en": "An angel-wings phone holder at 9 × 8 cm: a symbolic stand for desk or bedside.",
-        "ar": "حامل هاتف بأجنحة ملائكية بمقاس ٩ × ٨ سم؛ مسند رمزي للمكتب أو جانب السرير."
+        "fa": "یک جفت بال ظریف که پشت تلفن همراهت جای می‌گیرند.",
+        "en": "A pair of delicate wings that rest behind your phone.",
+        "ar": "زوج من الأجنحة الرقيقة يقف خلف هاتفك."
       },
       "description": {
-        "fa": "بال‌های فرشته در این محصول تکیه‌گاه موبایل را به عنصری دکوراتیو تبدیل می‌کنند. ابعاد ثبت‌شده ۹ در ۸ سانتی‌متر است و اثر دو نقش نگهداری گوشی و افزودن فرمی نمادین به میز یا کنار تخت را کنار هم می‌گذارد. سازگاری با اندازه و ضخامت گوشی و زاویهٔ قرارگیری باید پیش از سفارش بر اساس نمونه بررسی شود.",
-        "en": "Angel wings turn this phone holder into a decorative object. The recorded size is 9 × 8 cm, and the piece combines holding a phone with adding a symbolic form to a desk or bedside. Compatibility with phone size and thickness, and the viewing angle, should be checked against the sample before ordering.",
-        "ar": "تحوّل أجنحة الملاك حامل الهاتف إلى عنصر زخرفي. المقاس المسجّل ٩ × ٨ سم، وتجمع القطعة بين حمل الهاتف وإضافة شكل رمزي إلى المكتب أو جانب السرير. يجب مراجعة توافق حجم الهاتف وسماكته وزاوية العرض مع العيّنة قبل الطلب."
+        "fa": "یک جفت بال ظریف که پشت تلفن همراهت جای می‌گیرند. «سپیدبال» با الهام از فرم پرهای فرشته، کاربرد روزمره یک هولدر را با لطافت یک اثر تزئینی همراه می‌کند.",
+        "en": "A pair of delicate wings that rest behind your phone. Inspired by the form of angel feathers, “White Wing” combines the everyday use of a holder with the softness of a decorative piece.",
+        "ar": "زوج من الأجنحة الرقيقة يقف خلف هاتفك. «سبيد بال» مستوحى من شكل ريش الملائكة، يجمع بين الاستخدام اليومي للحامل ونعومة العمل الزخرفي."
       },
       "technical": {
         "dimensions": {
@@ -3446,9 +3441,9 @@
           "ar": "حامل هاتف بأجنحة ملائكية | الصمت | متجر روند"
         },
         "description": {
-          "fa": "هولدر موبایل بال فرشته در ابعاد ۹ در ۸ سانتی‌متر؛ تکیه‌گاهی نمادین برای میز و کنار تخت. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "An angel-wings phone holder at 9 × 8 cm: a symbolic stand for desk or bedside. Price, details and request options at the RAVAND store.",
-          "ar": "حامل هاتف بأجنحة ملائكية بمقاس ٩ × ٨ سم؛ مسند رمزي للمكتب أو جانب السرير. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "یک جفت بال ظریف که پشت تلفن همراهت جای می‌گیرند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A pair of delicate wings that rest behind your phone. Price, details and request options at the RAVAND store.",
+          "ar": "زوج من الأجنحة الرقيقة يقف خلف هاتفك. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -3466,6 +3461,7 @@
         "flags": []
       },
       "categoryKeys": [
+        "accessories",
         "phone-stands"
       ],
       "collection": "silence",
@@ -3494,14 +3490,14 @@
       },
       "categoryKey": "phone-stands",
       "summary": {
-        "fa": "استند موبایل چرخنده برای تنظیم جهت دید؛ ابعاد و دامنهٔ چرخش نیازمند تأیید پیش از سفارش.",
-        "en": "A rotating phone stand for adjusting the viewing direction; dimensions and rotation range need confirmation before ordering.",
-        "ar": "حامل هاتف دوّار لضبط اتجاه المشاهدة؛ الأبعاد ومدى الدوران يحتاجان إلى تأكيد قبل الطلب."
+        "fa": "برای لحظه‌هایی که به زاویه دید متفاوتی نیاز داری.",
+        "en": "For moments when you need a different viewing angle.",
+        "ar": "للحظات التي تحتاج فيها إلى زاوية رؤية مختلفة."
       },
       "description": {
-        "fa": "این استند چرخنده برای نگهداری موبایل و تغییر جهت دید طراحی شده و مجموعهٔ مدار را با یک شیء کاربردی روزمره تکمیل می‌کند. ابعاد محصول در دادهٔ فروشگاه ثبت نشده و با برچسب «نیازمند تأیید» نمایش داده می‌شود؛ همچنین سازگاری با اندازهٔ گوشی و دامنهٔ چرخش باید پیش از ثبت درخواست بر اساس نمونهٔ محصول تأیید شود.",
-        "en": "This rotating stand is designed to hold a phone and adjust its viewing direction, adding an everyday functional object to the Orbit collection. Dimensions are not recorded in the store data and are shown as “needs confirmation”; phone compatibility and rotation range must also be confirmed against the product sample before ordering.",
-        "ar": "صُمّم هذا الحامل الدوّار لحمل الهاتف وتغيير اتجاه المشاهدة، ويضيف قطعة وظيفية يومية إلى مجموعة المدار. لم تُسجَّل أبعاد المنتج في بيانات المتجر وتظهر بعبارة «يحتاج إلى تأكيد»؛ كما يجب تأكيد توافق حجم الهاتف ومدى الدوران مع عيّنة المنتج قبل الطلب."
+        "fa": "برای لحظه‌هایی که به زاویه دید متفاوتی نیاز داری. «دوران» با قابلیت چرخش، امکان تغییر جهت تلفن همراه را هنگام تماشای ویدئو، تماس تصویری یا انجام کارهای روزمره فراهم می‌کند.",
+        "en": "For moments when you need a different viewing angle. With its rotating capability, “Douran” lets you change your phone’s orientation while watching video, on a video call or doing everyday tasks.",
+        "ar": "للحظات التي تحتاج فيها إلى زاوية رؤية مختلفة. «دوران» بقابليته على الدوران، يتيح تغيير اتجاه الهاتف أثناء مشاهدة الفيديو أو مكالمة مرئية أو الأعمال اليومية."
       },
       "technical": {
         "dimensions": {
@@ -3543,9 +3539,9 @@
           "ar": "حامل هاتف دوّار | المدار | متجر روند"
         },
         "description": {
-          "fa": "استند موبایل چرخنده برای تنظیم جهت دید؛ ابعاد و دامنهٔ چرخش نیازمند تأیید پیش از سفارش. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A rotating phone stand for adjusting the viewing direction; dimensions and rotation range need… Price, details and request options at the RAVAND store.",
-          "ar": "حامل هاتف دوّار لضبط اتجاه المشاهدة؛ الأبعاد ومدى الدوران يحتاجان إلى تأكيد قبل الطلب. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "برای لحظه‌هایی که به زاویه دید متفاوتی نیاز داری. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "For moments when you need a different viewing angle. Price, details and request options at the RAVAND store.",
+          "ar": "للحظات التي تحتاج فيها إلى زاوية رؤية مختلفة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -3589,20 +3585,20 @@
         "ar": "حامل نظارات بتصميم جمجمة"
       },
       "category": {
-        "fa": "نظم‌دهنده",
-        "en": "Organizers",
-        "ar": "منظمات"
+        "fa": "اکسسوری",
+        "en": "Accessories",
+        "ar": "إكسسوارات"
       },
-      "categoryKey": "organizers",
+      "categoryKey": "accessories",
       "summary": {
-        "fa": "جای عینکی طرح جمجمه در ابعاد ۱۲ در ۱۱ سانتی‌متر؛ محل مشخصی برای عینک روی میز.",
-        "en": "A skull eyeglasses holder at 12 × 11 cm: a defined place for glasses on a desk.",
-        "ar": "حامل نظارات بتصميم جمجمة بمقاس ١٢ × ١١ سم؛ مكان محدد للنظارة على المكتب."
+        "fa": "«فراسو» با فرم متفاوت جمجمه، جایی برای قرار گرفتن عینک فراهم می‌کند و با هر بار گذاشتن یک عینک تازه، شخصیت متفاوتی به خود می‌گیرد.",
+        "en": "With its distinctive skull form, “Beyond” provides a place for your glasses and takes on a different character each time a new pair is set down.",
+        "ar": "«فراسو» بتصميم الجمجمة المميز يوفر مكانًا للنظارات، ويكتسب شخصية مختلفة كلما وضعت نظارة جديدة عليه."
       },
       "description": {
-        "fa": "جمجمه در این محصول نقش نگهدارندهٔ عینک را دارد و جای مشخصی برای قرار دادن عینک روی میز، کنسول یا پاتختی فراهم می‌کند. ابعاد ثبت‌شده ۱۲ در ۱۱ سانتی‌متر است و سازگاری با انواع فریم و اندازهٔ عینک باید پیش از سفارش بررسی شود؛ تصاویر محصول فرم و رنگ نسخهٔ عرضه‌شده را نشان می‌دهند.",
-        "en": "The skull form serves as an eyeglasses holder, giving glasses a defined place on a desk, console or bedside table. The recorded size is 12 × 11 cm, and compatibility with different frame styles and sizes should be checked before ordering; the product photos show the supplied form and colour.",
-        "ar": "يؤدي شكل الجمجمة دور حامل النظارات، فيمنح النظارة مكانًا محددًا على المكتب أو الطاولة الجانبية أو طاولة السرير. المقاس المسجّل ١٢ × ١١ سم، ويُفضّل مراجعة توافقه مع أشكال وأحجام الإطارات قبل الطلب؛ وتُظهر صور المنتج شكل النسخة المعروضة ولونها."
+        "fa": "«فراسو» با فرم متفاوت جمجمه، جایی برای قرار گرفتن عینک فراهم می‌کند و با هر بار گذاشتن یک عینک تازه، شخصیت متفاوتی به خود می‌گیرد.",
+        "en": "With its distinctive skull form, “Beyond” provides a place for your glasses and takes on a different character each time a new pair is set down.",
+        "ar": "«فراسو» بتصميم الجمجمة المميز يوفر مكانًا للنظارات، ويكتسب شخصية مختلفة كلما وضعت نظارة جديدة عليه."
       },
       "technical": {
         "dimensions": {
@@ -3644,9 +3640,9 @@
           "ar": "حامل نظارات بتصميم جمجمة | الصمت | متجر روند"
         },
         "description": {
-          "fa": "جای عینکی طرح جمجمه در ابعاد ۱۲ در ۱۱ سانتی‌متر؛ محل مشخصی برای عینک روی میز. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A skull eyeglasses holder at 12 × 11 cm: a defined place for glasses on a desk. Price, details and request options at the RAVAND store.",
-          "ar": "حامل نظارات بتصميم جمجمة بمقاس ١٢ × ١١ سم؛ مكان محدد للنظارة على المكتب. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "«فراسو» با فرم متفاوت جمجمه، جایی برای قرار گرفتن عینک فراهم می‌کند و با هر بار گذاشتن یک عینک تازه، شخصیت متفاوتی… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "With its distinctive skull form, “Beyond” provides a place for your glasses and takes on a different ch… Price, details and request options at the RAVAND store.",
+          "ar": "«فراسو» بتصميم الجمجمة المميز يوفر مكانًا للنظارات، ويكتسب شخصية مختلفة كلما وضعت نظارة جديدة عليه. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -3664,6 +3660,7 @@
         "flags": []
       },
       "categoryKeys": [
+        "accessories",
         "organizers"
       ],
       "collection": "silence",
@@ -3686,26 +3683,26 @@
         "ar": "قاعدة أكواب بتصميم جمجمة"
       },
       "category": {
-        "fa": "لوازم میز",
-        "en": "Desk Accessories",
-        "ar": "مستلزمات المكتب"
+        "fa": "دکور رومیزی",
+        "en": "Desk Décor",
+        "ar": "ديكور مكتبي"
       },
-      "categoryKey": "desk-accessories",
+      "categoryKey": "desk-decor",
       "summary": {
-        "fa": "زیرلیوانی طرح جمجمه با قطر ۱۰ سانتی‌متر؛ محافظت از سطح میز با فرمی متفاوت.",
-        "en": "A skull coaster with a 10 cm diameter: protecting a tabletop with a distinctive form.",
-        "ar": "قاعدة أكواب بتصميم جمجمة بقطر ١٠ سم؛ لحماية سطح الطاولة بشكل مميز."
+        "fa": "زیرلیوانی‌ای با الهام از گذر زمان و ارزش لحظات زندگی.",
+        "en": "A coaster inspired by the passage of time and the value of life’s moments.",
+        "ar": "قاعدة أكواب مستوحاة من مرور الزمن وقيمة لحظات الحياة."
       },
       "description": {
-        "fa": "زیرلیوانی جمجمه کارکرد محافظت از سطح میز را با فرمی غیرمعمول همراه می‌کند و قطر ثبت‌شدهٔ آن ۱۰ سانتی‌متر است. این اندازه برای لیوان‌ها و فنجان‌های معمول مناسب است، اما تطابق با ظرف مورد استفاده و مقاومت حرارتی/ضدآب بودن سطح باید پیش از استفاده تأیید شود؛ تصویر محصول رنگ و بافت نسخهٔ عرضه‌شده را نشان می‌دهد.",
-        "en": "The skull coaster pairs tabletop protection with an unusual form, with a recorded diameter of 10 cm. That size suits common cups and mugs, but compatibility with the vessel in use and the surface’s heat or water resistance should be confirmed before use; the product photo shows the supplied colour and texture.",
-        "ar": "تجمع قاعدة الأكواب بتصميم الجمجمة بين حماية سطح الطاولة وشكل غير مألوف، بقطر مسجّل ١٠ سم. يناسب المقاس الأكواب الشائعة، لكن يجب تأكيد توافقه مع الإناء المستخدم ومقاومة السطح للحرارة أو الماء قبل الاستخدام؛ وتُظهر صورة المنتج لون النسخة المعروضة وملمسها."
+        "fa": "زیرلیوانی‌ای با الهام از گذر زمان و ارزش لحظات زندگی. «آخرین جرعه» کنار فنجان چای یا قهوه‌ات می‌نشیند تا یادآوری کند پیش از سرد شدن نوشیدنی، کمی از شتاب روز فاصله بگیری.",
+        "en": "A coaster inspired by the passage of time and the value of life’s moments. “The Last Sip” sits beside your cup of tea or coffee to remind you to step back from the day’s rush before the drink goes cold.",
+        "ar": "قاعدة أكواب مستوحاة من مرور الزمن وقيمة لحظات الحياة. «الجرعة الأخيرة» تجلس قرب فنجان شايك أو قهوتك لتذكّرك بأن تأخذ استراحة من عجلة اليوم قبل أن يبرد المشروب."
       },
       "technical": {
         "dimensions": {
-          "fa": "قطر 10 سانتی متر",
-          "en": "Diameter: 10 cm",
-          "ar": "القطر: 10 سم"
+          "fa": "قطر 10",
+          "en": "قطر 10",
+          "ar": "قطر 10"
         },
         "weight": {
           "fa": "",
@@ -3741,9 +3738,9 @@
           "ar": "قاعدة أكواب بتصميم جمجمة | الصمت | متجر روند"
         },
         "description": {
-          "fa": "زیرلیوانی طرح جمجمه با قطر ۱۰ سانتی‌متر؛ محافظت از سطح میز با فرمی متفاوت. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A skull coaster with a 10 cm diameter: protecting a tabletop with a distinctive form. Price, details and request options at the RAVAND store.",
-          "ar": "قاعدة أكواب بتصميم جمجمة بقطر ١٠ سم؛ لحماية سطح الطاولة بشكل مميز. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "زیرلیوانی‌ای با الهام از گذر زمان و ارزش لحظات زندگی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A coaster inspired by the passage of time and the value of life’s moments. Price, details and request options at the RAVAND store.",
+          "ar": "قاعدة أكواب مستوحاة من مرور الزمن وقيمة لحظات الحياة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -3761,8 +3758,7 @@
         "flags": []
       },
       "categoryKeys": [
-        "desk-accessories",
-        "organizers"
+        "desk-decor"
       ],
       "collection": "silence",
       "partner": false,
@@ -3790,14 +3786,14 @@
       },
       "categoryKey": "organizers",
       "summary": {
-        "fa": "آویز دیواری لباس با دو روش نصب چسبی و پیچی؛ برای نظم‌دادن به لباس و وسایل سبک.",
-        "en": "A wall-mounted coat hook with adhesive or screw mounting, for organising light garments and accessories.",
-        "ar": "علاقة ملابس جدارية بخيارَي التثبيت اللاصق أو المسامير؛ لتنظيم الملابس والأغراض الخفيفة."
+        "fa": "راهکاری جمع‌وجور برای نظم بخشیدن به فضای خانه یا محل کار.",
+        "en": "A compact solution for organizing your home or workplace.",
+        "ar": "حلّ مدمج لتنظيم مساحة المنزل أو مكان العمل."
       },
       "description": {
-        "fa": "این آویز دیواری با ابعاد ثبت‌شدهٔ ۲٫۵ در ۳ در ۶٫۵ سانتی‌متر برای نظم‌دادن به لباس و وسایل سبک طراحی شده و دو شیوهٔ نصب چسبی و پیچی دارد. انتخاب روش نصب و ظرفیت نگهداری باید با توجه به جنس و شرایط سطح دیوار و وزن وسیله انجام شود؛ برای اجسام سنگین یا سطوح ناپایدار، نصب پیچی و مشورت با نصاب بررسی شود.",
-        "en": "With a recorded size of 2.5 × 3 × 6.5 cm, this wall hook is intended for organising light garments and accessories and offers adhesive and screw mounting. The mounting choice and load capacity must match the wall surface and the weight of the item; for heavier items or uncertain surfaces, screw fixing and advice from an installer should be checked.",
-        "ar": "بمقاس مسجّل ٢٫٥ × ٣ × ٦٫٥ سم، صُمّمت علاقة الجدار لتنظيم الملابس والأغراض الخفيفة وتوفّر التثبيت اللاصق أو بالمسامير. يجب اختيار طريقة التثبيت وقدرة التحمل بما يتوافق مع سطح الجدار ووزن الغرض؛ وللأغراض الأثقل أو الأسطح غير المؤكدة يُفضّل التثبيت بالمسامير ومراجعة فني التركيب."
+        "fa": "راهکاری جمع‌وجور برای نظم بخشیدن به فضای خانه یا محل کار. «آویز» با امکان نصب چسبی و پیچی، از فضای دیوار برای نگهداری لباس‌ها و وسایل روزمره استفاده می‌کند.",
+        "en": "A compact solution for organizing your home or workplace. With both adhesive and screw mounting options, “The Hook” uses wall space to hold clothes and everyday items.",
+        "ar": "حلّ مدمج لتنظيم مساحة المنزل أو مكان العمل. «العلاقة» بإمكانية التركيب اللاصق أو بالمسامير، تستفيد من مساحة الجدار لحفظ الملابس والأغراض اليومية."
       },
       "technical": {
         "dimensions": {
@@ -3839,9 +3835,9 @@
           "ar": "علاقة ملابس جدارية لاصقة أو بمسامير | المدار | متجر روند"
         },
         "description": {
-          "fa": "آویز دیواری لباس با دو روش نصب چسبی و پیچی؛ برای نظم‌دادن به لباس و وسایل سبک. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A wall-mounted coat hook with adhesive or screw mounting, for organising light garments and… Price, details and request options at the RAVAND store.",
-          "ar": "علاقة ملابس جدارية بخيارَي التثبيت اللاصق أو المسامير؛ لتنظيم الملابس والأغراض الخفيفة. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "راهکاری جمع‌وجور برای نظم بخشیدن به فضای خانه یا محل کار. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A compact solution for organizing your home or workplace. Price, details and request options at the RAVAND store.",
+          "ar": "حلّ مدمج لتنظيم مساحة المنزل أو مكان العمل. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -3887,14 +3883,14 @@
       },
       "categoryKey": "audio-accessories",
       "summary": {
-        "fa": "کاور میکروفون Hollyland Lark M2 با ابعاد ۱۱ در ۵ در ۶ سانتی‌متر؛ برای نگهداری و حمل تجهیزات صوتی.",
-        "en": "A Hollyland Lark M2 microphone cover at 11 × 5 × 6 cm for storing and carrying audio gear.",
-        "ar": "غطاء ميكروفون Hollyland Lark M2 بمقاس ١١ × ٥ × ٦ سم لحفظ معدات الصوت وحملها."
+        "fa": "پوششی اختصاصی برای میکروفون Hollyland Lark M2 که امکان تغییر ظاهر تجهیزات ضبط صدا را فراهم می‌کند.",
+        "en": "A dedicated cover for the Hollyland Lark M2 microphone that lets you change the look of your recording gear.",
+        "ar": "غطاء مخصص لميكروفون Hollyland Lark M2 يتيح تغيير مظهر تجهيزات التسجيل الصوتي."
       },
       "description": {
-        "fa": "این کاور برای میکروفون Hollyland Lark M2 طراحی شده و ابعاد ثبت‌شدهٔ آن ۱۱ در ۵ در ۶ سانتی‌متر است. فرم جمع‌وجور آن به نگهداری و حمل روزمرهٔ تجهیزات صوتی کمک می‌کند؛ اما سازگاری دقیق با نسخه و اجزای ست خریدار باید پیش از سفارش بررسی شود. کاور یک محفظهٔ محافظ است و ادعای ضدآب، ضدضربه یا مقاومت خاصی برای آن مطرح نمی‌شود.",
-        "en": "This cover is designed for the Hollyland Lark M2 microphone, with a recorded size of 11 × 5 × 6 cm. Its compact form helps with everyday storage and transport of audio gear, but exact compatibility with the buyer’s kit version and components should be checked before ordering. It is a protective cover; no waterproof, shockproof or specific resistance claim is made.",
-        "ar": "صُمّم هذا الغطاء لميكروفون Hollyland Lark M2، والمقاس المسجّل ١١ × ٥ × ٦ سم. يساعد شكله المدمج في حفظ معدات الصوت وحملها يوميًا، لكن يجب مراجعة التوافق الدقيق مع نسخة الطقم ومكوناته قبل الطلب. الغطاء لحفظ الجهاز، ولا يحمل ادعاءً بمقاومة الماء أو الصدمات أو أي مقاومة محددة."
+        "fa": "پوششی اختصاصی برای میکروفون Hollyland Lark M2 که امکان تغییر ظاهر تجهیزات ضبط صدا را فراهم می‌کند. انتخابی برای تولیدکنندگان محتوا که به جزئیات بصری قاب تصویر خود اهمیت می‌دهند.",
+        "en": "A dedicated cover for the Hollyland Lark M2 microphone that lets you change the look of your recording gear. A choice for content creators who care about the visual details of their frame.",
+        "ar": "غطاء مخصص لميكروفون Hollyland Lark M2 يتيح تغيير مظهر تجهيزات التسجيل الصوتي. خيار لصنّاع المحتوى الذين يهتمون بالتفاصيل البصرية لإطارهم."
       },
       "technical": {
         "dimensions": {
@@ -3936,9 +3932,9 @@
           "ar": "غطاء ميكروفون Hollyland Lark M2 | المدار | متجر روند"
         },
         "description": {
-          "fa": "کاور میکروفون Hollyland Lark M2 با ابعاد ۱۱ در ۵ در ۶ سانتی‌متر؛ برای نگهداری و حمل تجهیزات صوتی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A Hollyland Lark M2 microphone cover at 11 × 5 × 6 cm for storing and carrying audio gear. Price, details and request options at the RAVAND store.",
-          "ar": "غطاء ميكروفون Hollyland Lark M2 بمقاس ١١ × ٥ × ٦ سم لحفظ معدات الصوت وحملها. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "پوششی اختصاصی برای میکروفون Hollyland Lark M2 که امکان تغییر ظاهر تجهیزات ضبط صدا را فراهم می‌کند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A dedicated cover for the Hollyland Lark M2 microphone that lets you change the look of your recording… Price, details and request options at the RAVAND store.",
+          "ar": "غطاء مخصص لميكروفون Hollyland Lark M2 يتيح تغيير مظهر تجهيزات التسجيل الصوتي. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -3988,20 +3984,20 @@
       },
       "categoryKey": "office-accessories",
       "summary": {
-        "fa": "تخته‌شاسی چندمنظوره با هولدر موبایل و خودکار؛ قیمت استعلامی و قابل سفارشی‌سازی.",
-        "en": "A multifunction clipboard with phone and pen holders, priced on request and available for customisation.",
-        "ar": "لوح كتابة متعدد الوظائف مع حاملَي هاتف وقلم؛ السعر عند الطلب وقابل للتخصيص."
+        "fa": "ترکیب تخته‌شاسی، نگهدارنده موبایل و جای خودکار در یک طراحی یکپارچه.",
+        "en": "A clipboard, phone holder and pen slot combined in one integrated design.",
+        "ar": "تجميع لوح الكتابة وحامل الهاتف ومكان القلم في تصميم واحد مدمج."
       },
       "description": {
-        "fa": "این تخته‌شاسی، نگهداری برگه را با محل قرارگیری موبایل و خودکار ترکیب می‌کند تا دسترسی روزانه روی میز کار ساده‌تر شود. ابعاد ثبت‌شده فقط برای هولدر برگه (۶٫۵ در ۵ سانتی‌متر) و هولدر خودکار (۶ در ۳ سانتی‌متر) است و ابعاد کلی محصول نیازمند تأیید است. قیمت به‌صورت استعلامی اعلام می‌شود و جزئیات سفارشی‌سازی پیش از ساخت نهایی می‌شود.",
-        "en": "The clipboard combines paper holding with places for a phone and a pen to simplify daily access on a desk. Only the paper holder (6.5 × 5 cm) and pen holder (6 × 3 cm) dimensions are recorded; overall dimensions need confirmation. Pricing is on request, and customisation details are finalised before production.",
-        "ar": "يجمع لوح الكتابة بين حفظ الأوراق ومكانين للهاتف والقلم لتسهيل الوصول اليومي على المكتب. الأبعاد المسجّلة تخصّ حامل الورق (٦٫٥ × ٥ سم) وحامل القلم (٦ × ٣ سم) فقط؛ أما الأبعاد الكلية فتحتاج إلى تأكيد. السعر عند الطلب، وتُحدَّد تفاصيل التخصيص قبل التصنيع."
+        "fa": "ترکیب تخته‌شاسی، نگهدارنده موبایل و جای خودکار در یک طراحی یکپارچه. این محصول ابزارهای موردنیاز برای یادداشت‌برداری، مطالعه و فعالیت‌های کاری را کنار یکدیگر و در دسترس قرار می‌دهد.",
+        "en": "A clipboard, phone holder and pen slot combined in one integrated design. It brings the tools needed for note-taking, study and work activities together and within reach.",
+        "ar": "تجميع لوح الكتابة وحامل الهاتف ومكان القلم في تصميم واحد مدمج. يضع الأدوات اللازمة للتدوين والدراسة والعمل جنبًا إلى جنب وفي متناول اليد."
       },
       "technical": {
         "dimensions": {
-          "fa": "هولدر برگه: 6.5*5 هولدر خودکار: 6*3",
-          "en": "Paper holder: 6.5*5; pen holder: 6*3",
-          "ar": "حامل الورق: 6.5*5؛ حامل القلم: 6*3"
+          "fa": "هولدر برگه:6.5 *5 هولدر خودکار: 6*3",
+          "en": "هولدر برگه:6.5 *5 هولدر خودکار: 6*3",
+          "ar": "هولدر برگه:6.5 *5 هولدر خودکار: 6*3"
         },
         "weight": {
           "fa": "",
@@ -4037,9 +4033,9 @@
           "ar": "لوح كتابة متعدد الوظائف حسب الطلب | المدار | متجر روند"
         },
         "description": {
-          "fa": "تخته‌شاسی چندمنظوره با هولدر موبایل و خودکار؛ قیمت استعلامی و قابل سفارشی‌سازی. استعلام قیمت و ثبت درخواست در فروشگاه روند.",
-          "en": "A multifunction clipboard with phone and pen holders, priced on request and available for… Price on request; send an inquiry through the RAVAND store.",
-          "ar": "لوح كتابة متعدد الوظائف مع حاملَي هاتف وقلم؛ السعر عند الطلب وقابل للتخصيص. السعر عند الطلب؛ أرسل طلبك عبر متجر روند."
+          "fa": "ترکیب تخته‌شاسی، نگهدارنده موبایل و جای خودکار در یک طراحی یکپارچه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A clipboard, phone holder and pen slot combined in one integrated design. Price, details and request options at the RAVAND store.",
+          "ar": "تجميع لوح الكتابة وحامل الهاتف ومكان القلم في تصميم واحد مدمج. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -4091,14 +4087,14 @@
       },
       "categoryKey": "wall-decor",
       "summary": {
-        "fa": "جغد دیواری سنگ مصنوعی بدون لامپ در ابعاد ۲۰ در ۱۲ سانتی‌متر؛ فرم نمادین برای دیوار.",
-        "en": "An artificial-stone owl wall plaque without a lamp, 20 × 12 cm: a symbolic wall form.",
-        "ar": "لوحة بومة جدارية من الحجر الصناعي دون إضاءة بمقاس ٢٠ × ١٢ سم؛ شكل رمزي للجدار."
+        "fa": "جغدی با فرم هندسی و بدنه‌ای از سنگ مصنوعی که در روشنایی روز، همچون مجسمه‌ای آرام بر دیوار می‌نشیند و با افزودن نور مناسب، بال‌هایش را از جنس روشنایی بر دیوار می‌گشاید.",
+        "en": "An owl in a geometric form, with an artificial-stone body that sits calmly on the wall in daylight and, under suitable lighting, spreads wings of light across it.",
+        "ar": "بومة بشكل هندسي وجسم من الحجر الصناعي، تجلس بهدوء على الجدار في ضوء النهار، وتفتح أجنحتها من نور على الجدار عند إضافة إضاءة مناسبة."
       },
       "description": {
-        "fa": "این پلاک دیواری با فرم جغد و جنس اعلام‌شدهٔ سنگ مصنوعی، ابعاد ۲۰ در ۱۲ سانتی‌متر را برای نصب روی دیوار ارائه می‌کند. طبق عنوان محصول، نسخهٔ عرضه‌شده بدون لامپ است؛ هرچند در دو تصویر گالری نورپردازی دیده می‌شود و این تصاویر نباید به‌معنای وجود لامپ یا قابلیت روشنایی تعبیر شوند. ترکیب دقیق سنگ مصنوعی و روش ساخت نیازمند تأیید است.",
-        "en": "This wall plaque uses an owl form and the stated artificial-stone material at a recorded 20 × 12 cm for wall mounting. Per the product title, the supplied version has no lamp; two gallery images show lighting, and those images should not be read as including a lamp or lighting function. The exact artificial-stone composition and production method need confirmation.",
-        "ar": "تقدّم هذه اللوحة الجدارية شكل البومة وبمادة الحجر الصناعي المعلنة بمقاس مسجّل ٢٠ × ١٢ سم للتعليق على الجدار. بحسب عنوان المنتج، النسخة المعروضة دون مصباح؛ مع أن صورتين في المعرض تُظهران إضاءة، ولا ينبغي تفسيرهما على أنهما تتضمنان مصباحًا أو وظيفة إضاءة. تركيب الحجر الصناعي الدقيق وطريقة التصنيع يحتاجان إلى تأكيد."
+        "fa": "جغدی با فرم هندسی و بدنه‌ای از سنگ مصنوعی که در روشنایی روز، همچون مجسمه‌ای آرام بر دیوار می‌نشیند و با افزودن نور مناسب، بال‌هایش را از جنس روشنایی بر دیوار می‌گشاید. این محصول بدون لامپ عرضه می‌شود.",
+        "en": "An owl in a geometric form, with an artificial-stone body that sits calmly on the wall in daylight and, under suitable lighting, spreads wings of light across it. This product is supplied without a lamp.",
+        "ar": "بومة بشكل هندسي وجسم من الحجر الصناعي، تجلس بهدوء على الجدار في ضوء النهار، وتفتح أجنحتها من نور على الجدار عند إضافة إضاءة مناسبة. يُقدَّم هذا المنتج بدون مصباح."
       },
       "technical": {
         "dimensions": {
@@ -4140,9 +4136,9 @@
           "ar": "لوحة بومة جدارية من الحجر الصناعي دون إضاءة | الصمت | متجر روند"
         },
         "description": {
-          "fa": "جغد دیواری سنگ مصنوعی بدون لامپ در ابعاد ۲۰ در ۱۲ سانتی‌متر؛ فرم نمادین برای دیوار. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "An artificial-stone owl wall plaque without a lamp, 20 × 12 cm: a symbolic wall form. Price, details and request options at the RAVAND store.",
-          "ar": "لوحة بومة جدارية من الحجر الصناعي دون إضاءة بمقاس ٢٠ × ١٢ سم؛ شكل رمزي للجدار. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "جغدی با فرم هندسی و بدنه‌ای از سنگ مصنوعی که در روشنایی روز، همچون مجسمه‌ای آرام بر دیوار می‌نشیند و با افزودن نور… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "An owl in a geometric form, with an artificial-stone body that sits calmly on the wall in daylight and,… Price, details and request options at the RAVAND store.",
+          "ar": "بومة بشكل هندسي وجسم من الحجر الصناعي، تجلس بهدوء على الجدار في ضوء النهار، وتفتح أجنحتها من نور على الجدار عند إضافة… السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -4188,20 +4184,20 @@
         "ar": "ميدالية مفاتيح مرسيدس G-Class"
       },
       "category": {
-        "fa": "جاکلیدی",
-        "en": "Keychains",
-        "ar": "ميداليات مفاتيح"
+        "fa": "اکسسوری",
+        "en": "Accessories",
+        "ar": "إكسسوارات"
       },
-      "categoryKey": "keychains",
+      "categoryKey": "accessories",
       "summary": {
-        "fa": "جاکلیدی با سیلوئت مرسدس بنز G-Class در ابعاد ۵ در ۳ سانتی‌متر؛ برای کلید و کیف.",
-        "en": "A Mercedes-Benz G-Class silhouette keychain at 5 × 3 cm for keys and bags.",
-        "ar": "ميدالية مفاتيح بشكل مرسيدس G-Class بمقاس ٥ × ٣ سم للمفاتيح والحقائب."
+        "fa": "با الهام از فرم شاخص و شخصیت ماجراجویانه مرسدس بنز جی‌کلاس، جاکلیدی «ستاره جاده» نسخه‌ای کوچک از خودرویی‌ست که برای بسیاری از علاقه‌مندان به خودرو، بخشی از یک رؤیاست.",
+        "en": "Inspired by the distinctive form and adventurous character of the Mercedes-Benz G-Class, the “Star of the Road” keychain is a small version of a car that is part of a dream for ma…",
+        "ar": "مستوحى من الشكل المميز والشخصية المغامرة لمرسيدس بنز G-Class، ميدالية «نجمة الطريق» نسخة صغيرة من سيارة تشكّل جزءًا من حلم كثير من محبي السيارات."
       },
       "description": {
-        "fa": "جاکلیدی G-Class سیلوئت یکی از خودروهای شناخته‌شدهٔ مرسدس بنز را به همراهی روزانه تبدیل می‌کند و ابعاد ثبت‌شدهٔ آن ۵ در ۳ سانتی‌متر است. فرم خودرو برای علاقه‌مندان به طراحی خودرو و کلکسیون‌های کوچک جذاب است؛ رنگ و جزئیات نسخهٔ عرضه‌شده در تصویر محصول دیده می‌شود، اما تصویر محصول در حال حاضر موجود نیست. استفاده از نام و نشان تجاری در این محصول نیازمند تأیید مالک برند است.",
-        "en": "The G-Class keychain turns the silhouette of a familiar Mercedes-Benz vehicle into an everyday accessory at a recorded 5 × 3 cm. The car form appeals to automotive-design fans and small collectors; the supplied colour and details are not currently visible because no product photo is available. Use of the brand name and trade dress in this product requires the brand owner’s approval.",
-        "ar": "تحوّل ميدالية G-Class silhouette سيارة مرسيدس بنز المعروفة إلى إكسسوار يومي بمقاس مسجّل ٥ × ٣ سم. يناسب شكل السيارة محبي تصميم السيارات والمجموعات الصغيرة؛ ولا يمكن حاليًا رؤية لون النسخة المعروضة وتفاصيلها لعدم توفر صورة للمنتج. يتطلب استخدام اسم العلامة التجارية ومظهرها موافقة مالك العلامة."
+        "fa": "با الهام از فرم شاخص و شخصیت ماجراجویانه مرسدس بنز جی‌کلاس، جاکلیدی «ستاره جاده» نسخه‌ای کوچک از خودرویی‌ست که برای بسیاری از علاقه‌مندان به خودرو، بخشی از یک رؤیاست.",
+        "en": "Inspired by the distinctive form and adventurous character of the Mercedes-Benz G-Class, the “Star of the Road” keychain is a small version of a car that is part of a dream for many automotive enthusiasts.",
+        "ar": "مستوحى من الشكل المميز والشخصية المغامرة لمرسيدس بنز G-Class، ميدالية «نجمة الطريق» نسخة صغيرة من سيارة تشكّل جزءًا من حلم كثير من محبي السيارات."
       },
       "technical": {
         "dimensions": {
@@ -4243,9 +4239,9 @@
           "ar": "ميدالية مفاتيح مرسيدس G-Class | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "جاکلیدی با سیلوئت مرسدس بنز G-Class در ابعاد ۵ در ۳ سانتی‌متر؛ برای کلید و کیف. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A Mercedes-Benz G-Class silhouette keychain at 5 × 3 cm for keys and bags. Price, details and request options at the RAVAND store.",
-          "ar": "ميدالية مفاتيح بشكل مرسيدس G-Class بمقاس ٥ × ٣ سم للمفاتيح والحقائب. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "با الهام از فرم شاخص و شخصیت ماجراجویانه مرسدس بنز جی‌کلاس، جاکلیدی «ستاره جاده» نسخه‌ای کوچک از خودرویی‌ست که برای… قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "Inspired by the distinctive form and adventurous character of the Mercedes-Benz G-Class, the “Star of t… Price, details and request options at the RAVAND store.",
+          "ar": "مستوحى من الشكل المميز والشخصية المغامرة لمرسيدس بنز G-Class، ميدالية «نجمة الطريق» نسخة صغيرة من سيارة تشكّل جزءًا م… السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -4267,6 +4263,7 @@
         ]
       },
       "categoryKeys": [
+        "accessories",
         "keychains"
       ],
       "collection": "beyond",
@@ -4293,26 +4290,26 @@
         "ar": "ميدالية مفاتيح توثلس – أبيض وأسود"
       },
       "category": {
-        "fa": "جاکلیدی",
-        "en": "Keychains",
-        "ar": "ميداليات مفاتيح"
+        "fa": "اکسسوری",
+        "en": "Accessories",
+        "ar": "إكسسوارات"
       },
-      "categoryKey": "keychains",
+      "categoryKey": "accessories",
       "summary": {
-        "fa": "جاکلیدی بی‌دندون در دو نسخهٔ سفید و مشکی با طول ۹ سانتی‌متر؛ همراهی برای کلید و کیف.",
-        "en": "A Toothless keychain in white and black, 9 cm long, for keys and bags.",
-        "ar": "ميدالية مفاتيح توثلس بالأبيض والأسود بطول ٩ سم للمفاتيح والحقائب."
+        "fa": "اژدهای دوست‌داشتنی دنیای «چگونه اژدهای خود را تربیت کنیم»، این بار در قامت همراهی کوچک برای کلیدها و کیف تو.",
+        "en": "The beloved dragon of How to Train Your Dragon, this time as a small companion for your keys and bag.",
+        "ar": "تنين عالم «كيف تدرّب تنينك» المحبوب، هذه المرة رفيق صغير لمفاتيحك وحقيبتك."
       },
       "description": {
-        "fa": "بی‌دندون، اژدهای محبوب مجموعهٔ «چگونه اژدهای خود را تربیت کنیم»، در این جاکلیدی ۹ سانتی‌متری همراه روزانه می‌شود. دو نسخهٔ سفید و مشکی دو بیان بصری از همان شخصیت را عرضه می‌کنند و انتخاب رنگ باید هنگام ثبت درخواست مشخص شود.",
-        "en": "Toothless, the dragon from How to Train Your Dragon, becomes an everyday 9 cm keychain. White and black versions offer two visual readings of the same character, and the colour should be specified when requesting.",
-        "ar": "يصبح توثلس، تنين فيلم كيف تدرّب تنينك، ميدالية يومية بطول ٩ سم. تقدّم النسختان البيضاء والسوداء قراءتين بصريتين للشخصية نفسها، ويُحدَّد اللون عند الطلب."
+        "fa": "اژدهای دوست‌داشتنی دنیای «چگونه اژدهای خود را تربیت کنیم»، این بار در قامت همراهی کوچک برای کلیدها و کیف تو. «خشم شب» در دو رنگ سفید و مشکی، یادآور داستان دوستی، اعتماد و پرواز است.",
+        "en": "The beloved dragon of How to Train Your Dragon, this time as a small companion for your keys and bag. “Night Fury” in white and black recalls a story of friendship, trust and flight.",
+        "ar": "تنين عالم «كيف تدرّب تنينك» المحبوب، هذه المرة رفيق صغير لمفاتيحك وحقيبتك. «غضب الليل» بالأبيض والأسود، يذكّرنا بحكاية الصداقة والثقة والطيران."
       },
       "technical": {
         "dimensions": {
-          "fa": "9سانتی متر",
-          "en": "9 cm",
-          "ar": "9 سم"
+          "fa": "9",
+          "en": "9",
+          "ar": "9"
         },
         "weight": {
           "fa": "",
@@ -4348,9 +4345,9 @@
           "ar": "ميدالية مفاتيح توثلس – أبيض وأسود | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "جاکلیدی بی‌دندون در دو نسخهٔ سفید و مشکی با طول ۹ سانتی‌متر؛ همراهی برای کلید و کیف. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A Toothless keychain in white and black, 9 cm long, for keys and bags. Price, details and request options at the RAVAND store.",
-          "ar": "ميدالية مفاتيح توثلس بالأبيض والأسود بطول ٩ سم للمفاتيح والحقائب. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "اژدهای دوست‌داشتنی دنیای «چگونه اژدهای خود را تربیت کنیم»، این بار در قامت همراهی کوچک برای کلیدها و کیف تو. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "The beloved dragon of How to Train Your Dragon, this time as a small companion for your keys and bag. Price, details and request options at the RAVAND store.",
+          "ar": "تنين عالم «كيف تدرّب تنينك» المحبوب، هذه المرة رفيق صغير لمفاتيحك وحقيبتك. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -4371,6 +4368,7 @@
         ]
       },
       "categoryKeys": [
+        "accessories",
         "keychains"
       ],
       "collection": "beyond",
@@ -4396,20 +4394,20 @@
         "ar": "ميدالية مفاتيح قط الروبيان"
       },
       "category": {
-        "fa": "جاکلیدی",
-        "en": "Keychains",
-        "ar": "ميداليات مفاتيح"
+        "fa": "اکسسوری",
+        "en": "Accessories",
+        "ar": "إكسسوارات"
       },
-      "categoryKey": "keychains",
+      "categoryKey": "accessories",
       "summary": {
-        "fa": "جاکلیدی گربه میگویی در ابعاد ۴ در ۳٫۵ سانتی‌متر؛ ترکیبی خیال‌انگیز و شوخ برای کلید.",
-        "en": "A Shrimp Cat keychain at 4 × 3.5 cm: an imaginative, playful pairing for keys.",
-        "ar": "ميدالية مفاتيح قط الروبيان بمقاس ٤ × ٣٫٥ سم؛ تركيبة خيالية ومرحة للمفاتيح."
+        "fa": "وقتی بازیگوشی یک گربه با ظاهر بامزه یک میگو ترکیب می‌شود، «میوگو» به دنیا می‌آید!",
+        "en": "When a cat’s playfulness meets the cute look of a shrimp, “Mewgo” is born!",
+        "ar": "عندما يمتزج مرح القطة بمظهر الروبيان اللطيف، تُولد «ميوجو»!"
       },
       "description": {
-        "fa": "گربهٔ میگویی با ترکیب دو تصویر آشنا، کاراکتری خیال‌انگیز و شوخ می‌سازد و در این جاکلیدی ۴ در ۳٫۵ سانتی‌متری به همراهی روزانه تبدیل می‌شود. فرم غیرمنتظرهٔ آن از جاکلیدی‌های معمول متمایز است و می‌تواند هدیه‌ای کوچک و به‌یادماندنی باشد؛ رنگ و جزئیات نسخهٔ عرضه‌شده در تصویر محصول دیده می‌شود.",
-        "en": "The Shrimp Cat combines two familiar images into a playful, imaginative character, here a 4 × 3.5 cm everyday keychain. Its unexpected form stands apart from ordinary keychains and makes a small memorable gift; the supplied colour and details appear in the product photo.",
-        "ar": "تجمع ميدالية قط الروبيان بين صورتين مألوفتين لتخلق شخصية خيالية ومرحة، وتتحول هنا إلى إكسسوار يومي بمقاس ٤ × ٣٫٥ سم. يتميز شكلها غير المتوقع عن الميداليات المعتادة ويجعلها هدية صغيرة لا تُنسى؛ ويظهر لون النسخة المعروضة وتفاصيلها في صورة المنتج."
+        "fa": "وقتی بازیگوشی یک گربه با ظاهر بامزه یک میگو ترکیب می‌شود، «میوگو» به دنیا می‌آید! جاکلیدی کوچکی از جهان آن‌سو که قرار است هر بار با دیدنش لبخند بزنی.",
+        "en": "When a cat’s playfulness meets the cute look of a shrimp, “Mewgo” is born! A little keychain from the world beyond that is sure to make you smile every time you see it.",
+        "ar": "عندما يمتزج مرح القطة بمظهر الروبيان اللطيف، تُولد «ميوجو»! ميدالية صغيرة من العالم الآخر ستجعلك تبتسم في كل مرة تراها."
       },
       "technical": {
         "dimensions": {
@@ -4451,9 +4449,9 @@
           "ar": "ميدالية مفاتيح قط الروبيان | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "جاکلیدی گربه میگویی در ابعاد ۴ در ۳٫۵ سانتی‌متر؛ ترکیبی خیال‌انگیز و شوخ برای کلید. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A Shrimp Cat keychain at 4 × 3.5 cm: an imaginative, playful pairing for keys. Price, details and request options at the RAVAND store.",
-          "ar": "ميدالية مفاتيح قط الروبيان بمقاس ٤ × ٣٫٥ سم؛ تركيبة خيالية ومرحة للمفاتيح. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "وقتی بازیگوشی یک گربه با ظاهر بامزه یک میگو ترکیب می‌شود، «میوگو» به دنیا می‌آید! قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "When a cat’s playfulness meets the cute look of a shrimp, “Mewgo” is born! Price, details and request options at the RAVAND store.",
+          "ar": "عندما يمتزج مرح القطة بمظهر الروبيان اللطيف، تُولد «ميوجو»! السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -4471,6 +4469,7 @@
         "flags": []
       },
       "categoryKeys": [
+        "accessories",
         "keychains"
       ],
       "collection": "beyond",
@@ -4493,20 +4492,20 @@
         "ar": "ميدالية مفاتيح هيرونو"
       },
       "category": {
-        "fa": "جاکلیدی",
-        "en": "Keychains",
-        "ar": "ميداليات مفاتيح"
+        "fa": "اکسسوری",
+        "en": "Accessories",
+        "ar": "إكسسوارات"
       },
-      "categoryKey": "keychains",
+      "categoryKey": "accessories",
       "summary": {
-        "fa": "جاکلیدی هیرونو در ابعاد ۵ در ۳ سانتی‌متر؛ همراهی کوچک برای کلید یا کیف.",
-        "en": "A Hirono keychain at 5 × 3 cm: a small companion for keys or a bag.",
-        "ar": "ميدالية مفاتيح هيرونو بمقاس ٥ × ٣ سم؛ رفيق صغير للمفاتيح أو الحقيبة."
+        "fa": "شخصیتی کوچک با دنیایی بزرگ در درونش.",
+        "en": "A small character with a great world inside.",
+        "ar": "شخصية صغيرة تحمل عالمًا كبيرًا في داخلها."
       },
       "description": {
-        "fa": "این جاکلیدی به شخصیت هیرونو ارجاع می‌دهد؛ کاراکتری با حال‌وهوای تأمل‌برانگیز و طراحی متمایز. نسخهٔ ۵ در ۳ سانتی‌متری آن برای همراهی روزمره یا تکمیل مجموعهٔ طرفداران در نظر گرفته شده است و تصاویر محصول دو نمای فرم و پرداخت نسخهٔ عرضه‌شده را نشان می‌دهند.",
-        "en": "This keychain refers to the character Hirono, known for a reflective mood and distinctive design. The 5 × 3 cm version is intended for everyday carrying or completing a fan collection, and the product photos show two views of the supplied form and finish.",
-        "ar": "تشير هذه الميدالية إلى شخصية هيرونو ذات المزاج التأملي والتصميم المميز. صُمّمت النسخة بمقاس ٥ × ٣ سم للاستخدام اليومي أو استكمال مجموعة المعجبين، وتُظهر صورتا المنتج شكل النسخة المعروضة وتشطيبها من زاويتين."
+        "fa": "شخصیتی کوچک با دنیایی بزرگ در درونش. جاکلیدی هیرونو با الهام از احساسات پیچیده، خاطرات کودکی و حرف‌های ناگفته، همراهی‌ست برای کسانی که پشت سکوتشان داستان‌های زیادی دارند.",
+        "en": "A small character with a great world inside. Inspired by complex feelings, childhood memories and unspoken words, the Hirono keychain is a companion for those who carry many stories behind their silence.",
+        "ar": "شخصية صغيرة تحمل عالمًا كبيرًا في داخلها. ميدالية هيرونو مستوحاة من المشاعر المعقدة وذكريات الطفولة والكلمات غير المنطوقة، رفيقة لمن يخبّئون خلف صمتهم حكايات كثيرة."
       },
       "technical": {
         "dimensions": {
@@ -4548,9 +4547,9 @@
           "ar": "ميدالية مفاتيح هيرونو | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "جاکلیدی هیرونو در ابعاد ۵ در ۳ سانتی‌متر؛ همراهی کوچک برای کلید یا کیف. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A Hirono keychain at 5 × 3 cm: a small companion for keys or a bag. Price, details and request options at the RAVAND store.",
-          "ar": "ميدالية مفاتيح هيرونو بمقاس ٥ × ٣ سم؛ رفيق صغير للمفاتيح أو الحقيبة. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "شخصیتی کوچک با دنیایی بزرگ در درونش. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A small character with a great world inside. Price, details and request options at the RAVAND store.",
+          "ar": "شخصية صغيرة تحمل عالمًا كبيرًا في داخلها. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -4570,6 +4569,7 @@
         ]
       },
       "categoryKeys": [
+        "accessories",
         "keychains"
       ],
       "collection": "beyond",
@@ -4600,20 +4600,20 @@
       },
       "categoryKey": "anime-accessories",
       "summary": {
-        "fa": "کونای میناتو با طول ۱۸ سانتی‌متر؛ قطعه‌ای نمایشی برای مجموعه‌داران ناروتو.",
-        "en": "Minato kunai, 18 cm long: a display piece for Naruto collectors.",
-        "ar": "كوناي ميناتو بطول ١٨ سم؛ قطعة للعرض لمقتني ناروتو."
+        "fa": "«نشان چهارم» بازآفرینی دکوراتیو کونای مخصوص میناتو، هوکاگه چهارم دهکده کونوهاست.",
+        "en": "“The Fourth Sign” is a decorative re-creation of the kunai of Minato, the Fourth Hokage of Konoha.",
+        "ar": "«الشارة الرابعة» إعادة تصوّر زخرفية لكوناي ميناتو، الهوكاغي الرابع لقرية كونوها."
       },
       "description": {
-        "fa": "کونای میناتو ابزار نمادین شخصیت میناتو در جهان ناروتو را بازنمایی می‌کند و با طول ثبت‌شدهٔ ۱۸ سانتی‌متر برای نمایش یا تکمیل مجموعهٔ هواداران ساخته شده است. این محصول صرفاً تزئینی و کلکسیونی است و ابزار واقعی یا وسیلهٔ ایمنی نیست؛ تصویر محصول فرم و رنگ نسخهٔ عرضه‌شده را نشان می‌دهد.",
-        "en": "Minato kunai represents the character’s signature tool from the world of Naruto and, at a recorded 18 cm, is made for display or completing a fan collection. It is strictly a decorative collectible, not a real tool or safety item; the product photo shows the supplied form and colour.",
-        "ar": "يمثّل كوناي ميناتو الأداة المميزة للشخصية في عالم ناروتو، وبطول مسجّل ١٨ سم صُنع للعرض أو استكمال مجموعة المعجبين. المنتج قطعة زخرفية للاقتناء فقط وليس أداة حقيقية أو وسيلة سلامة؛ وتُظهر صورة المنتج شكل النسخة المعروضة ولونها."
+        "fa": "«نشان چهارم» بازآفرینی دکوراتیو کونای مخصوص میناتو، هوکاگه چهارم دهکده کونوهاست. یادگاری از دنیای ناروتو برای طرفداران شخصیتی که به صاعقه زرد شهرت دارد.",
+        "en": "“The Fourth Sign” is a decorative re-creation of the kunai of Minato, the Fourth Hokage of Konoha. A keepsake from the Naruto world for fans of the character known as the Yellow Flash.",
+        "ar": "«الشارة الرابعة» إعادة تصوّر زخرفية لكوناي ميناتو، الهوكاغي الرابع لقرية كونوها. تذكار من عالم ناروتو لمحبي الشخصية المعروفة بالبرق الأصفر."
       },
       "technical": {
         "dimensions": {
-          "fa": "18سانتی متر",
-          "en": "18 cm",
-          "ar": "18 سم"
+          "fa": "18",
+          "en": "18",
+          "ar": "18"
         },
         "weight": {
           "fa": "",
@@ -4649,9 +4649,9 @@
           "ar": "كوناي ميناتو | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "کونای میناتو با طول ۱۸ سانتی‌متر؛ قطعه‌ای نمایشی برای مجموعه‌داران ناروتو. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Minato kunai, 18 cm long: a display piece for Naruto collectors. Price, details and request options at the RAVAND store.",
-          "ar": "كوناي ميناتو بطول ١٨ سم؛ قطعة للعرض لمقتني ناروتو. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "«نشان چهارم» بازآفرینی دکوراتیو کونای مخصوص میناتو، هوکاگه چهارم دهکده کونوهاست. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "“The Fourth Sign” is a decorative re-creation of the kunai of Minato, the Fourth Hokage of Konoha. Price, details and request options at the RAVAND store.",
+          "ar": "«الشارة الرابعة» إعادة تصوّر زخرفية لكوناي ميناتو، الهوكاغي الرابع لقرية كونوها. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -4703,20 +4703,20 @@
       },
       "categoryKey": "anime-accessories",
       "summary": {
-        "fa": "کونای ساده با طول ۱۸ سانتی‌متر؛ فرم آشنای ابزار نینجا برای دکور و مجموعه‌های انیمه.",
-        "en": "A plain ninja kunai, 18 cm long: the familiar ninja-tool form for décor and anime collections.",
-        "ar": "كوناي نينجا بسيط بطول ١٨ سم؛ شكل أداة النينجا المألوف للديكور ومجموعات الأنمي."
+        "fa": "بازآفرینی یکی از نمادهای آشنای جهان نینجاها در قالب یک اثر تزئینی.",
+        "en": "A re-creation of one of the familiar symbols of the ninja world as a decorative piece.",
+        "ar": "إعادة تصوّر لأحد رموز عالم النينجا المألوفة في قالب عمل زخرفي."
       },
       "description": {
-        "fa": "کونای ساده فرم آشنای ابزار نینجا را در قالب یک قطعهٔ نمایشی بازآفرینی می‌کند و طول ثبت‌شدهٔ آن ۱۸ سانتی‌متر است. طراحی بی‌نامِ شخصیت، آن را برای دکور و مجموعه‌های عمومی انیمه مناسب می‌سازد؛ محصول جنبهٔ تزئینی دارد و نباید به‌عنوان ابزار واقعی یا وسیلهٔ ایمنی استفاده شود.",
-        "en": "The plain kunai recreates the familiar ninja-tool form as a display piece with a recorded length of 18 cm. Its unnamed design suits décor and general anime collections; the product is decorative and must not be used as a real tool or safety item.",
-        "ar": "يعيد الكوناي البسيط خلق شكل أداة النينجا المألوف كقطعة للعرض بطول مسجّل ١٨ سم. يناسب تصميمه غير المرتبط بشخصية محددة الديكور ومجموعات الأنمي العامة؛ والمنتج زخرفي ولا يجوز استخدامه كأداة حقيقية أو وسيلة سلامة."
+        "fa": "بازآفرینی یکی از نمادهای آشنای جهان نینجاها در قالب یک اثر تزئینی. «نشان نینجا» برای طرفدارانی‌ست که می‌خواهند گوشه‌ای از فضای انیمه‌های محبوبشان را در دکور اتاق خود داشته باشند.",
+        "en": "A re-creation of one of the familiar symbols of the ninja world as a decorative piece. “Ninja Sign” is for fans who want a corner of their favourite anime world in their room décor.",
+        "ar": "إعادة تصوّر لأحد رموز عالم النينجا المألوفة في قالب عمل زخرفي. «شارة النينجا» لمحبي من يريدون جانبًا من عالم أنمي المفضل في ديكور غرفهم."
       },
       "technical": {
         "dimensions": {
-          "fa": "18سانتی متر",
-          "en": "18 cm",
-          "ar": "18 سم"
+          "fa": "18",
+          "en": "18",
+          "ar": "18"
         },
         "weight": {
           "fa": "",
@@ -4752,9 +4752,9 @@
           "ar": "كوناي نينجا | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "کونای ساده با طول ۱۸ سانتی‌متر؛ فرم آشنای ابزار نینجا برای دکور و مجموعه‌های انیمه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A plain ninja kunai, 18 cm long: the familiar ninja-tool form for décor and anime collections. Price, details and request options at the RAVAND store.",
-          "ar": "كوناي نينجا بسيط بطول ١٨ سم؛ شكل أداة النينجا المألوف للديكور ومجموعات الأنمي. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "بازآفرینی یکی از نمادهای آشنای جهان نینجاها در قالب یک اثر تزئینی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A re-creation of one of the familiar symbols of the ninja world as a decorative piece. Price, details and request options at the RAVAND store.",
+          "ar": "إعادة تصوّر لأحد رموز عالم النينجا المألوفة في قالب عمل زخرفي. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -4798,20 +4798,20 @@
         "ar": "لوحة Call of Duty"
       },
       "category": {
-        "fa": "تابلو گیمینگ",
-        "en": "Gaming Wall Art",
-        "ar": "لوحات الألعاب"
+        "fa": "دکور دیواری",
+        "en": "Wall Décor",
+        "ar": "ديكور جداري"
       },
-      "categoryKey": "gaming-wall-art",
+      "categoryKey": "wall-decor",
       "summary": {
-        "fa": "تابلوی دیواری Call of Duty در ابعاد ۱۶ در ۳ سانتی‌متر؛ برای اتاق بازی و علاقه‌مندان مجموعه.",
-        "en": "Call of Duty wall art at 16 × 3 cm for game rooms and fans of the series.",
-        "ar": "لوحة Call of Duty الجدارية بمقاس ١٦ × ٣ سم لغرف الألعاب ومحبي السلسلة."
+        "fa": "یادگاری از مأموریت‌های نفس‌گیر، شخصیت‌های خاطره‌انگیز و ساعت‌هایی که در دنیای Call of Duty سپری شده‌اند.",
+        "en": "A keepsake of gripping missions, memorable characters and the hours spent in the world of Call of Duty.",
+        "ar": "تذكار من المهام المشوّقة والشخصيات التي لا تُنسى والساعات التي قضيتها في عالم Call of Duty."
       },
       "description": {
-        "fa": "این تابلوی دیواری نام Call of Duty را به فضای بازی و سرگرمی می‌آورد و ابعاد ثبت‌شدهٔ آن ۱۶ در ۳ سانتی‌متر است. تصویر فعلی محصول یک ماکت ترکیبی است و نباید آن را عکس واقعی از نصب اثر در نظر گرفت؛ جزئیات گرافیکی نسخهٔ عرضه‌شده باید پیش از سفارش تأیید شود. استفاده از نام تجاری بازی نیازمند تأیید مالک برند است.",
-        "en": "This wall piece brings the Call of Duty name into a game or leisure space and has a recorded size of 16 × 3 cm. The current product image is a composite mock-up rather than a real installation photo; the graphic details of the supplied version should be confirmed before ordering. Use of the game’s trademark requires the brand owner’s approval.",
-        "ar": "تُدخل هذه القطعة الجدارية اسم Call of Duty إلى مساحة الألعاب والترفيه بمقاس مسجّل ١٦ × ٣ سم. صورة المنتج الحالية نموذج مركّب وليست صورة حقيقية للتركيب؛ ويجب تأكيد التفاصيل الرسومية للنسخة المعروضة قبل الطلب. يتطلب استخدام علامة اللعبة التجارية موافقة مالك العلامة."
+        "fa": "یادگاری از مأموریت‌های نفس‌گیر، شخصیت‌های خاطره‌انگیز و ساعت‌هایی که در دنیای Call of Duty سپری شده‌اند. تابلویی برای تکمیل فضای گیمینگ طرفداران این مجموعه.",
+        "en": "A keepsake of gripping missions, memorable characters and the hours spent in the world of Call of Duty. A wall piece to complete the gaming space of the series’ fans.",
+        "ar": "تذكار من المهام المشوّقة والشخصيات التي لا تُنسى والساعات التي قضيتها في عالم Call of Duty. لوحة لتكمل مساحة الألعاب لمحبي هذه السلسلة."
       },
       "technical": {
         "dimensions": {
@@ -4853,9 +4853,9 @@
           "ar": "لوحة Call of Duty | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "تابلوی دیواری Call of Duty در ابعاد ۱۶ در ۳ سانتی‌متر؛ برای اتاق بازی و علاقه‌مندان مجموعه. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Call of Duty wall art at 16 × 3 cm for game rooms and fans of the series. Price, details and request options at the RAVAND store.",
-          "ar": "لوحة Call of Duty الجدارية بمقاس ١٦ × ٣ سم لغرف الألعاب ومحبي السلسلة. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "یادگاری از مأموریت‌های نفس‌گیر، شخصیت‌های خاطره‌انگیز و ساعت‌هایی که در دنیای Call of Duty سپری شده‌اند. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A keepsake of gripping missions, memorable characters and the hours spent in the world of Call of Duty. Price, details and request options at the RAVAND store.",
+          "ar": "تذكار من المهام المشوّقة والشخصيات التي لا تُنسى والساعات التي قضيتها في عالم Call of Duty. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -4876,6 +4876,7 @@
         ]
       },
       "categoryKeys": [
+        "wall-decor",
         "gaming-wall-art"
       ],
       "collection": "beyond",
@@ -4901,20 +4902,20 @@
         "ar": "لوحة Counter-Strike"
       },
       "category": {
-        "fa": "تابلو گیمینگ",
-        "en": "Gaming Wall Art",
-        "ar": "لوحات الألعاب"
+        "fa": "دکور دیواری",
+        "en": "Wall Décor",
+        "ar": "ديكور جداري"
       },
-      "categoryKey": "gaming-wall-art",
+      "categoryKey": "wall-decor",
       "summary": {
-        "fa": "تابلوی دیواری Counter-Strike در ابعاد ۱۸ در ۸٫۵ سانتی‌متر؛ یادآور رقابت و همکاری تیمی.",
-        "en": "Counter-Strike wall art at 18 × 8.5 cm, recalling competitive play and teamwork.",
-        "ar": "لوحة Counter-Strike الجدارية بمقاس ١٨ × ٨٫٥ سم؛ تستحضر روح المنافسة والعمل الجماعي."
+        "fa": "برای تمام لحظه‌هایی که نتیجه یک راند به آخرین ثانیه گره خورده بود.",
+        "en": "For all the moments when a round’s outcome hung on the final second.",
+        "ar": "لكل اللحظات التي كانت فيها نتيجة جولة معلّقة على الثانية الأخيرة."
       },
       "description": {
-        "fa": "تابلوی Counter-Strike برای طرفداران بازی‌ای ساخته شده که خاطرهٔ رقابت و همکاری تیمی را در نسل‌های مختلف زنده نگه داشته است و ابعاد ثبت‌شدهٔ آن ۱۸ در ۸٫۵ سانتی‌متر است. تصویر فعلی محصول یک ماکت ترکیبی است، نه عکس واقعی نصب؛ پیش از سفارش جزئیات گرافیکی، رنگ و شیوهٔ نصب باید تأیید شود. استفاده از نام تجاری بازی نیازمند تأیید مالک برند است.",
-        "en": "The Counter-Strike piece is made for fans who carry memories of competitive play and teamwork across generations, with a recorded size of 18 × 8.5 cm. The current product image is a composite mock-up, not a real installation photo; graphic details, colour and mounting method should be confirmed before ordering. Use of the game’s trademark requires the brand owner’s approval.",
-        "ar": "صُنعت قطعة Counter-Strike لمحبي اللعبة الذين يحتفظون بذكريات المنافسة والعمل الجماعي عبر الأجيال، بمقاس مسجّل ١٨ × ٨٫٥ سم. صورة المنتج الحالية نموذج مركّب وليست صورة حقيقية للتركيب؛ ويجب تأكيد التفاصيل الرسومية واللون وطريقة التعليق قبل الطلب. يتطلب استخدام علامة اللعبة التجارية موافقة مالك العلامة."
+        "fa": "برای تمام لحظه‌هایی که نتیجه یک راند به آخرین ثانیه گره خورده بود. این تابلو با الهام از جهان کانتر استرایک، خاطره رقابت‌های گروهی و هیجان بازی در کنار دوستان را به فضای اتاقت می‌آورد.",
+        "en": "For all the moments when a round’s outcome hung on the final second. Inspired by the Counter-Strike world, this piece brings the memory of team competition and the thrill of playing with friends into your room.",
+        "ar": "لكل اللحظات التي كانت فيها نتيجة جولة معلّقة على الثانية الأخيرة. هذه اللوحة مستوحاة من عالم Counter-Strike، تنقل إلى غرفتك ذكرى المنافسات الجماعية وإثارة اللعب مع الأصدقاء."
       },
       "technical": {
         "dimensions": {
@@ -4956,9 +4957,9 @@
           "ar": "لوحة Counter-Strike | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "تابلوی دیواری Counter-Strike در ابعاد ۱۸ در ۸٫۵ سانتی‌متر؛ یادآور رقابت و همکاری تیمی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "Counter-Strike wall art at 18 × 8.5 cm, recalling competitive play and teamwork. Price, details and request options at the RAVAND store.",
-          "ar": "لوحة Counter-Strike الجدارية بمقاس ١٨ × ٨٫٥ سم؛ تستحضر روح المنافسة والعمل الجماعي. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "برای تمام لحظه‌هایی که نتیجه یک راند به آخرین ثانیه گره خورده بود. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "For all the moments when a round’s outcome hung on the final second. Price, details and request options at the RAVAND store.",
+          "ar": "لكل اللحظات التي كانت فيها نتيجة جولة معلّقة على الثانية الأخيرة. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -4979,6 +4980,7 @@
         ]
       },
       "categoryKeys": [
+        "wall-decor",
         "gaming-wall-art"
       ],
       "collection": "beyond",
@@ -5004,20 +5006,20 @@
         "ar": "لوحة GTA"
       },
       "category": {
-        "fa": "تابلو گیمینگ",
-        "en": "Gaming Wall Art",
-        "ar": "لوحات الألعاب"
+        "fa": "دکور دیواری",
+        "en": "Wall Décor",
+        "ar": "ديكور جداري"
       },
-      "categoryKey": "gaming-wall-art",
+      "categoryKey": "wall-decor",
       "summary": {
-        "fa": "تابلوی دیواری GTA در ابعاد ۱۳ در ۱۰ سانتی‌متر؛ برای اتاق بازی و مجموعه‌داران.",
-        "en": "GTA wall art at 13 × 10 cm for game rooms and collectors.",
-        "ar": "لوحة GTA الجدارية بمقاس ١٣ × ١٠ سم لغرف الألعاب والمقتنين."
+        "fa": "خیابان‌های شلوغ، رانندگی‌های بی‌مقصد و شهری که همیشه چیزی برای کشف کردن داشت.",
+        "en": "Crowded streets, aimless drives and a city that always had something to discover.",
+        "ar": "شوارع مزدحمة، وقيادة بلا وجهة، ومدينة كان فيها دائمًا شيء للاكتشاف."
       },
       "description": {
-        "fa": "تابلوی GTA نام و هویت بصری مجموعهٔ بازی را به دکور فضای بازی پیوند می‌دهد و ابعاد ثبت‌شدهٔ آن ۱۳ در ۱۰ سانتی‌متر است. تصویر فعلی محصول یک ماکت ترکیبی است و عکس واقعی نصب نیست؛ جزئیات تصویر، رنگ و شیوهٔ نصب نسخهٔ عرضه‌شده پیش از سفارش تأیید می‌شود. استفاده از نام تجاری بازی نیازمند تأیید مالک برند است.",
-        "en": "The GTA wall piece links the game’s name and visual identity to a gaming-space interior at a recorded 13 × 10 cm. The current product image is a composite mock-up, not a real installation photo; the supplied graphic details, colour and mounting method are confirmed before ordering. Use of the game’s trademark requires the brand owner’s approval.",
-        "ar": "تربط لوحة GTA اسم اللعبة وهُويتها البصرية بديكور مساحة الألعاب بمقاس مسجّل ١٣ × ١٠ سم. صورة المنتج الحالية نموذج مركّب وليست صورة حقيقية للتركيب؛ وتُؤكَّد التفاصيل الرسومية للنسخة المعروضة ولونها وطريقة تعليقها قبل الطلب. يتطلب استخدام علامة اللعبة التجارية موافقة مالك العلامة."
+        "fa": "خیابان‌های شلوغ، رانندگی‌های بی‌مقصد و شهری که همیشه چیزی برای کشف کردن داشت. تابلوی GTA یادگاری از ساعت‌های ماجراجویی در یکی از جهان‌های خاطره‌انگیز بازی‌های ویدیویی‌ست.",
+        "en": "Crowded streets, aimless drives and a city that always had something to discover. The GTA wall piece is a keepsake of adventurous hours in one of the memorable worlds of video games.",
+        "ar": "شوارع مزدحمة، وقيادة بلا وجهة، ومدينة كان فيها دائمًا شيء للاكتشاف. لوحة GTA تذكار لساعات المغامرة في أحد العوالم التي لا تُنسى في ألعاب الفيديو."
       },
       "technical": {
         "dimensions": {
@@ -5059,9 +5061,9 @@
           "ar": "لوحة GTA | ما وراء | متجر روند"
         },
         "description": {
-          "fa": "تابلوی دیواری GTA در ابعاد ۱۳ در ۱۰ سانتی‌متر؛ برای اتاق بازی و مجموعه‌داران. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "GTA wall art at 13 × 10 cm for game rooms and collectors. Price, details and request options at the RAVAND store.",
-          "ar": "لوحة GTA الجدارية بمقاس ١٣ × ١٠ سم لغرف الألعاب والمقتنين. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "خیابان‌های شلوغ، رانندگی‌های بی‌مقصد و شهری که همیشه چیزی برای کشف کردن داشت. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "Crowded streets, aimless drives and a city that always had something to discover. Price, details and request options at the RAVAND store.",
+          "ar": "شوارع مزدحمة، وقيادة بلا وجهة، ومدينة كان فيها دائمًا شيء للاكتشاف. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
@@ -5082,6 +5084,7 @@
         ]
       },
       "categoryKeys": [
+        "wall-decor",
         "gaming-wall-art"
       ],
       "collection": "beyond",
@@ -5113,14 +5116,14 @@
       },
       "categoryKey": "partner-products",
       "summary": {
-        "fa": "کلید لمسی کنترل روشنایی؛ محصولی از شبکهٔ همکاران روند با مشخصات استعلامی.",
-        "en": "A touch switch for lighting control from the RAVAND partner network; specifications on request.",
-        "ar": "مفتاح لمس للتحكم في الإضاءة من شبكة شركاء روند؛ المواصفات عند الطلب."
+        "fa": "کلیدی با عملکرد لمسی برای کنترل روشنایی و ایجاد ظاهری مدرن در فضای داخلی.",
+        "en": "A touch switch for lighting control that brings a modern look to interior spaces.",
+        "ar": "مفتاح بلمس للتحكم في الإضاءة وإضفاء مظهر عصري على المساحات الداخلية."
       },
       "description": {
-        "fa": "کلید لمسی، محصولی از همکاران روند برای کنترل روشنایی با لمس است و به‌صورت جدا از شش مجموعهٔ تحریریهٔ فروشگاه ارائه می‌شود. مشخصات فنی این محصول در دادهٔ فروشگاه ثبت نشده و به‌صورت استعلامی است؛ سازگاری الکتریکی، شیوهٔ نصب و الزامات ایمنی باید پیش از خرید مستقیماً با روند و سازندهٔ همکار تأیید شود. معرفی و ثبت درخواست از طریق همین صفحه انجام می‌شود.",
-        "en": "The touch switch is a product from RAVAND’s partner network for touch-based lighting control, presented separately from the store’s six editorial collections. Technical specifications are not recorded in the store data and are on request; electrical compatibility, installation method and safety requirements must be confirmed directly with RAVAND and the partner manufacturer before purchase. Product details and requests are handled through this page.",
-        "ar": "مفتاح اللمس منتج من شبكة شركاء روند للتحكم في الإضاءة باللمس، ويُعرض بشكل منفصل عن المجموعات التحريرية الست في المتجر. لم تُسجَّل المواصفات الفنية في بيانات المتجر وهي عند الطلب؛ ويجب تأكيد التوافق الكهربائي وطريقة التركيب ومتطلبات السلامة مباشرة مع روند والمصنّع الشريك قبل الشراء. تتم المعرفة والطلب عبر هذه الصفحة."
+        "fa": "کلیدی با عملکرد لمسی برای کنترل روشنایی و ایجاد ظاهری مدرن در فضای داخلی. طراحی ساده آن با دکوراسیون‌های امروزی هماهنگ می‌شود و تجربه‌ای متفاوت از استفاده روزمره از کلیدهای برق فراهم می‌کند.",
+        "en": "A touch switch for lighting control that brings a modern look to interior spaces. Its simple design fits contemporary décors and offers a different everyday experience from conventional light switches.",
+        "ar": "مفتاح بلمس للتحكم في الإضاءة وإضفاء مظهر عصري على المساحات الداخلية. تصميمه البسيط يتناسب مع الديكورات المعاصرة، ويقدّم تجربة مختلفة عن الاستخدام اليومي لمفاتيح الكهرباء."
       },
       "technical": {
         "dimensions": {
@@ -5157,14 +5160,14 @@
       },
       "seo": {
         "title": {
-          "fa": "کلید لمسی؛ محصول همکار | فروشگاه روند",
+          "fa": "کلید لمسی؛ موجودی ۱۰ عدد، محصول همکار | فروشگاه روند",
           "en": "Touch Switch (Partner Product) | RAVAND Store",
-          "ar": "مفتاح لمس – منتج شريك | منتج شريك | متجر روند"
+          "ar": "مفتاح لمس – منتج شريك | متجر روند"
         },
         "description": {
-          "fa": "کلید لمسی کنترل روشنایی؛ محصولی از شبکهٔ همکاران روند با مشخصات استعلامی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
-          "en": "A touch switch for lighting control from the RAVAND partner network; specifications on request. Price, details and request options at the RAVAND store.",
-          "ar": "مفتاح لمس للتحكم في الإضاءة من شبكة شركاء روند؛ المواصفات عند الطلب. السعر والتفاصيل وطلب المنتج في متجر روند."
+          "fa": "کلیدی با عملکرد لمسی برای کنترل روشنایی و ایجاد ظاهری مدرن در فضای داخلی. قیمت، مشخصات و ثبت درخواست در فروشگاه روند.",
+          "en": "A touch switch for lighting control that brings a modern look to interior spaces. Price, details and request options at the RAVAND store.",
+          "ar": "مفتاح بلمس للتحكم في الإضاءة وإضفاء مظهر عصري على المساحات الداخلية. السعر والتفاصيل وطلب المنتج في متجر روند."
         }
       },
       "price": {
