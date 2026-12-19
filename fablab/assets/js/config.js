@@ -131,6 +131,7 @@
       favicon: clean(base + 'assets/brand/favicon-64.png'),
       productsData: clean(base + 'assets/data/products.json'),
       categoriesData: clean(base + 'assets/data/categories.json'),
+      collectionsData: clean(base + 'assets/data/collections.json'),
       imagesData: clean(base + 'assets/data/product-images.json'),
       siteMedia: clean(base + 'assets/data/site-media.json')
     },
@@ -163,6 +164,10 @@
 
     productUrl: function (slug) {
       return clean(base + 'store/products/' + slug + '/');
+    },
+
+    collectionUrl: function (key) {
+      return key === 'partner' ? clean(base + 'store/?collection=partner') : clean(base + 'store/collections/' + key + '/');
     }
   };
 

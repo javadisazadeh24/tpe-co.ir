@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "updated": "2026-12-19",
+  "note": "Six editorial collections curated from the supplied workbook mapping. The partner product is intentionally kept outside these collections. Titles and slogans are the approved wording.",
+  "collections": [
+    {
+      "key": "faith",
+      "order": 1,
+      "latin": "FAITH",
+      "name": {
+        "fa": "ایمان",
+        "en": "Faith",
+        "ar": "الإيمان"
+      },
+      "slogan": {
+        "fa": "آنچه در دل داریم، به آن شکل می‌بخشیم.",
+        "en": "What we hold in the heart, we give form.",
+        "ar": "ما نحمله في القلب نمنحه الشكل."
+      },
+      "intro": {
+        "fa": "المان‌ها و آثاری که فرم را از باور و یادآوری می‌گیرند؛ از «هذا من فضل ربی» و علم و موکب تا نام حضرت محمد (ص) و لاین‌آرت پزشک. این مجموعه برای گوشه‌ای شخصی، هدیه یا یادبودی معنادار گرد آمده است.",
+        "en": "Pieces that take their form from belief and remembrance — from “This Is by the Grace of My Lord”, Alam and Mawkeb to the calligraphy of Prophet Muhammad (PBUH) and the doctor line art. A collection for personal corners, gifts and meaningful keepsakes.",
+        "ar": "أعمال تستمد شكلها من الإيمان والذكر؛ من «هذا من فضل ربي» والعَلَم والموكب إلى خط اسم النبي محمد ﷺ وفن الطبيب الخطي. مجموعة لزوايا شخصية وهدايا وتذكارات ذات معنى."
+      },
+      "accent": "#1f4d3b",
+      "motif": "arch",
+      "short": {
+        "fa": "آثار معنوی و یادبودی برای گوشه‌های شخصی، هدیه و یادآوری.",
+        "en": "Devotional and commemorative pieces for personal corners, gifts and remembrance.",
+        "ar": "أعمال إيمانية وتذكارية لزوايا شخصية وهدايا واستحضار الذكرى."
+      }
+    },
+    {
+      "key": "power",
+      "order": 2,
+      "latin": "POWER",
+      "name": {
+        "fa": "اقتدار",
+        "en": "Power",
+        "ar": "الاقتدار"
+      },
+      "slogan": {
+        "fa": "تجسم آنچه به آن باور داریم.",
+        "en": "Giving form to what we believe in.",
+        "ar": "تجسيد لما نؤمن به."
+      },
+      "intro": {
+        "fa": "تندیس‌ها و یادمان‌هایی برای ایستادگی، رشد و پیوند با یک سرزمین؛ از برج مراقبت دریایی چابهار و مشت «باید برخاست» تا کوه‌های مریخی و فیگور سردار حاجی‌زاده. هر اثر در این مجموعه یک روایت جمعی را در مقیاسی قابل نگهداری روی میز یا قفسه می‌آورد.",
+        "en": "Sculptures and monuments for resolve, growth and a sense of place — from the Chabahar Maritime Watchtower and the Rise Up fist to the Martian Mountains and the General Hajizadeh figure. Each work brings a collective story to a scale that can live on a desk or shelf.",
+        "ar": "منحوتات ونُصب تعبر عن الثبات والنمو والانتماء إلى المكان؛ من برج المراقبة البحرية في چابهار وقبضة «يجب النهوض» إلى الجبال المريخية ومجسم الفريق حاجي زاده. كل عمل ينقل حكاية جماعية إلى مقياس يمكن الاحتفاظ به على المكتب أو الرف."
+      },
+      "accent": "#5d4a2f",
+      "motif": "peak",
+      "short": {
+        "fa": "تندیس‌ها و المان‌هایی دربارهٔ عزم، رشد و حس تعلق به مکان.",
+        "en": "Sculptures and monuments about resolve, growth and a sense of place.",
+        "ar": "منحوتات ومجسمات عن العزم والنمو والانتماء إلى المكان."
+      }
+    },
+    {
+      "key": "myth",
+      "order": 3,
+      "latin": "MYTH",
+      "name": {
+        "fa": "افسانه",
+        "en": "Myth",
+        "ar": "الأسطورة"
+      },
+      "slogan": {
+        "fa": "آنجا که خیال جان می‌گیرد.",
+        "en": "Where imagination takes shape.",
+        "ar": "حيث تأخذ الخيال حياة."
+      },
+      "intro": {
+        "fa": "مجموعه‌ای که با خیال آغاز می‌شود: فیگور بانوی ایرانی با انار، کنار هم نشاندن پوشش ایرانی و انار به‌عنوان دو نشانهٔ آشنا از فرهنگ و طبیعت. این مجموعه با یک اثر گشوده شده و برای روایت‌های بعدی جای رشد دارد.",
+        "en": "A collection that begins with imagination: the Persian Pomegranate Lady figure, placing an Iranian dress and a pomegranate side by side as two familiar signs of culture and nature. The collection opens with one work and has room to grow.",
+        "ar": "مجموعة تبدأ من الخيال: مجسم السيدة الإيرانية مع الرمان، حيث يجتمع الزي الإيراني والرمان كعلامتين مألوفتين من الثقافة والطبيعة. تفتتح المجموعة بعمل واحد ولها مجال للتوسع."
+      },
+      "accent": "#8a3f36",
+      "motif": "seed",
+      "short": {
+        "fa": "روایتی خیال‌انگیز از پوشش ایرانی و انار؛ مجموعه‌ای که با یک اثر آغاز می‌شود.",
+        "en": "An imaginative tale of Iranian dress and pomegranate; a collection that opens with one work.",
+        "ar": "حكاية خيالية من الزي الإيراني والرمان؛ مجموعة تبدأ بعمل واحد."
+      }
+    },
+    {
+      "key": "beyond",
+      "order": 4,
+      "latin": "BEYOND",
+      "name": {
+        "fa": "آن‌سو",
+        "en": "Beyond",
+        "ar": "ما وراء"
+      },
+      "slogan": {
+        "fa": "از آن‌سوی تصویر، تا روی میز تو.",
+        "en": "From the other side of the image to your desk.",
+        "ar": "من خلف الصورة إلى مكتبك."
+      },
+      "intro": {
+        "fa": "پل میان جهان‌های خیالی و زندگی روزمره؛ فیگورها، جاکلیدی‌ها، دکور داشبورد و تابلوهای گیمینگ. آثاری برای طرفداران انیمه، بازی و شخصیت‌های داستانی که دوست دارند بخشی از آن جهان‌ها را روی میز، قفسه یا داشبورد خود داشته باشند.",
+        "en": "A bridge between imagined worlds and everyday life: figures, keychains, dashboard décor and gaming wall art. Pieces for fans of anime, games and story characters who want a small part of those worlds on a desk, shelf or dashboard.",
+        "ar": "جسر بين العوالم المتخيلة والحياة اليومية: مجسمات وميداليات مفاتيح وزينة لوحة القيادة ولوحات الألعاب. أعمال لمحبي الأنمي والألعاب وشخصيات القصص الذين يريدون جزءًا من تلك العوالم على المكتب أو الرف أو لوحة القيادة."
+      },
+      "accent": "#33415c",
+      "motif": "orbit",
+      "short": {
+        "fa": "فیگورها، جاکلیدی‌ها و آثار دکوری از جهان‌های خیالی و بازی‌ها برای میز و دیوار.",
+        "en": "Figures, keychains and décor from imagined worlds and games for desk and wall.",
+        "ar": "مجسمات وميداليات وقطع ديكور من عوالم خيالية وألعاب للمكتب والجدار."
+      }
+    },
+    {
+      "key": "silence",
+      "order": 5,
+      "latin": "SILENCE",
+      "name": {
+        "fa": "سکوت",
+        "en": "Silence",
+        "ar": "الصمت"
+      },
+      "slogan": {
+        "fa": "اشیایی که بی‌صدا سخن می‌گویند.",
+        "en": "Objects that speak without a sound.",
+        "ar": "أشياء تتحدث بلا صوت."
+      },
+      "intro": {
+        "fa": "لاین‌آرت‌ها، هولدرها و اشیای میزی که با کمترین جزئیات حرف می‌زنند؛ از چهره‌های خطی کیهان کلهر و باریستا و پزشک تا بال‌های فرشته، جای عینک جمجمه، زیرلیوانی و جغد دیواری. مجموعه‌ای برای فضاهایی که سکوت و خلوت را دوست دارند.",
+        "en": "Line art, holders and desk objects that speak with the fewest details — from the linear portraits of Kihan Kalhor, the barista and the doctor to angel wings, a skull eyeglasses holder, a coaster and the owl wall plaque. For spaces that value quiet and restraint.",
+        "ar": "فنون خطية وحوامل وأشياء مكتبية تتحدث بأقل التفاصيل؛ من بورتريهات كيهان كلهر والباريستا والطبيب الخطية إلى أجنحة الملاك وحامل النظارات على شكل جمجمة وقاعدة الكوب ولوحة البومة الجدارية. لمساحات تحب الصمت والهدوء."
+      },
+      "accent": "#3f4a44",
+      "motif": "line",
+      "short": {
+        "fa": "لاین‌آرت‌ها و اشیای کم‌جزئیات که آرام و بی‌صدا سخن می‌گویند.",
+        "en": "Line art and reduced-detail objects that speak quietly and without sound.",
+        "ar": "أعمال خطية وقطع قليلة التفاصيل تتحدث بهدوء وبلا صوت."
+      }
+    },
+    {
+      "key": "orbit",
+      "order": 6,
+      "latin": "ORBIT",
+      "name": {
+        "fa": "مدار",
+        "en": "Orbit",
+        "ar": "المدار"
+      },
+      "slogan": {
+        "fa": "در امتداد زندگی روزمره.",
+        "en": "Along the everyday.",
+        "ar": "على امتداد الحياة اليومية."
+      },
+      "intro": {
+        "fa": "وسیله‌های کاربردی میز و خانه که در مسیر روزمره کار می‌کنند: استند موبایل چرخنده، آویز دیواری لباس، کاور میکروفون Hollyland Lark M2 و تخته‌شاسی چندمنظوره. طراحی این مجموعه بر کاربرد، دسترسی و نظم میز تمرکز دارد.",
+        "en": "Functional objects for desk and home that work along the everyday route: the rotating phone stand, wall-mounted coat hook, Hollyland Lark M2 microphone cover and multifunction clipboard. The design focuses on use, access and an ordered workspace.",
+        "ar": "أشياء وظيفية للمكتب والمنزل تعمل في مسار الحياة اليومية: حامل الهاتف الدوّار، وعلاقة الملابس الجدارية، وغطاء ميكروفون Hollyland Lark M2، ولوح الكتابة متعدد الوظائف. يركز التصميم على الاستخدام وسهولة الوصول وتنظيم المكتب."
+      },
+      "accent": "#2f5d62",
+      "motif": "circuit",
+      "short": {
+        "fa": "اشیای کاربردی برای میز، دیوار و تجهیزات روزمره؛ نظم در مسیر هر روز.",
+        "en": "Functional objects for desk, wall and everyday gear; order along the daily route.",
+        "ar": "أغراض عملية للمكتب والجدار والمعدات اليومية؛ تنظيم في مسار كل يوم."
+      }
+    }
+  ],
+  "partner": {
+    "key": "partner",
+    "latin": "PARTNER",
+    "name": {
+      "fa": "محصول همکار",
+      "en": "Partner Product",
+      "ar": "منتج شريك"
+    },
+    "note": {
+      "fa": "محصولی از شبکهٔ همکاران روند؛ جدا از شش مجموعهٔ موضوعی نمایش داده می‌شود.",
+      "en": "A product from the RAVAND partner network; presented separately from the six editorial collections.",
+      "ar": "منتج من شبكة شركاء روند؛ يُعرض بشكل منفصل عن المجموعات الست."
+    },
+    "short": {
+      "fa": "محصولی از شبکهٔ همکاران روند، جدا از شش مجموعهٔ تحریریه.",
+      "en": "A product from the RAVAND partner network, separate from the six editorial collections.",
+      "ar": "منتج من شبكة شركاء روند، منفصل عن المجموعات التحريرية الست."
+    }
+  }
+}
