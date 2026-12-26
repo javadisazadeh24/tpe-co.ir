@@ -29,6 +29,12 @@
     return (I18N[l] && I18N[l][key]) || (I18N[CFG.defaultLang] && I18N[CFG.defaultLang][key]) || key;
   }
 
+  function hasTranslation(key, lang) {
+    var l = lang || currentLang;
+    return !!((I18N[l] && Object.prototype.hasOwnProperty.call(I18N[l], key)) ||
+      (I18N[CFG.defaultLang] && Object.prototype.hasOwnProperty.call(I18N[CFG.defaultLang], key)));
+  }
+
   function locale(lang) { return CFG.locale[lang || currentLang] || 'en-US'; }
 
   function formatNumber(value, lang) {
@@ -130,6 +136,9 @@
     $$('[data-i18n], [data-i18n-html]').forEach(function (el) {
       var htmlKey = el.getAttribute('data-i18n-html');
       var key = htmlKey || el.getAttribute('data-i18n');
+      /* If an older cached dictionary is missing a newer key, keep the
+         already-rendered static text instead of exposing the raw key. */
+      if (!hasTranslation(key, lang)) return;
       var value = t(key, lang);
       if (htmlKey) el.innerHTML = value;
       else if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') el.value = value;
@@ -138,7 +147,9 @@
 
     ['placeholder', 'aria-label', 'title', 'alt'].forEach(function (attr) {
       $$('[data-i18n-' + attr + ']').forEach(function (el) {
-        el.setAttribute(attr, t(el.getAttribute('data-i18n-' + attr), lang));
+        var key = el.getAttribute('data-i18n-' + attr);
+        if (!hasTranslation(key, lang)) return;
+        el.setAttribute(attr, t(key, lang));
       });
     });
 

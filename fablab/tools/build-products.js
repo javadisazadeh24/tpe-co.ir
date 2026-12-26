@@ -8,7 +8,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { shell, escapeHtml, jsonLd } = require('./layout');
+const { shell, escapeHtml, jsonLd, versionAssets } = require('./layout');
 const DIMENSIONS = require('../assets/js/dimensions');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -493,7 +493,7 @@ ${jsonLd(structured)}
   products.forEach((product) => {
     const dir = path.join(outRoot, product.slug);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, 'index.html'), build(product, lang), 'utf8');
+    fs.writeFileSync(path.join(dir, 'index.html'), versionAssets(build(product, lang)), 'utf8');
   });
   console.log('Wrote ' + products.length + ' product pages (' + lang + ') to ' + outRoot);
 });
