@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { shell, escapeHtml, jsonLd } = require('./layout');
+const { shell, escapeHtml, jsonLd, versionAssets } = require('./layout');
 const locales = require('./store-locales');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -156,7 +156,7 @@ for (const collection of collections) {
       ? path.join(ROOT, 'store', 'collections', collection.key)
       : path.join(ROOT, 'store', lang, 'collections', collection.key);
     fs.mkdirSync(directory, { recursive: true });
-    fs.writeFileSync(path.join(directory, 'index.html'), build(collection, lang), 'utf8');
+    fs.writeFileSync(path.join(directory, 'index.html'), versionAssets(build(collection, lang)), 'utf8');
   }
 }
 console.log('Wrote ' + (collections.length * locales.LANGS.length) + ' localized collection pages.');

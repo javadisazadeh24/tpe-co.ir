@@ -8,7 +8,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { shell, escapeHtml, jsonLd } = require('./layout');
+const { shell, escapeHtml, jsonLd, versionAssets } = require('./layout');
 
 const ROOT = path.resolve(__dirname, '..');
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', 'data', 'products.json'), 'utf8'));
@@ -430,6 +430,6 @@ function buildLocalizedStore(lang) {
 ['fa', 'en', 'ar'].forEach((lang) => {
   const route = lang === 'fa' ? path.join(ROOT, 'store', 'index.html') : path.join(ROOT, 'store', lang, 'index.html');
   fs.mkdirSync(path.dirname(route), { recursive: true });
-  fs.writeFileSync(route, buildLocalizedStore(lang), 'utf8');
+  fs.writeFileSync(route, versionAssets(buildLocalizedStore(lang)), 'utf8');
   console.log('Wrote ' + route + ' (' + products.length + ' static product links, ' + lang + ')');
 });

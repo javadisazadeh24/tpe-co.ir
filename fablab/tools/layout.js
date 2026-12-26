@@ -9,10 +9,36 @@
    ========================================================================== */
 'use strict';
 
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 
 const LANDING = path.resolve(__dirname, '..', 'index.html');
+const FABLAB = path.resolve(__dirname, '..');
+const assetVersionCache = Object.create(null);
+
+/* Content-based cache-busting for store CSS/JS so a stale cached i18n.js or
+   stylesheet can never leave newly built markup showing raw translation keys. */
+function assetVersion(relativePath) {
+  if (assetVersionCache[relativePath]) return assetVersionCache[relativePath];
+  try {
+    const version = crypto.createHash('sha1')
+      .update(fs.readFileSync(path.join(FABLAB, relativePath)))
+      .digest('hex')
+      .slice(0, 10);
+    assetVersionCache[relativePath] = version;
+    return version;
+  } catch (e) {
+    return '';
+  }
+}
+
+function versionAssets(html) {
+  return String(html).replace(/(\b(?:src|href)=")([^"]*?assets\/((?:css|js)\/[^"?#]+))(?:\?[^"]*)?"/g, function (match, attr, url, relative) {
+    const version = assetVersion('assets/' + relative);
+    return attr + url + (version ? '?v=' + version : '') + '"';
+  });
+}
 
 function readLanding() {
   return fs.readFileSync(LANDING, 'utf8');
@@ -127,4 +153,4 @@ function jsonLd(value) {
   return JSON.stringify(value, null, 2).replace(/</g, '\\u003c');
 }
 
-module.exports = { shell, escapeHtml, jsonLd, readLanding };
+module.exports = { shell, escapeHtml, jsonLd, readLanding, versionAssets };
