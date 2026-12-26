@@ -93,7 +93,8 @@
       instagram: 'https://instagram.com/Ravand_FabLab',
       linkedin: 'https://www.linkedin.com/company/tpe-co/',
       telegram: 'https://t.me/RAVAND_FabLab',
-      website: 'https://tpe-co.ir/'
+      website: 'https://tpe-co.ir/',
+      projectRequest: 'https://tpe-co.ir/work-with-us.html#collaboration-form'
     },
 
     /* Order channels — the single extensible list used by the cart and the

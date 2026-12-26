@@ -40,11 +40,33 @@ function menuPanel(html) {
 }
 
 function cartDrawer(html) {
-  return sliceBetween(html, '<div class="drawer-backdrop"', '</aside>');
+  let out = sliceBetween(html, '<div class="drawer-backdrop"', '</aside>');
+  /* Store-facing drawer: keep a compact phone / WhatsApp / project-request
+     contact path inside the request preview without touching the shared
+     landing-page source in fablab/index.html. */
+  const contact = [
+    '        <div class="cart-drawer__contact">',
+    '          <p class="cart-drawer__contact-title" data-i18n="contact.customTitle">سفارشی‌سازی یا نمونه‌سازی می‌خواهید؟</p>',
+    '          <p class="cart-drawer__contact-links">',
+    '            <a href="tel:+989226704205" data-call aria-label="تماس تلفنی" data-i18n-aria-label="a11y.call"><svg aria-hidden="true"><use href="#icon-phone"></use></svg><span data-i18n="common.call">تماس تلفنی</span></a>',
+    '            <a href="https://wa.me/989226704205" data-whatsapp target="_blank" rel="noopener" aria-label="واتساپ" data-i18n-aria-label="a11y.whatsapp"><svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg><span data-i18n="common.whatsapp">واتساپ</span></a>',
+    '            <a href="https://tpe-co.ir/work-with-us.html#collaboration-form" data-project-request target="_blank" rel="noopener"><span data-i18n="contact.projectLinkShort">ثبت درخواست پروژه</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>',
+    '          </p>',
+    '        </div>'
+  ].join('\n');
+  out = out.replace(
+    '        <p class="cart-confirmation" data-cart-confirmation hidden></p>',
+    '        <p class="cart-confirmation" data-cart-confirmation hidden></p>\n' + contact
+  );
+  return out;
 }
 
 function footer(html) {
-  return sliceBetween(html, '<footer class="site-footer">', '</footer>');
+  let out = sliceBetween(html, '<footer class="site-footer">', '</footer>');
+  const phoneLink = '<a class="footer-contact-link" href="tel:+989226704205" data-call aria-label="تماس تلفنی" data-i18n-aria-label="a11y.call"><svg aria-hidden="true"><use href="#icon-phone"></use></svg><span dir="ltr">+98 922 670 4205</span></a>';
+  const projectLink = '\n            <a class="footer-contact-link" href="https://tpe-co.ir/work-with-us.html#collaboration-form" data-project-request target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icon-website"></use></svg><span data-i18n="contact.projectLinkShort">ثبت درخواست پروژه</span></a>';
+  if (out.includes(phoneLink)) out = out.replace(phoneLink, phoneLink + projectLink);
+  return out;
 }
 
 /* Rewrite shell links for a page at `prefix` below /fablab/.

@@ -127,6 +127,16 @@ function build(collection, lang) {
         <div class="collection-products__head"><div><p class="section-label"><span class="section-label__index" dir="ltr">03</span><span>${escapeHtml(locales.translate('store.otherCollections', lang))}</span><span class="section-label__line" aria-hidden="true"></span></p><h2 id="collection-related-title" class="display">${escapeHtml(locales.translate('store.otherCollections', lang))}</h2></div><a href="${storeHref}">${escapeHtml(locales.translate('product.viewStore', lang))}</a></div>
         <nav class="collection-related__grid" aria-label="${escapeHtml(locales.translate('store.otherCollections', lang))}">${related}</nav>
       </section>
+      <section class="collection-contact" aria-labelledby="collection-contact-title">
+        <p class="section-label"><span class="section-label__index" dir="ltr">04</span><span>${escapeHtml(locales.translate('contact.label', lang))}</span><span class="section-label__line" aria-hidden="true"></span></p>
+        <h2 id="collection-contact-title" class="collection-contact__title display">${escapeHtml(locales.translate('contact.customTitle', lang))}</h2>
+        <p class="collection-contact__text">${escapeHtml(locales.translate('contact.customText', lang))}</p>
+        <div class="collection-contact__actions">
+          <a class="btn btn--primary" href="tel:+989226704205" data-call><svg aria-hidden="true"><use href="#icon-phone"></use></svg><span data-i18n="common.call">تماس تلفنی</span></a>
+          <a class="btn btn--ghost" href="https://wa.me/989226704205" data-whatsapp target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg><span data-i18n="common.whatsapp">واتساپ</span></a>
+          <a class="btn btn--ghost" href="https://tpe-co.ir/work-with-us.html#collaboration-form" data-project-request target="_blank" rel="noopener"><span data-i18n="contact.projectCta">ثبت درخواست پروژه در سایت شرکت</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+        </div>
+      </section>
     </div>
   </main>
   ${page.footer}

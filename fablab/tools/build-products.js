@@ -411,6 +411,25 @@ ${jsonLd(structured)}
             </div>
 
             <p class="product__note" data-i18n="product.madeToOrderNote">این محصول به‌صورت سفارشی ساخته می‌شود؛ جزئیات و زمان آماده‌سازی پس از تأیید درخواست اعلام می‌شود.</p>
+
+            <div class="custom-contact">
+              <p class="custom-contact__title" data-i18n="contact.customTitle">سفارشی‌سازی یا نمونه‌سازی می‌خواهید؟</p>
+              <p class="custom-contact__text" data-i18n="contact.customText">برای سفارشی‌سازی محصول، ساخت نمونهٔ اولیه یا سفارش تعداد، تلفنی یا در واتساپ با روند تماس بگیرید. برای پروژه‌های صنعتی و مهندسی، درخواست پروژه را در سایت اصلی شرکت ثبت کنید.</p>
+              <div class="custom-contact__actions">
+                <a class="btn btn--ghost btn--small" href="tel:+989226704205" data-call>
+                  <svg aria-hidden="true"><use href="#icon-phone"></use></svg>
+                  <span data-i18n="common.call">تماس تلفنی</span>
+                </a>
+                <a class="btn btn--ghost btn--small" href="https://wa.me/989226704205" data-whatsapp target="_blank" rel="noopener">
+                  <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                  <span data-i18n="common.whatsapp">واتساپ</span>
+                </a>
+                <a class="btn btn--ghost btn--small" href="https://tpe-co.ir/work-with-us.html#collaboration-form" data-project-request target="_blank" rel="noopener">
+                  <span data-i18n="contact.projectCta">ثبت درخواست پروژه در سایت شرکت</span>
+                  <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
 

@@ -129,8 +129,9 @@ ${jsonLd(structured)}
               <span data-i18n="store.heroCta">دیدن محصولات</span>
               <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
             </a>
-            <a class="btn btn--ghost" href="../#contact">
-              <span data-i18n="nav.contact">تماس</span>
+            <a class="btn btn--ghost" href="tel:+989226704205" data-call>
+              <svg aria-hidden="true"><use href="#icon-phone"></use></svg>
+              <span data-i18n="common.call">تماس تلفنی</span>
             </a>
           </div>
         </div>
@@ -147,6 +148,33 @@ ${jsonLd(structured)}
             </div>
           </dl>
           <p class="store-hero__note" data-i18n="store.priceNote">قیمت‌ها به تومان است. پس از ارسال درخواست، همکاران روند برای تأیید قیمت، موجودی و زمان آماده‌سازی با شما هماهنگ می‌شوند.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-contact" id="custom-order" aria-labelledby="store-contact-title">
+      <div class="shell store-contact__inner">
+        <div class="store-contact__copy">
+          <p class="section-label">
+            <span data-i18n="contact.label">تماس</span>
+            <span class="section-label__line" aria-hidden="true"></span>
+          </p>
+          <h2 id="store-contact-title" class="store-contact__title display" data-i18n="contact.customTitle">سفارشی‌سازی یا نمونه‌سازی می‌خواهید؟</h2>
+          <p class="store-contact__text" data-i18n="contact.customText">برای سفارشی‌سازی محصول، ساخت نمونهٔ اولیه یا سفارش تعداد، تلفنی یا در واتساپ با روند تماس بگیرید. برای پروژه‌های صنعتی و مهندسی، درخواست پروژه را در سایت اصلی شرکت ثبت کنید.</p>
+        </div>
+        <div class="store-contact__actions">
+          <a class="btn btn--primary" href="tel:+989226704205" data-call>
+            <svg aria-hidden="true"><use href="#icon-phone"></use></svg>
+            <span data-i18n="common.call">تماس تلفنی</span>
+          </a>
+          <a class="btn btn--ghost" href="https://wa.me/989226704205" data-whatsapp target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+            <span data-i18n="common.whatsapp">واتساپ</span>
+          </a>
+          <a class="btn btn--ghost" href="https://tpe-co.ir/work-with-us.html#collaboration-form" data-project-request target="_blank" rel="noopener">
+            <span data-i18n="contact.projectCta">ثبت درخواست پروژه در سایت شرکت</span>
+            <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+          </a>
         </div>
       </div>
     </section>
@@ -269,7 +297,11 @@ ${jsonLd(structured)}
           <h2 class="store-request__title display" data-i18n="cart.requestTitle">درخواست سفارش از فروشگاه روند</h2>
           <p data-i18n="store.note">محصولات به‌صورت سفارشی ساخته می‌شوند. پس از ارسال درخواست، همکاران روند برای تأیید قیمت، موجودی و زمان آماده‌سازی با شما هماهنگ می‌شوند.</p>
           <p class="industrial-cta">
-            <span data-i18n="industrial.text">برای مشاهده خدمات طراحی صنعتی، مهندسی، توسعه محصول و پروژه‌های تخصصی، به وب‌سایت اصلی شرکت مراجعه کنید.</span>
+            <span data-i18n="industrial.text">برای پروژه‌های صنعتی، طراحی مهندسی و توسعهٔ محصول، درخواست پروژه را در سایت اصلی شرکت ثبت کنید یا تلفنی تماس بگیرید.</span>
+            <a href="https://tpe-co.ir/work-with-us.html#collaboration-form" data-project-request target="_blank" rel="noopener">
+              <span data-i18n="contact.projectCta">ثبت درخواست پروژه در سایت شرکت</span>
+              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </a>
             <a href="https://tpe-co.ir/" data-website target="_blank" rel="noopener">
               <span data-i18n="industrial.link">وب‌سایت شرکت</span>
               <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
@@ -284,6 +316,10 @@ ${jsonLd(structured)}
           <a class="btn btn--light" href="https://wa.me/989226704205" data-whatsapp target="_blank" rel="noopener">
             <span data-i18n="common.whatsapp">واتساپ</span>
             <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          </a>
+          <a class="btn btn--light" href="tel:+989226704205" data-call>
+            <span data-i18n="common.call">تماس تلفنی</span>
+            <svg aria-hidden="true"><use href="#icon-phone"></use></svg>
           </a>
           <p data-i18n="store.bulkNote">برای سفارش تعداد و سفارش‌های سازمانی با شرکت تماس بگیرید: ۰۹۲۲۶۷۰۴۲۰۵</p>
         </div>
