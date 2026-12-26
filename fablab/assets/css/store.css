@@ -1443,6 +1443,132 @@ html[lang="ar"] .product__title { line-height: 1.35; }
 .product-missing p { color: var(--gray-dark); max-width: 46ch; }
 .product-loading { padding-block: 90px; text-align: center; color: var(--gray); }
 
+/* ---------- Customisation / prototyping contact ---------- */
+.store-contact {
+  background: var(--paper-3);
+  border-block: 1px solid var(--line);
+  padding-block: clamp(24px, 3.4vw, 40px);
+}
+.store-contact__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px 40px;
+  align-items: center;
+}
+.store-contact .section-label { color: var(--forest); }
+.store-contact__title {
+  margin-block-start: 6px;
+  font-size: clamp(1.3rem, 2.3vw, 2rem);
+  line-height: 1.6;
+  color: var(--forest);
+  max-width: 24ch;
+}
+html[lang="en"] .store-contact__title { line-height: 1.12; }
+.store-contact__text {
+  margin-block-start: 8px;
+  max-width: 64ch;
+  color: #5f5e58;
+  font-size: 0.8rem;
+  line-height: 1.9;
+}
+.store-contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  max-width: 540px;
+}
+.store-contact__actions .btn { flex: 0 1 auto; }
+
+.custom-contact {
+  margin-block-start: 20px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--khaki);
+  background: var(--paper-2);
+}
+.custom-contact__title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.75;
+  color: var(--forest);
+}
+html[lang="en"] .custom-contact__title { line-height: 1.35; }
+.custom-contact__text {
+  margin-block-start: 6px;
+  max-width: 62ch;
+  font-size: 0.72rem;
+  line-height: 1.85;
+  color: #5f5e58;
+}
+.custom-contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block-start: 12px;
+}
+.custom-contact__actions .btn { flex: 0 1 auto; }
+
+.collection-contact {
+  margin-block-start: clamp(46px, 6vw, 88px);
+  padding: clamp(22px, 3.6vw, 42px);
+  border: 1px solid var(--line-strong);
+  background: var(--paper-2);
+}
+.collection-contact__title {
+  margin-block-start: 10px;
+  font-size: clamp(1.5rem, 2.6vw, 2.3rem);
+  line-height: 1.55;
+  color: var(--forest);
+  max-width: 24ch;
+}
+html[lang="en"] .collection-contact__title { line-height: 1.1; }
+.collection-contact__text {
+  margin-block-start: 10px;
+  max-width: 64ch;
+  color: #5f5e58;
+  font-size: 0.82rem;
+  line-height: 1.9;
+}
+.collection-contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block-start: 18px;
+}
+
+.cart-drawer__contact {
+  margin-block-start: 10px;
+  padding-block-start: 10px;
+  border-block-start: 1px dashed var(--line);
+}
+.cart-drawer__contact-title {
+  margin: 0;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--forest);
+  line-height: 1.7;
+}
+.cart-drawer__contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-block-start: 4px;
+  font-size: 0.68rem;
+  line-height: 1.8;
+}
+.cart-drawer__contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--forest);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cart-drawer__contact-links svg { width: 12px; height: 12px; }
+html[dir="rtl"] .cart-drawer__contact-links a[data-project-request] svg { transform: scaleX(-1); }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
   .store-hero__inner { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); }
@@ -1461,6 +1587,8 @@ html[lang="ar"] .product__title { line-height: 1.35; }
   .store-hero__note { max-width: none; }
   .store-catalogue__head { grid-template-columns: minmax(0, 1fr); }
   .store-catalogue__aside { justify-self: start; }
+  .store-contact__inner { grid-template-columns: minmax(0, 1fr); }
+  .store-contact__actions { justify-content: flex-start; max-width: none; }
   .store-request__inner { grid-template-columns: minmax(0, 1fr); }
   .store-request__actions { justify-content: flex-start; }
   .store-request__actions p { text-align: start; }
@@ -1494,6 +1622,9 @@ html[lang="ar"] .product__title { line-height: 1.35; }
   .product__buy .btn { flex: 1 0 100%; }
   .qty--large { flex: 1 0 100%; justify-content: space-between; }
   .qty--large .qty__btn { flex: 0 0 auto; }
+  .store-contact__actions .btn,
+  .custom-contact__actions .btn,
+  .collection-contact__actions .btn { flex: 1 1 100%; }
 }
 
 @media (max-width: 420px) {

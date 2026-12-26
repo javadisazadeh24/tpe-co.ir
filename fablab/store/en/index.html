@@ -535,8 +535,9 @@
               <span data-i18n="store.heroCta">Browse the store</span>
               <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
             </a>
-            <a class="btn btn--ghost" href="../../#contact">
-              <span data-i18n="nav.contact">Contact</span>
+            <a class="btn btn--ghost" href="tel:+989226704205" data-call>
+              <svg aria-hidden="true"><use href="#icon-phone"></use></svg>
+              <span data-i18n="common.call">Call</span>
             </a>
           </div>
         </div>
@@ -553,6 +554,33 @@
             </div>
           </dl>
           <p class="store-hero__note" data-i18n="store.priceNote">Listed prices are in Toman; four pieces are price-on-request, and RAVAND confirms price, availability and lead time after your request.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-contact" id="custom-order" aria-labelledby="store-contact-title">
+      <div class="shell store-contact__inner">
+        <div class="store-contact__copy">
+          <p class="section-label">
+            <span data-i18n="contact.label">CONTACT</span>
+            <span class="section-label__line" aria-hidden="true"></span>
+          </p>
+          <h2 id="store-contact-title" class="store-contact__title display" data-i18n="contact.customTitle">Customisation or prototyping?</h2>
+          <p class="store-contact__text" data-i18n="contact.customText">For product customisation, a first prototype or a bulk order, call or message RAVAND on WhatsApp. For industrial and engineering projects, submit a project request on the company&#39;s main website.</p>
+        </div>
+        <div class="store-contact__actions">
+          <a class="btn btn--primary" href="tel:+989226704205" data-call>
+            <svg aria-hidden="true"><use href="#icon-phone"></use></svg>
+            <span data-i18n="common.call">Call</span>
+          </a>
+          <a class="btn btn--ghost" href="https://wa.me/989226704205" data-whatsapp target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+            <span data-i18n="common.whatsapp">WhatsApp</span>
+          </a>
+          <a class="btn btn--ghost" href="https://tpe-co.ir/work-with-us.html#collaboration-form" data-project-request target="_blank" rel="noopener">
+            <span data-i18n="contact.projectCta">Submit a project request on the main site</span>
+            <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+          </a>
         </div>
       </div>
     </section>
@@ -729,7 +757,11 @@
           <h2 class="store-request__title display" data-i18n="cart.requestTitle">Store request from RAVAND</h2>
           <p data-i18n="store.note">Products are made to order. The request cart shows your selected items, and no request is submitted until you send the message in WhatsApp or Telegram.</p>
           <p class="industrial-cta">
-            <span data-i18n="industrial.text">To view industrial design, engineering, product development and specialist project services, please visit the company&#39;s main website.</span>
+            <span data-i18n="industrial.text">For industrial design, engineering and product development projects, submit a project request on the company&#39;s main website or call us.</span>
+            <a href="https://tpe-co.ir/work-with-us.html#collaboration-form" data-project-request target="_blank" rel="noopener">
+              <span data-i18n="contact.projectCta">Submit a project request on the main site</span>
+              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </a>
             <a href="https://tpe-co.ir/" data-website target="_blank" rel="noopener">
               <span data-i18n="industrial.link">Company website</span>
               <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
@@ -744,6 +776,10 @@
           <a class="btn btn--light" href="https://wa.me/989226704205" data-whatsapp target="_blank" rel="noopener">
             <span data-i18n="common.whatsapp">WhatsApp</span>
             <svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          </a>
+          <a class="btn btn--light" href="tel:+989226704205" data-call>
+            <span data-i18n="common.call">Call</span>
+            <svg aria-hidden="true"><use href="#icon-phone"></use></svg>
           </a>
           <p data-i18n="store.bulkNote">For quantity and organisational orders, call: +98 922 670 4205</p>
         </div>
@@ -771,6 +807,7 @@
           <div class="footer__col">
             <h3 data-i18n="footer.contactTitle">Contact</h3>
             <a class="footer-contact-link" href="tel:+989226704205" data-call aria-label="تماس تلفنی" data-i18n-aria-label="a11y.call" aria-label="Call by phone"><svg aria-hidden="true"><use href="#icon-phone"></use></svg><span dir="ltr">+98 922 670 4205</span></a>
+            <a class="footer-contact-link" href="https://tpe-co.ir/work-with-us.html#collaboration-form" data-project-request target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icon-website"></use></svg><span data-i18n="contact.projectLinkShort">Submit a project request</span></a>
             <a class="footer-contact-link" href="mailto:usb.tpe.co@gmail.com" aria-label="ایمیل" data-i18n-aria-label="common.email" aria-label="Email"><svg aria-hidden="true"><use href="#icon-mail"></use></svg><span dir="ltr">usb.tpe.co@gmail.com</span></a>
             <a class="footer-contact-link" href="https://wa.me/989226704205" data-whatsapp target="_blank" rel="noopener" aria-label="واتساپ" data-i18n-aria-label="a11y.whatsapp" aria-label="Send a WhatsApp message"><svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg><span data-i18n="common.whatsapp">WhatsApp</span></a>
             <a class="footer-contact-link" href="https://t.me/RAVAND_FabLab" data-telegram target="_blank" rel="noopener" aria-label="تلگرام" data-i18n-aria-label="a11y.telegram" aria-label="Send a Telegram message"><svg aria-hidden="true"><use href="#icon-telegram"></use></svg><span data-i18n="common.telegram">Telegram</span></a>
@@ -880,6 +917,14 @@
         </p>
         <p class="cart-bulk" data-i18n="cart.bulk">For bulk and organisational orders, call: 0922 670 4205</p>
         <p class="cart-confirmation" data-cart-confirmation hidden></p>
+        <div class="cart-drawer__contact">
+          <p class="cart-drawer__contact-title" data-i18n="contact.customTitle">Customisation or prototyping?</p>
+          <p class="cart-drawer__contact-links">
+            <a href="tel:+989226704205" data-call aria-label="تماس تلفنی" data-i18n-aria-label="a11y.call" aria-label="Call by phone"><svg aria-hidden="true"><use href="#icon-phone"></use></svg><span data-i18n="common.call">Call</span></a>
+            <a href="https://wa.me/989226704205" data-whatsapp target="_blank" rel="noopener" aria-label="واتساپ" data-i18n-aria-label="a11y.whatsapp" aria-label="Send a WhatsApp message"><svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg><span data-i18n="common.whatsapp">WhatsApp</span></a>
+            <a href="https://tpe-co.ir/work-with-us.html#collaboration-form" data-project-request target="_blank" rel="noopener"><span data-i18n="contact.projectLinkShort">Submit a project request</span><svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+          </p>
+        </div>
       </div>
     </div>
   </aside>

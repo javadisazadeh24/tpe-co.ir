@@ -687,6 +687,11 @@
     $$('[data-website]').forEach(function (a) { a.setAttribute('href', CFG.social.website); });
     $$('[data-instagram]').forEach(function (a) { a.setAttribute('href', CFG.social.instagram); });
     $$('[data-linkedin]').forEach(function (a) { a.setAttribute('href', CFG.social.linkedin); });
+    $$('[data-project-request]').forEach(function (a) {
+      a.setAttribute('href', CFG.social.projectRequest);
+      if (!a.getAttribute('target')) a.setAttribute('target', '_blank');
+      if (!a.getAttribute('rel')) a.setAttribute('rel', 'noopener');
+    });
   }
 
   function initEvents() {
